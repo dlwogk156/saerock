@@ -13,3 +13,6 @@ html.is-stage, html.is-stage body { height: 100%; overflow: hidden; background: 
 .stage-phone { position: absolute; top: 0; left: 0; width: 450px; height: 920px; transform: scale(var(--stage-scale, 1)); transform-origin: 0 0; }
 .stage-screen { position: absolute; left: 24px; top: 23px; width: 402px; height: 874px; border: 0; border-radius: 56px; background: #f3f7f5; }
 .stage-frame { position: absolute; inset: 0; width: 450px; height: 920px; pointer-events: none; user-select: none; }
+
+/* Real phones/tablets: hide the design's drawn status bar, island and home bar; layout space is kept. */
+html.is-real-device .status-bar, html.is-real-device .home-indicator, html.is-real-device .app-status-bar, html.is-real-device .app-home-indicator { visibility: hidden; }

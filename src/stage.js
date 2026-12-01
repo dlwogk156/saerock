@@ -6,6 +6,9 @@
   var version = script && script.src.indexOf('?') >= 0 ? script.src.slice(script.src.indexOf('?')) : '';
   var DESKTOP = '(min-width: 960px) and (hover: hover) and (pointer: fine)';
   if (window.self !== window.top || location.protocol === 'file:' || !window.matchMedia) return;
+  // On a real touch device the phone already shows its own status bar, island and home bar,
+  // so the drawn ones from the design are hidden (space kept). The desktop frame keeps them.
+  if (matchMedia('(pointer: coarse)').matches) document.documentElement.classList.add('is-real-device');
   var media = matchMedia(DESKTOP);
   media.addEventListener && media.addEventListener('change', function () { location.reload(); });
   if (!media.matches) return;
