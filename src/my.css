@@ -1,0 +1,124 @@
+.my-screen { height: auto; min-height: 874px; padding: 128px 20px 150px; background: #f3f7f5; overflow: visible; }
+.my-screen h1, .my-screen h2, .my-screen h3, .my-overlay h2 { margin: 0; }
+.my-glass { background: rgba(255,255,255,.62); border: 1px solid rgba(255,255,255,.62); box-shadow: 0 10px 28px rgba(30,58,18,.07); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.my-profile-card { display: flex; align-items: center; gap: 14px; width: 362px; min-height: 98px; border-radius: 28px; padding: 20px; text-align: left; }
+.my-profile-icon { width: 56px; height: 56px; border-radius: 28px; background: #edffe8; display: flex; align-items: center; justify-content: center; flex: none; overflow: hidden; }
+.my-profile-copy { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; font-weight: 700; }
+.my-profile-copy strong { font-size: 17px; line-height: 24px; letter-spacing: -.34px; overflow-wrap: anywhere; }
+.my-profile-copy > span { font-size: 12px; line-height: 17px; letter-spacing: -.24px; color: #4b6a5f; }
+.my-section-heading { display: flex; align-items: center; justify-content: space-between; width: 362px; height: 24px; margin-top: 12px; }
+.my-section-heading h1 { font-size: 17px; line-height: 24px; font-weight: 700; letter-spacing: -.34px; }
+.my-section-heading button { padding: 4px 0 4px 12px; background: transparent; color: #8fa79d; font-size: 12px; font-weight: 700; line-height: 17px; letter-spacing: -.24px; }
+.my-plant-row { display: flex; align-items: center; gap: 12px; padding: 16px; width: 362px; min-height: 86px; border-radius: 24px; margin-top: 12px; text-align: left; }
+.my-plant-photo { display: flex; align-items: center; justify-content: center; width: 52px; height: 52px; flex: none; border-radius: 26px; overflow: hidden; background: #edffe8; }
+.my-plant-photo > span { display: block; position: relative; width: 50px; height: 48px; overflow: hidden; }
+.my-plant-photo .my-original-plant { position: absolute; width: 175.99%; height: 120.25%; left: -59.66%; top: -4.13%; max-width: none; }
+.my-plant-photo.is-large { width: 84px; height: 84px; border-radius: 20px; }
+.my-plant-photo.is-large > span { width: 74px; height: 74px; }
+.my-plant-photo > img.is-user-photo { width: 100%; height: 100%; object-fit: cover; }
+.my-plant-row-copy { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; font-weight: 700; }
+.my-plant-row-copy strong { font-size: 16px; line-height: 22px; letter-spacing: -.32px; overflow-wrap: anywhere; }
+.my-plant-row-copy > span { font-size: 12px; line-height: 17px; letter-spacing: -.24px; color: #4b6a5f; }
+.my-list { width: 362px; border-radius: 24px; overflow: hidden; }
+.my-main-list { margin-top: 12px; }
+.my-main-list .my-list-row > span:first-child { font-weight: 700; }
+.my-list-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 56px; padding: 0 20px; text-align: left; background: transparent; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-list-row.is-muted > span:first-child { color: #8fa79d; }
+.my-row-value { color: #8fa79d; font-size: 14px; font-weight: 400; line-height: 20px; letter-spacing: -.28px; text-align: right; overflow-wrap: anywhere; }
+.my-label { color: #4b6a5f; font-size: 14px; font-weight: 600; line-height: 18px; letter-spacing: -.28px; margin: 0 0 10px !important; }
+.my-notification-section { margin-top: 30px; }
+.my-toggle { width: 44px; height: 26px; padding: 0; border-radius: 13px; background: transparent; flex: none; }
+.my-limit-chips { display: flex; gap: 6px; }
+.my-limit-chips button { border-radius: 99px; padding: 8px 16px; background: #fff; color: #4b6a5f; font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: -.28px; }
+.my-limit-chips button.is-selected { background: #dcff5c; color: #008a68; }
+.my-account-actions { margin-top: 12px; }
+.my-form { display: flex; flex-direction: column; align-items: stretch; gap: 16px; width: 362px; }
+.my-profile-avatar-edit { display: flex; flex-direction: column; gap: 8px; align-items: center; width: 100%; }
+.my-avatar-edit-button { width: 88px; height: 88px; border-radius: 44px; background: #edffe8; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.my-avatar-photo { width: 100%; height: 100%; object-fit: cover; }
+.my-profile-avatar-edit > button:last-of-type { background: transparent; color: #8ce60f; font-size: 12px; font-weight: 500; line-height: 17px; letter-spacing: -.24px; }
+.my-field { display: flex; flex-direction: column; gap: 8px; align-items: stretch; width: 100%; }
+.my-field > span { font-size: 14px; font-weight: 600; line-height: 18px; letter-spacing: -.28px; color: #4b6a5f; }
+.my-field > input, .my-field > select { width: 100%; min-width: 0; min-height: 52px; border: 1px solid #ffffff9e; border-radius: 28px; padding: 14px 16px; background: #ffffff9e; box-shadow: 0 10px 28px #1e3a1212; color: #0e2a22; font: inherit; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-field > input::placeholder { color: #8fa79d; opacity: 1; }
+.my-field > input:focus, .my-field > select:focus { outline: 2px solid #008a68; outline-offset: 2px; }
+.my-choices { display: flex; flex-wrap: wrap; gap: 8px; }
+.my-choices button { padding: 14px 18px; min-height: 50px; border-radius: 28px; background: #fff; color: #4b6a5f; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-choices button.is-selected { background: #caff00; color: #008a68; }
+.my-soft-button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 28px; padding: 14px 18px; background: #edffe8; color: #4b6a5f; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-soft-button:disabled { opacity: .6; cursor: wait; }
+.my-plants-page { display: flex; flex-direction: column; gap: 16px; }
+.my-plant-summary { display: flex; align-items: center; gap: 14px; padding: 16px; width: 362px; min-height: 118px; border-radius: 30px; }
+.my-plant-summary-copy { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; min-width: 0; }
+.my-day-badge { background: #caff00; border-radius: 99px; padding: 3px 8px; color: #008a68; font-size: 12px; line-height: 15px; letter-spacing: -.24px; font-weight: 500; }
+.my-plant-summary-copy h1 { font-size: 17px; font-weight: 700; line-height: 24px; letter-spacing: -.34px; overflow-wrap: anywhere; }
+.my-plant-summary-copy > p { font-size: 14px; line-height: 20px; letter-spacing: -.28px; color: #4b6a5f; }
+.my-stat-list { width: 362px; padding: 4px 16px; border-radius: 20px; }
+.my-stat-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 48px; padding: 14px 0; font-size: 14px; font-weight: 400; line-height: 20px; letter-spacing: -.28px; }
+.my-stat-row + .my-stat-row { border-top: 1px solid #dce8e2; }
+.my-stat-row > span:last-child { color: #8fa79d; text-align: right; overflow-wrap: anywhere; }
+.my-device-section { display: flex; flex-direction: column; gap: 10px; }
+.my-device-section .my-label { margin-bottom: 0 !important; }
+.my-device-row { display: flex; align-items: center; gap: 12px; width: 362px; min-height: 70px; padding: 14px 16px; border-radius: 30px; text-align: left; }
+.my-device-row-icon { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 20px; }
+.my-device-row-copy { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
+.my-device-row-copy > strong { font-size: 14px; font-weight: 600; line-height: 20px; letter-spacing: -.28px; }
+.my-device-row-copy > span { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 500; line-height: 17px; letter-spacing: -.24px; color: #8fa79d; }
+.my-disconnected-dot { display: inline-block; width: 6px; height: 6px; flex: none; border-radius: 50%; background: #8fa79d; }
+.my-danger-link { display: block; width: 100%; padding: 0; background: transparent; color: #d9483b; text-align: center; font-size: 14px; font-weight: 400; line-height: 20px; letter-spacing: -.28px; }
+.my-danger-link:disabled { opacity: .45; cursor: default; }
+.my-device-page { display: flex; flex-direction: column; gap: 16px; }
+.my-device-summary { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 24px 20px; width: 362px; min-height: 198px; border-radius: 24px; }
+.my-device-emblem { display: flex; align-items: center; justify-content: center; width: 80px; height: 80px; border-radius: 40px; background: #caff00; }
+.my-device-summary h1 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; }
+.my-device-connection-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; background: #edffe8; color: #008a68; font-size: 12px; font-weight: 500; line-height: 17px; letter-spacing: -.24px; }
+.my-empty-plants { border-radius: 24px; padding: 24px 20px; width: 362px; margin-top: 12px; text-align: center; }
+.my-empty-plants p { font-size: 16px; line-height: 24px; color: #4b6a5f; }
+.my-empty-plants .my-soft-button { margin-top: 16px; }
+.my-withdraw-notice { padding: 16px 18px; border-radius: 20px; background: #edffe8; font-size: 14px; line-height: 20px; letter-spacing: -.28px; }
+.my-withdraw-notice h2 { color: #008a68; font-size: 14px; font-weight: 600; line-height: 20px; }
+.my-withdraw-notice p { margin-top: 6px; color: #4b6a5f; }
+.my-withdraw-agreement { display: flex; align-items: center; gap: 10px; min-height: 24px; font-size: 14px; line-height: 20px; letter-spacing: -.28px; }
+.my-withdraw-agreement input { appearance: none; -webkit-appearance: none; margin: 0; width: 22px; height: 22px; border: 1.5px solid #c2d4cb; border-radius: 11px; background: #fff; flex: none; }
+.my-withdraw-agreement input:checked { border: 6px solid #008a68; background: #caff00; }
+.my-withdraw-agreement input:focus-visible { outline: 2px solid #008a68; outline-offset: 3px; }
+.my-withdraw-button { width: 362px; min-height: 50px; border-radius: 28px; padding: 14px 18px; background: #d9483b1f; color: #d9483b; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-withdraw-button:disabled { cursor: default; }
+.my-withdraw-button:not(:disabled) { background: #d9483b; color: #fff; }
+.my-overlay { position: absolute; top: 0; left: 0; width: 402px; z-index: 40; background: #00000073; display: flex; align-items: safe center; justify-content: center; padding: 20px 0; overflow-y: auto; }
+.my-quiet-overlay { align-items: flex-end; padding: 0; }
+.my-confirm-dialog { display: flex; flex-direction: column; align-items: center; gap: 18px; flex: none; width: 320px; border-radius: 28px; padding: 24px 20px; background: #fff; }
+.my-confirm-dialog h2 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; text-align: center; }
+.my-confirm-dialog > p { color: #4b6a5f; font-size: 14px; font-weight: 400; line-height: 20px; letter-spacing: -.28px; text-align: center; }
+.my-overlay-actions { display: flex; align-items: flex-start; gap: 10px; width: 100%; }
+.my-overlay-actions button { border-radius: 28px; padding: 14px 18px; min-height: 50px; background: #dce8e2; color: #8fa79d; font-size: 16px; font-weight: 500; line-height: 22px; letter-spacing: -.32px; }
+.my-overlay-actions button:last-child { background: #edffe8; color: #4b6a5f; }
+.my-confirm-dialog .my-overlay-actions button { flex: 1; }
+.my-overlay-actions button.my-destructive-confirm { background: #d9483b1f; color: #d9483b; }
+.my-quiet-sheet { flex: none; width: 402px; border-radius: 28px 28px 0 0; padding: 12px 20px 40px; background: #fff; display: flex; flex-direction: column; align-items: center; gap: 18px; }
+.my-sheet-handle { width: 40px; height: 4px; border-radius: 2px; background: #c2d4cb; }
+.my-quiet-heading { width: 100%; }
+.my-quiet-heading h2 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; }
+.my-quiet-heading p { margin-top: 4px; color: #4b6a5f; font-size: 14px; line-height: 20px; letter-spacing: -.28px; }
+.my-time-wheels { display: flex; align-items: flex-start; gap: 12px; width: 362px; }
+.my-time-wheel-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; flex: 1; min-width: 0; }
+.my-time-wheel-wrap > span { color: #8fa79d; font-size: 12px; line-height: 17px; letter-spacing: -.24px; font-weight: 500; }
+.my-time-wheel { width: 100%; height: 140px; padding: 50px 6px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; scroll-snap-type: y mandatory; border-radius: 20px; background: #f3f7f5; }
+.my-time-wheel::-webkit-scrollbar { display: none; }
+.my-time-wheel button { display: block; height: 40px; width: 100%; border-radius: 14px; padding: 0; background: transparent; color: #00402f; font-size: 14px; font-weight: 600; line-height: 20px; letter-spacing: -.28px; scroll-snap-align: center; }
+.my-time-wheel button.is-selected { background: #caff00; }
+.my-edit-plant-dialog { flex: none; width: 342px; padding: 24px 20px; border-radius: 28px; background: #fff; display: flex; flex-direction: column; gap: 16px; }
+.my-edit-plant-dialog h2 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; }
+.my-edit-plant-dialog .my-field > input, .my-edit-plant-dialog .my-field > select { background: #f3f7f5; }
+.my-edit-photo-button { display: flex; flex-direction: column; align-items: center; gap: 6px; background: transparent; color: #8fa79d; font-size: 12px; line-height: 17px; }
+
+.app-scroll.is-fixed-content .my-screen { height: 100%; max-height: 100%; min-height: 0; padding-top: 120px; padding-bottom: 142px; overflow: hidden; }
+.app-scroll.is-fixed-content .my-main { display: flex; flex-direction: column; }
+.app-scroll.is-fixed-content .my-profile-card { flex: 0 0 auto; min-height: 76px; padding: 14px 20px; }
+.app-scroll.is-fixed-content .my-section-heading { flex: 0 0 24px; }
+.my-main-plants { display: flex; flex-direction: column; min-height: 0; flex: 0 1 auto; gap: 10px; margin-top: 10px; }
+.my-main-plants .my-plant-row { margin-top: 0; flex: 1 1 86px; min-height: 58px; height: 86px; padding: 3px 16px; }
+.app-scroll.is-fixed-content .my-main-list { flex: 0 0 auto; }
+.app-scroll.is-fixed-content .my-notifications { display: flex; flex-direction: column; gap: clamp(12px,calc((var(--viewport-height) - 650px) * .12),30px); }
+.app-scroll.is-fixed-content .my-notification-section { margin-top: 0; }
+.app-scroll.is-fixed-content .my-notifications .my-list-row { min-height: clamp(42px,calc((var(--viewport-height) - 500px) * .15),56px); }

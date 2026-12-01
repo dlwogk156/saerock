@@ -1,0 +1,255 @@
+{
+  "id": "884:16064",
+  "name": "around / 미션 완료",
+  "rows": [
+    [
+      "884:16070",
+      "미션 완료!",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16071;884:21819",
+      "도전과제 인증",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16071;884:21820",
+      "나무 젓가락 지지대 만들기",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16071;884:21821",
+      "오래오래사라라와 함께한 지 221일",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16071;884:21823",
+      "SAEROCK",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16071;884:21824",
+      "2026.11.15",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16073;884:13663",
+      "확인",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16074;884:13667",
+      "인증 공유하기",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I924:25951;884:12844",
+      "미션 인증",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16077;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I1057:19371;884:12800",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I1057:19371;884:12804",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I1057:19371;884:12808",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I1057:19371;884:12812",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "884:16301",
+  "name": "my / 비밀번호 변경",
+  "rows": [
+    [
+      "884:16307",
+      "현재 비밀번호",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16308;884:21241",
+      "현재 비밀번호 입력",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:16310",
+      "새 비밀번호",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16311;884:21241",
+      "8자 이상, 영문·숫자 포함",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:16313",
+      "새 비밀번호 확인",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16314;884:21241",
+      "한 번 더 입력해 주세요",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16316;884:13667",
+      "변경하기",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16317;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I884:16318;884:12844",
+      "비밀번호 변경",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16320;884:12817",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:16320;884:12821",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:16320;884:12825",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:16320;884:12829",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

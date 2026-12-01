@@ -1,0 +1,27 @@
+{
+  "assets": [
+    {
+      "path": "assets/my-plant.png",
+      "bytes": 3711012,
+      "gzip_estimate_bytes": 3631428
+    },
+    {
+      "path": "assets/SUIT-Variable.ttf",
+      "bytes": 1585020,
+      "gzip_estimate_bytes": 806894
+    },
+    {
+      "path": "vendor/react.mjs",
+      "bytes": 661448,
+      "gzip_estimate_bytes": 117857
+    },
+    {
+      "path": "assets/touch/breath.mp4",
+      "bytes": 586349,
+      "gzip_estimate_bytes": 579271
+    }
+  ],
+  "dist_bytes": 7653576,
+  "standalone_bytes": 9911253,
+  "revision": "6e7609b9b3edcf61"
+}

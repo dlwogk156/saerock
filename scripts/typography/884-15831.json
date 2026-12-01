@@ -1,0 +1,636 @@
+{
+  "id": "884:15831",
+  "name": "touch / 세번째 새순 기록 (더보기)",
+  "rows": [
+    [
+      "I884:15833;884:13503",
+      "세번째 새순",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13506",
+      "공유하기",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13507",
+      "10월 21일 ~ 11월 6일",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;1158:23910",
+      "새록스톤이 찍은 사진이에요",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13513",
+      "교감",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13514",
+      "18회",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13516",
+      "물 주기",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13517",
+      "3회",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13519",
+      "창문 열기",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13520",
+      "5회",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13522;884:13543",
+      "11.06",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13522;884:13548",
+      "세번째 새순 발견",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13523;884:13535",
+      "11.03",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13523;884:13540",
+      "창문 열기",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13524;884:13535",
+      "10.30",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13524;884:13540",
+      "물 주기",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13525;884:13543",
+      "10.28",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13525;884:13548",
+      "바디필로우와 수면",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13526;884:13535",
+      "10.25",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13527;884:13543",
+      "10.21",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13527;884:13548",
+      "새순 #2 발견",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15833;884:13530",
+      "접기",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1003:6616;1003:6434",
+      "두번째 새순",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1003:6616;1003:6435",
+      "10월 21일",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1003:6622;1003:6518",
+      "첫번째 새순",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1003:6622;1003:6519",
+      "8월 1일",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15845;884:12871",
+      "saerock",
+      {
+        "family": "Comfortaa",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      27.75042152404785,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": -5
+      }
+    ],
+    [
+      "I884:15846;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15848;884:15024;884:14786",
+      "새순일지",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15848;884:15025;884:14782",
+      "오늘기록",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15848;884:15026;884:14782",
+      "대시보드",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15850;884:12783",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15850;884:12787",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15850;884:12791",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15850;884:12795",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

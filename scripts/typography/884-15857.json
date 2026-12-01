@@ -1,0 +1,612 @@
+{
+  "id": "884:15857",
+  "name": "around / 우리집 스캔결과 · 생성 완료",
+  "rows": [
+    [
+      "884:15863",
+      "우리집 도전과제",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15864",
+      "새록 스톤이 집 환경을 스캔하고\n도전과제를 생성했어요!",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15868",
+      "열린 과제",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15871",
+      "2 / 8",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23175;858:4015",
+      "도전과제 4",
+      {
+        "family": "Noto Sans KR",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23175;858:4016",
+      "나무젓가락 지지대 만들기",
+      {
+        "family": "Noto Sans KR",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      26,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23175;858:4045",
+      "도전 인증하기",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23175;858:4046",
+      "줄기가 길어 허리가 꺾이고 있어요. \n나무젓가락을 활용해 지지대를 만들어보세요.",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23177;858:4051",
+      "인증사진 업로드",
+      {
+        "family": "Noto Sans KR",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      26,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23177;858:4057",
+      "사진 업로드하기",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23177;858:4058",
+      "눌러서 사진을 찍거나 가져오세요",
+      {
+        "family": "Noto Sans KR",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1113:23512;1113:23177;858:4059",
+      "나무젓가락 지지대와 줄기가\n한 화면에 함께 보이도록 찍어주세요.",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15878",
+      "완료한 과제",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1002:6527;1002:6500",
+      "가습기 곁으로 옮기기",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1002:6527;1002:6501",
+      "10월 6일 열림",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15890",
+      "1",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15891",
+      "도전과제 3개를 완료하면\n새로운 호흡 사운드가 열려요",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15893",
+      "잠긴 과제",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I981:8259;981:8256",
+      "???",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15910;884:21219;884:21216",
+      "스캔하기",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I981:8283;981:8280",
+      "남향 큰 창",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I981:8286;981:8280",
+      "가습기",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I981:8289;981:8280",
+      "선풍기",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15942",
+      "우리집 스캔현황",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15943",
+      "플러스 버튼을 눌러 도구를 추가해보세요.",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15949",
+      "다시 스캔하기",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15950",
+      "집에 변화가 생겼나요? \n다시 스캔하고 재밌는 도전과제를 만나보세요.",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15954;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15955;884:12871",
+      "saerock",
+      {
+        "family": "Comfortaa",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      27.75042152404785,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": -5
+      }
+    ],
+    [
+      "I884:15957;884:12800",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15957;884:12804",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15957;884:12808",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15957;884:12812",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

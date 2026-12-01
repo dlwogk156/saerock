@@ -1,0 +1,78 @@
+{
+  "id": "884:16345",
+  "name": "my / 로그아웃 확인",
+  "rows": [
+    [
+      "884:16348",
+      "연결 해제 할까요?",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:16349",
+      "센서 연결을 해제하면 다시 등록해야 해요.",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16351;884:13663",
+      "취소",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:16352;884:13667",
+      "연결 해제",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ]
+  ]
+}

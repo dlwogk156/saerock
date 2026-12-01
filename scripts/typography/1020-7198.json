@@ -1,0 +1,75 @@
+{
+  "id": "1020:7198",
+  "name": "onboarding / 우리집 스캔 · 진행",
+  "rows": [
+    [
+      "1020:7201",
+      "우리집을 스캔해요",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      25,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "1020:7202",
+      "센서돌을 들고 방을 천천히 한 바퀴 돌아주세요",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1020:7204;884:12892",
+      "0%",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I1020:7205;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "saerock-onboarding-repair",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Complete Figma onboarding flow with original SVG assets and animation timing",
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "test": "node --test tests/onboarding.test.mjs tests/around.test.mjs tests/my.test.mjs tests/typography.test.mjs tests/touch.test.mjs tests/performance.test.mjs tests/stage.test.mjs",
+    "start": "python3 -m http.server 8766 --directory dist --bind 127.0.0.1"
+  }
+}

@@ -1,0 +1,179 @@
+<div data-layer="my / 식물 관리" className="My" style={{width: 402, height: 874, minHeight: 874, paddingTop: 128, paddingBottom: 126, paddingLeft: 20, paddingRight: 20, position: 'relative', background: '#F3F7F5', overflow: 'hidden', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 12, display: 'inline-flex'}}>
+  <div data-layer="Content" className="Content" style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 16, display: 'flex'}}>
+    <div data-layer="plant" className="Plant" style={{alignSelf: 'stretch', padding: 16, background: 'rgba(255, 255, 255, 0.62)', boxShadow: '0px 10px 28px rgba(30, 58, 18, 0.07)', borderRadius: 30, outline: '1px rgba(255, 255, 255, 0.62) solid', outlineOffset: '-1px', backdropFilter: 'blur(12px)', justifyContent: 'flex-start', alignItems: 'center', gap: 14, display: 'inline-flex'}}>
+      <div data-layer="image" className="Image" style={{width: 84, height: 84, background: '#EDFFE8', overflow: 'hidden', borderRadius: 20, justifyContent: 'center', alignItems: 'center', display: 'flex'}}>
+        <img data-layer="plant" className="Plant" style={{width: 74, height: 74}} src="data:image/png;base64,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" />
+      </div>
+      <div data-layer="text" className="Text" style={{flex: '1 1 0', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 4, display: 'inline-flex'}}>
+        <div data-layer="tag" className="Tag" style={{paddingLeft: 8, paddingRight: 8, paddingTop: 3, paddingBottom: 3, background: '#CAFF00', borderRadius: 99, justifyContent: 'flex-start', alignItems: 'flex-start', display: 'inline-flex'}}>
+          <div data-layer="D+221" className="D221" style={{color: '#008A68', fontSize: 12, fontFamily: 'SUIT', fontWeight: '500', lineHeight: 16.80, wordWrap: 'break-word'}}>D+221</div>
+        </div>
+        <div data-layer="오래오래사라라" style={{color: '#0E2A22', fontSize: 17, fontFamily: 'SUIT', fontWeight: '700', lineHeight: 23.80, wordWrap: 'break-word'}}>오래오래사라라</div>
+        <div data-layer="필레아 페페 · 거실 창가" style={{color: '#4B6A5F', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>필레아 페페 · 거실 창가</div>
+      </div>
+    </div>
+    <div data-layer="section 정보" className="Section" style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10, display: 'flex'}}>
+      <div data-layer="식물 정보" style={{color: '#4B6A5F', fontSize: 14, fontFamily: 'SUIT', fontWeight: '600', lineHeight: 19.60, wordWrap: 'break-word'}}>식물 정보</div>
+      <div data-layer="list" className="List" style={{alignSelf: 'stretch', paddingLeft: 16, paddingRight: 16, paddingTop: 4, paddingBottom: 4, background: 'rgba(255, 255, 255, 0.62)', boxShadow: '0px 10px 28px rgba(30, 58, 18, 0.07)', borderRadius: 20, outline: '1px rgba(255, 255, 255, 0.62) solid', outlineOffset: '-1px', backdropFilter: 'blur(12px)', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', display: 'flex'}}>
+        <div data-layer="식물 종류" style={{alignSelf: 'stretch', paddingTop: 14, paddingBottom: 14, justifyContent: 'flex-start', alignItems: 'center', gap: 8, display: 'inline-flex'}}>
+          <div data-layer="식물 종류" style={{flex: '1 1 0', color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>식물 종류</div>
+          <div data-layer="필레아 페페" style={{color: '#8FA79D', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>필레아 페페</div>
+        </div>
+        <div data-layer="divider" className="Divider" style={{alignSelf: 'stretch', height: 1, background: '#DCE8E2'}} />
+        <div data-layer="함께한 날" style={{alignSelf: 'stretch', paddingTop: 14, paddingBottom: 14, justifyContent: 'flex-start', alignItems: 'center', gap: 8, display: 'inline-flex'}}>
+          <div data-layer="함께한 날" style={{flex: '1 1 0', color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>함께한 날</div>
+          <div data-layer="221일" style={{color: '#8FA79D', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>221일</div>
+        </div>
+        <div data-layer="divider" className="Divider" style={{alignSelf: 'stretch', height: 1, background: '#DCE8E2'}} />
+        <div data-layer="키운 기간" style={{alignSelf: 'stretch', paddingTop: 14, paddingBottom: 14, justifyContent: 'flex-start', alignItems: 'center', gap: 8, display: 'inline-flex'}}>
+          <div data-layer="키운 기간" style={{flex: '1 1 0', color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>키운 기간</div>
+          <div data-layer="1~3년" className="3" style={{color: '#8FA79D', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>1~3년</div>
+        </div>
+        <div data-layer="divider" className="Divider" style={{alignSelf: 'stretch', height: 1, background: '#DCE8E2'}} />
+        <div data-layer="새순 기록" style={{alignSelf: 'stretch', paddingTop: 14, paddingBottom: 14, justifyContent: 'flex-start', alignItems: 'center', gap: 8, display: 'inline-flex'}}>
+          <div data-layer="새순 기록" style={{flex: '1 1 0', color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>새순 기록</div>
+          <div data-layer="3개" style={{color: '#8FA79D', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>3개</div>
+        </div>
+      </div>
+    </div>
+    <div data-layer="section 디바이스" className="Section" style={{alignSelf: 'stretch', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10, display: 'flex'}}>
+      <div data-layer="연결된 디바이스" style={{color: '#4B6A5F', fontSize: 14, fontFamily: 'SUIT', fontWeight: '600', lineHeight: 19.60, wordWrap: 'break-word'}}>연결된 디바이스</div>
+      <div data-layer="센서돌" style={{alignSelf: 'stretch', paddingLeft: 16, paddingRight: 16, paddingTop: 14, paddingBottom: 14, background: 'rgba(255, 255, 255, 0.62)', boxShadow: '0px 10px 28px rgba(30, 58, 18, 0.07)', borderRadius: 30, outline: '1px rgba(255, 255, 255, 0.62) solid', outlineOffset: '-1px', backdropFilter: 'blur(12px)', justifyContent: 'flex-start', alignItems: 'center', gap: 12, display: 'inline-flex'}}>
+        <div data-layer="icon" className="Icon" style={{width: 40, height: 40, borderRadius: 20, justifyContent: 'center', alignItems: 'center', display: 'flex'}}>
+          <div data-svg-wrapper data-layer="icon/leaf" data-type="leaf" className="IconLeaf" style={{position: 'relative'}}>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1 1H7C13.6274 1 19 6.37258 19 13V19H13C6.37258 19 1 13.6274 1 7V1Z" fill="#006F54"/>
+            </svg>
+          </div>
+        </div>
+        <div data-layer="text" className="Text" style={{flex: '1 1 0', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 2, display: 'inline-flex'}}>
+          <div data-layer="센서돌" style={{color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '600', lineHeight: 19.60, wordWrap: 'break-word'}}>센서돌</div>
+          <div data-layer="status" className="Status" style={{justifyContent: 'flex-start', alignItems: 'center', gap: 6, display: 'inline-flex'}}>
+            <div data-svg-wrapper data-layer="Ellipse" className="Ellipse">
+              <svg width="6" height="6" viewBox="0 0 6 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="3" cy="3" r="3" fill="#8CE60F"/>
+              </svg>
+            </div>
+            <div data-layer="연결됨 · 배터리 82%" className="82" style={{color: '#8FA79D', fontSize: 12, fontFamily: 'SUIT', fontWeight: '500', lineHeight: 16.80, wordWrap: 'break-word'}}>연결됨 · 배터리 82%</div>
+          </div>
+        </div>
+        <div data-svg-wrapper data-layer="icon/arrow right" data-type="arrow right" className="IconArrowRight" style={{position: 'relative'}}>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5.52729 3.52925C5.78764 3.2689 6.20965 3.2689 6.47 3.52925L10.47 7.52925C10.723 7.78227 10.7309 8.19014 10.4882 8.45307L6.48823 12.7864C6.23846 13.0567 5.81662 13.0732 5.54617 12.8235C5.27591 12.5737 5.25942 12.1519 5.50906 11.8815L9.07417 8.01883L5.52729 4.47195C5.26694 4.21161 5.26694 3.7896 5.52729 3.52925Z" fill="#8FA79D"/>
+          </svg>
+        </div>
+      </div>
+      <div data-layer="바디필로우" style={{alignSelf: 'stretch', paddingLeft: 16, paddingRight: 16, paddingTop: 14, paddingBottom: 14, background: 'rgba(255, 255, 255, 0.62)', boxShadow: '0px 10px 28px rgba(30, 58, 18, 0.07)', borderRadius: 30, outline: '1px rgba(255, 255, 255, 0.62) solid', outlineOffset: '-1px', backdropFilter: 'blur(12px)', justifyContent: 'flex-start', alignItems: 'center', gap: 12, display: 'inline-flex'}}>
+        <div data-layer="icon" className="Icon" style={{width: 40, height: 40, borderRadius: 20, justifyContent: 'center', alignItems: 'center', display: 'flex'}}>
+          <div data-svg-wrapper data-layer="icon/sleep" data-type="sleep" className="IconSleep" style={{position: 'relative'}}>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10.653 3.19821C12.2004 1.49277 14.8941 1.31478 16.6701 2.80065C18.4461 4.28654 18.6315 6.87321 17.0841 8.57866C16.0083 9.76421 14.8378 11.468 14.5845 13.0216C14.4046 14.1252 13.9092 15.195 13.0886 16.0995C10.7675 18.6577 6.72599 18.9251 4.06196 16.6962C1.39799 14.4674 1.12042 10.5866 3.44148 8.0284C4.26227 7.12384 5.29807 6.50597 6.41199 6.18364C7.97976 5.72999 9.57746 4.38378 10.653 3.19821Z" fill="#008A68"/>
+            </svg>
+          </div>
+        </div>
+        <div data-layer="text" className="Text" style={{flex: '1 1 0', flexDirection: 'column', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 2, display: 'inline-flex'}}>
+          <div data-layer="바디필로우" style={{color: '#0E2A22', fontSize: 14, fontFamily: 'SUIT', fontWeight: '600', lineHeight: 19.60, wordWrap: 'break-word'}}>바디필로우</div>
+          <div data-layer="status" className="Status" style={{justifyContent: 'flex-start', alignItems: 'center', gap: 6, display: 'inline-flex'}}>
+            <div data-svg-wrapper data-layer="Ellipse" className="Ellipse">
+              <svg width="6" height="6" viewBox="0 0 6 6" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="3" cy="3" r="3" fill="#8CE60F"/>
+              </svg>
+            </div>
+            <div data-layer="연결됨 · 배터리 64%" className="64" style={{color: '#8FA79D', fontSize: 12, fontFamily: 'SUIT', fontWeight: '500', lineHeight: 16.80, wordWrap: 'break-word'}}>연결됨 · 배터리 64%</div>
+          </div>
+        </div>
+        <div data-svg-wrapper data-layer="icon/arrow right" data-type="arrow right" className="IconArrowRight" style={{position: 'relative'}}>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M5.52729 3.52925C5.78764 3.2689 6.20965 3.2689 6.47 3.52925L10.47 7.52925C10.723 7.78227 10.7309 8.19014 10.4882 8.45307L6.48823 12.7864C6.23846 13.0567 5.81662 13.0732 5.54617 12.8235C5.27591 12.5737 5.25942 12.1519 5.50906 11.8815L9.07417 8.01883L5.52729 4.47195C5.26694 4.21161 5.26694 3.7896 5.52729 3.52925Z" fill="#8FA79D"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div data-layer="actions" className="Actions" style={{alignSelf: 'stretch', justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10, display: 'inline-flex'}}>
+      <div data-layer="Onboarding Nav Button" data-state="Default" data-type="Next" className="OnboardingNavButton" style={{paddingLeft: 18, paddingRight: 18, paddingTop: 14, paddingBottom: 14, background: '#EDFFE8', borderRadius: 28, justifyContent: 'center', alignItems: 'center', display: 'flex'}}>
+        <div data-layer="label" className="Label" style={{color: '#4B6A5F', fontSize: 16, fontFamily: 'SUIT', fontWeight: '500', lineHeight: 22.40, wordWrap: 'break-word'}}>식물 정보 수정</div>
+      </div>
+    </div>
+    <div data-layer="delete" className="Delete" style={{alignSelf: 'stretch', justifyContent: 'center', alignItems: 'flex-start', display: 'inline-flex'}}>
+      <div data-layer="삭제" style={{color: '#D9483B', fontSize: 14, fontFamily: 'SUIT', fontWeight: '400', lineHeight: 19.60, wordWrap: 'break-word'}}>이 식물 삭제하기</div>
+    </div>
+  </div>
+  <div data-layer="상단 고정 배경" style={{width: 402, height: 144, left: 0, top: 0, position: 'absolute', background: 'linear-gradient(180deg, #F3F7F5 0%, rgba(243, 247, 245, 0) 100%)', backdropFilter: 'blur(0px)'}} />
+  <div data-layer="Status Bar - iPhone" className="StatusBarIphone" style={{width: 402, height: 62, paddingTop: 3, paddingLeft: 8, paddingRight: 8, left: 0, top: 0, position: 'absolute', justifyContent: 'center', alignItems: 'center', display: 'inline-flex'}}>
+    <div data-layer="Time" className="Time" style={{flex: '1 1 0', height: 13, justifyContent: 'center', alignItems: 'center', display: 'flex'}}>
+      <div data-layer="Time" className="Time" style={{textAlign: 'center', color: 'black', fontSize: 17.67, fontFamily: 'SF Pro', fontWeight: '590', lineHeight: 22, wordWrap: 'break-word'}}>9:41</div>
+    </div>
+    <div data-layer="Frame" className="Frame" style={{alignSelf: 'stretch', paddingTop: 11, justifyContent: 'flex-start', alignItems: 'flex-start', gap: 10, display: 'flex'}}>
+      <div data-layer="Dynamic Island" className="DynamicIsland" style={{width: 95, height: 36.67, background: 'black', borderRadius: 100}} />
+    </div>
+    <div data-layer="Levels" className="Levels" style={{flex: '1 1 0', justifyContent: 'center', alignItems: 'center', gap: 8, display: 'flex'}}>
+      <div data-svg-wrapper data-layer="Cellular Connection" className="CellularConnection">
+        <svg width="21" height="15" viewBox="0 0 21 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 10.3327C0 9.4122 0.746185 8.66602 1.66665 8.66602V8.66602C2.58712 8.66602 3.3333 9.4122 3.3333 10.3327V13.3327C3.3333 14.2531 2.58712 14.9993 1.66665 14.9993V14.9993C0.746185 14.9993 0 14.2531 0 13.3327V10.3327Z" fill="black"/>
+        <path d="M5.66797 7.99673C5.66797 7.07626 6.41415 6.33008 7.33462 6.33008V6.33008C8.25508 6.33008 9.00127 7.07626 9.00127 7.99673V13.3334C9.00127 14.2539 8.25508 15.0001 7.33462 15.0001V15.0001C6.41415 15.0001 5.66797 14.2539 5.66797 13.3334V7.99673Z" fill="black"/>
+        <path d="M11.332 5.66665C11.332 4.74618 12.0782 4 12.9987 4V4C13.9191 4 14.6653 4.74618 14.6653 5.66665V13.3334C14.6653 14.2538 13.9191 15 12.9987 15V15C12.0782 15 11.332 14.2538 11.332 13.3334V5.66665Z" fill="black"/>
+        <path d="M17 3.00063C17 2.08017 17.7462 1.33398 18.6667 1.33398V1.33398C19.5871 1.33398 20.3333 2.08017 20.3333 3.00063V13.334C20.3333 14.2545 19.5871 15.0006 18.6667 15.0006V15.0006C17.7462 15.0006 17 14.2545 17 13.334V3.00063Z" fill="black"/>
+        </svg>
+      </div>
+      <div data-svg-wrapper data-layer="Wifi" className="Wifi">
+        <svg width="20" height="15" viewBox="0 0 20 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0.415933 5.54283C0.902185 6.04412 1.66017 5.95818 2.27513 5.41393C4.30595 3.58064 6.83731 2.63535 9.66901 2.63535C12.5007 2.63535 15.0464 3.60928 17.0629 5.41393C17.6636 5.97251 18.4215 6.0298 18.9221 5.54283C19.4226 5.02722 19.4942 4.2538 18.9793 3.70954C16.8341 1.51819 13.3302 0 9.66901 0C6.00783 0 2.48965 1.53251 0.358727 3.72387C-0.156127 4.2538 -0.0989213 5.02722 0.415933 5.55715V5.54283ZM3.94841 9.13779C4.50617 9.68205 5.22124 9.62476 5.85051 9.10915C6.88022 8.29276 8.25316 7.73418 9.66901 7.7485C11.0706 7.7485 12.4435 8.29276 13.4875 9.12347C14.1168 9.63908 14.8605 9.66773 15.4039 9.12347C15.9331 8.57921 16.0189 7.7485 15.4611 7.23289C14.0739 5.98683 11.9859 5.11315 9.68332 5.11315C7.38077 5.11315 5.27845 5.98683 3.9055 7.23289C3.41925 7.69121 3.31914 8.47896 3.96271 9.13779H3.94841ZM8.72511 13.8929C9.34008 14.4801 9.98365 14.4801 10.5986 13.8929L11.757 12.7757C12.372 12.1742 12.5007 11.4151 11.7999 10.8995C11.2136 10.4841 10.4699 10.212 9.66901 10.212C8.86813 10.212 8.11015 10.4841 7.53809 10.9138C6.83731 11.4151 6.98033 12.1885 7.59529 12.7757L8.73942 13.8929H8.72511Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+        </svg>
+      </div>
+      <div data-svg-wrapper data-layer="Battery" className="Battery">
+        <svg width="30" height="14" viewBox="0 0 30 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0 6.4C0 4.15979 0 3.03969 0.435974 2.18404C0.819467 1.43139 1.43139 0.819467 2.18404 0.435974C3.03969 0 4.15979 0 6.4 0H19.933C22.1732 0 23.2933 0 24.149 0.435974C24.9016 0.819467 25.5135 1.43139 25.897 2.18404C26.333 3.03969 26.333 4.15979 26.333 6.4V7.26666C26.333 9.50687 26.333 10.627 25.897 11.4826C25.5135 12.2353 24.9016 12.8472 24.149 13.2307C23.2933 13.6667 22.1732 13.6667 19.933 13.6667H6.4C4.15979 13.6667 3.03969 13.6667 2.18404 13.2307C1.43139 12.8472 0.819467 12.2353 0.435974 11.4826C0 10.627 0 9.50687 0 7.26666V6.4Z" fill="black"/>
+        <path d="M27.332 4.33398V9.33398C27.9335 9.19648 29.332 8.08398 29.332 6.83398C29.332 5.58398 27.9335 4.47148 27.332 4.33398Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div data-layer="Header/style1" data-color="Black" data-type="1BTN_left" className="HeaderStyle1" style={{width: 402, height: 50, padding: 10, left: 0, top: 62, position: 'absolute', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 10, display: 'flex'}}>
+    <div data-layer="content area" className="ContentArea" style={{alignSelf: 'stretch', justifyContent: 'flex-start', alignItems: 'center', gap: 10, display: 'inline-flex'}}>
+      <div data-svg-wrapper data-layer="icon" data-type="arrow left" className="Icon" style={{position: 'relative'}}>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M13.2927 5.29289C13.6832 4.90237 14.3162 4.90237 14.7068 5.29289C15.0973 5.68342 15.0973 6.31643 14.7068 6.70696L9.38548 12.0273L14.7341 17.8212C15.1086 18.2269 15.0838 18.8596 14.6785 19.2343C14.2728 19.6088 13.64 19.584 13.2654 19.1786L7.26537 12.6786C6.90131 12.2842 6.91318 11.6724 7.29271 11.2929L13.2927 5.29289Z" fill="black"/>
+        </svg>
+      </div>
+      <div data-layer="헤더 텍스트" style={{width: 310, textAlign: 'center', color: '#0E2A22', fontSize: 17, fontFamily: 'SUIT', fontWeight: '700', lineHeight: 23.80, wordWrap: 'break-word'}}>내 식물</div>
+    </div>
+  </div>
+  <div data-layer="GNB" data-property-1="My" className="Gnb" style={{width: 341, height: 74, paddingLeft: 28, paddingRight: 28, paddingTop: 8, paddingBottom: 8, left: 30.50, top: 764, position: 'absolute', background: 'rgba(255, 255, 255, 0.62)', boxShadow: '0px 10px 28px rgba(30, 58, 18, 0.07)', borderRadius: 37, outline: '1px rgba(255, 255, 255, 0.62) solid', outlineOffset: '-1px', backdropFilter: 'blur(12px)', justifyContent: 'space-between', alignItems: 'center', display: 'inline-flex'}}>
+    <div data-layer="Frame 2085668684" className="Frame2085668684" style={{width: 72, height: 58, borderRadius: 29, flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 1, display: 'inline-flex'}}>
+      <div data-svg-wrapper data-layer="icon_30X30" className="Icon30x30" style={{position: 'relative'}}>
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M25.0918 10.9742C25.8226 11.5426 26.25 12.4165 26.25 13.3423V24.875C26.25 25.9796 25.3546 26.875 24.25 26.875H19.75C19.1977 26.875 18.75 26.4273 18.75 25.875V21.375C18.75 20.2704 17.8546 19.375 16.75 19.375H13.25C12.1454 19.375 11.25 20.2704 11.25 21.375V25.875C11.25 26.4273 10.8023 26.875 10.25 26.875H5.75C4.64543 26.875 3.75 25.9796 3.75 24.875V13.3423C3.75 12.4165 4.17742 11.5426 4.90818 10.9742L13.1582 4.55753C14.2415 3.71494 15.7585 3.71494 16.8418 4.55753L25.0918 10.9742Z" fill="#008A68"/>
+        </svg>
+      </div>
+      <div data-layer="home" className="Home" style={{alignSelf: 'stretch', textAlign: 'center', color: '#008A68', fontSize: 12, fontFamily: 'THICCCBOI', fontWeight: '600', lineHeight: 18, wordWrap: 'break-word'}}>home</div>
+    </div>
+    <div data-layer="Frame 2085668685" className="Frame2085668685" style={{width: 72, height: 58, borderRadius: 29, flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 1, display: 'inline-flex'}}>
+      <div data-svg-wrapper data-layer="icon_30X30" className="Icon30x30" style={{position: 'relative'}}>
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15.9795 4.79732C18.3006 2.23915 22.3411 1.97217 25.0051 4.20097C27.6692 6.42982 27.9472 10.3098 25.6262 12.868C24.0125 14.6463 22.2567 17.202 21.8768 19.5324C21.607 21.1878 20.8638 22.7925 19.6328 24.1493C16.1512 27.9866 10.089 28.3876 6.09294 25.0444C2.09699 21.7011 1.68064 15.8798 5.16221 12.0426C6.39341 10.6858 7.9471 9.75895 9.61799 9.27546C11.9696 8.59499 14.3662 6.57567 15.9795 4.79732Z" fill="#008A68"/>
+        </svg>
+      </div>
+      <div data-layer="touch" className="Touch" style={{alignSelf: 'stretch', textAlign: 'center', color: '#008A68', fontSize: 12, fontFamily: 'THICCCBOI', fontWeight: '600', lineHeight: 18, wordWrap: 'break-word'}}>touch</div>
+    </div>
+    <div data-layer="Frame 2085668686" className="Frame2085668686" style={{width: 72, height: 58, borderRadius: 29, flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 1, display: 'inline-flex'}}>
+      <div data-svg-wrapper data-layer="icon_30X30" className="Icon30x30" style={{position: 'relative'}}>
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6.33135 2.93296C6.78268 2.41297 7.5665 2.41297 8.01783 2.93296C9.31989 4.43454 11.6747 7.66414 11.736 11.4201C15.4763 7.96665 20.5285 5.8489 26.0876 5.8489C26.8079 5.8489 27.3918 6.41817 27.392 7.12005C27.392 7.82208 26.808 8.39119 26.0876 8.39119C16.0026 8.39119 7.82696 16.3589 7.82677 26.1872C7.82677 26.8893 7.24279 27.4584 6.52242 27.4584C5.80205 27.4584 5.21807 26.8893 5.21807 26.1872C5.21811 24.0441 5.55937 21.9787 6.18996 20.0388C4.84785 18.4524 2.60938 15.2552 2.60938 11.5691C2.60952 7.74965 5.01211 4.45436 6.33135 2.93296Z" fill="#008A68"/>
+        <path d="M14.3612 14.8189C17.5449 12.7249 21.7162 12.9876 23.7006 13.2734C24.3579 13.3684 24.7709 13.9658 24.6151 14.5955C24.1449 16.4961 22.8346 20.3642 19.6512 22.4582C16.468 24.5518 12.2977 24.2895 10.3132 24.0037C9.65548 23.909 9.24151 23.3115 9.39733 22.6817C9.8675 20.7812 11.1776 16.9131 14.3612 14.8189Z" fill="#008A68"/>
+        </svg>
+      </div>
+      <div data-layer="around" className="Around" style={{alignSelf: 'stretch', textAlign: 'center', color: '#008A68', fontSize: 12, fontFamily: 'THICCCBOI', fontWeight: '600', lineHeight: 18, wordWrap: 'break-word'}}>around</div>
+    </div>
+    <div data-layer="Frame 2085668687" className="Frame2085668687" style={{width: 72, height: 58, background: '#008A68', borderRadius: 29, flexDirection: 'column', justifyContent: 'center', alignItems: 'center', gap: 1, display: 'inline-flex'}}>
+      <div data-svg-wrapper data-layer="icon_30X30" className="Icon30x30" style={{position: 'relative'}}>
+        <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M15.0004 3.75C18.656 3.75 21.6196 6.82804 21.6196 10.625C21.6196 13.2698 20.1807 15.564 18.0727 16.7139C18.4357 16.8254 18.7939 16.9554 19.145 17.1064C20.459 17.6718 21.6539 18.5003 22.6596 19.5449C23.6652 20.5895 24.463 21.8296 25.0073 23.1943C25.033 23.2587 25.058 23.3213 25.0825 23.3809C25.7129 24.9129 24.4883 26.25 22.8315 26.25H7.16939C5.51277 26.2499 4.28807 24.9128 4.91841 23.3809C4.94292 23.3213 4.96792 23.2587 4.9936 23.1943C5.53791 21.8295 6.33655 20.5895 7.34224 19.5449C8.34794 18.5004 9.54193 17.6718 10.8559 17.1064C11.2067 16.9555 11.5645 16.8254 11.9272 16.7139C9.81966 15.5638 8.3813 13.2694 8.3813 10.625C8.3813 6.82805 11.3449 3.75002 15.0004 3.75Z" fill="white"/>
+        </svg>
+      </div>
+      <div data-layer="my" className="My" style={{alignSelf: 'stretch', textAlign: 'center', color: 'white', fontSize: 12, fontFamily: 'THICCCBOI', fontWeight: '600', lineHeight: 18, wordWrap: 'break-word'}}>my</div>
+    </div>
+  </div>
+  <div data-layer="Home Indicator" className="HomeIndicator" style={{width: 393, height: 21, left: 4.50, top: 853, position: 'absolute'}}>
+    <div data-layer="Home Indicator" className="HomeIndicator" style={{width: 139, height: 5, left: 266, top: 13, position: 'absolute', transform: 'rotate(180deg)', transformOrigin: 'top left', background: 'black', borderRadius: 100}} />
+  </div>
+</div>

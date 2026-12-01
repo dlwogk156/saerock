@@ -1,0 +1,326 @@
+{
+  "id": "884:16094",
+  "name": "my / 알림 · 방해 금지",
+  "texts": [
+    {
+      "id": "884:16100",
+      "text": "알림 받기",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16102;884:13118",
+      "text": "불편 신호 알림",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16103;884:13118",
+      "text": "새 일지 알림",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16104;884:13118",
+      "text": "도전과제 알림",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16106",
+      "text": "하루 알림 상한",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16108;884:13065",
+      "text": "3회",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16109;884:13067",
+      "text": "5회",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16110;884:13067",
+      "text": "제한 없음",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16112",
+      "text": "방해 금지",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16114;884:13118",
+      "text": "방해 금지 시간",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16115;884:13121",
+      "text": "시간",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16115;884:13122",
+      "text": "오후 11:00 ~ 오전 7:00",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16116;981:8547",
+      "text": "9:41",
+      "size": 17.670000076293945,
+      "weight": 590,
+      "line": {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      "spacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16117;884:12844",
+      "text": "알림 · 방해 금지",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16119;884:12817",
+      "text": "home",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16119;884:12821",
+      "text": "touch",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16119;884:12825",
+      "text": "around",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16119;884:12829",
+      "text": "my",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  ]
+}

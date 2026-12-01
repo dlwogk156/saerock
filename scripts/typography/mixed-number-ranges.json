@@ -1,0 +1,56 @@
+[
+  {
+    "id": "I936:5579;936:5555",
+    "segments": [
+      {
+        "characters": "7일 중 3",
+        "start": 0,
+        "end": 6,
+        "fontSize": 26,
+        "fontName": {
+          "family": "SUIT",
+          "style": "Medium"
+        },
+        "fontWeight": 500
+      },
+      {
+        "characters": "일",
+        "start": 6,
+        "end": 7,
+        "fontSize": 26,
+        "fontName": {
+          "family": "SUIT",
+          "style": "ExtraBold"
+        },
+        "fontWeight": 800
+      }
+    ]
+  },
+  {
+    "id": "I965:30137;965:30136",
+    "segments": [
+      {
+        "characters": "31일 중 ",
+        "start": 0,
+        "end": 6,
+        "fontSize": 26,
+        "fontName": {
+          "family": "SUIT",
+          "style": "Medium"
+        },
+        "fontWeight": 500
+      },
+      {
+        "characters": "20일",
+        "start": 6,
+        "end": 9,
+        "fontSize": 26,
+        "fontName": {
+          "family": "SUIT",
+          "style": "ExtraBold"
+        },
+        "fontWeight": 800
+      }
+    ]
+  }
+]

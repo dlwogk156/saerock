@@ -1,0 +1,20 @@
+{
+  "automated_checks": 69,
+  "passed": 69,
+  "scope": "Onboarding/home/Around regression; all routes SSR; My preferences, quiet hours, profile/password validation, plant editing/removal and home propagation, device connection state, asset dimensions and dialogs",
+  "latest_home_change_qc": "Toast regression tested; browser interaction and visual comparison remain unverified.",
+  "latest_home_screens": ["notifications", "add-plant", "empty", "discomfort", "newleaf"],
+  "cross_tab_connections": "Home, Around and My connected through GNB; home device cards open My; plant and device states shared. touch pending.",
+  "my": "Main, profile, notifications, quiet hours, account, password, plants, plant add/edit/delete, stone/pillow details, disconnect, logout, withdrawal and confirmation",
+  "my_account_operations": "UI simulations only; no real authentication/password change/account deletion",
+  "claude_resume_automation": "Disabled at user request; My implemented by Codex",
+  "around": "Five Figma screens plus a custom rescan screen; image selection, card flip, completed mission state, tool addition and native share fallback implemented",
+  "around_recognition": "4.6-second UI simulation only, no AI recognition or server upload",
+  "browser_visual_qa": "not completed; scroll geometry and real-device behavior require browser verification",
+  "device_and_account_integrations": "simulated; no backend connected",
+  "original_files_modified": false,
+  "audio": "UI simulation only; no source audio files",
+  "gnb_shadow": "Full SVG filter bounds included; 397x136 canvas and footer padding",
+  "header": "Transparent background blur; no color fill",
+  "gnb_background_opacity": 0.9
+}

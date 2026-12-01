@@ -1,0 +1,168 @@
+/* Generated from original Figma component coordinates. Do not hand-edit. */
+.character-face { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-name: character-face; }
+@keyframes character-face {
+  0.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: linear; }
+  20.74688797% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: ease-in; }
+  22.40663900% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: linear; }
+  22.61410788% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: ease-out; }
+  25.10373444% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: linear; }
+  35.47717842% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: ease-in-out; }
+  50.00000000% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: linear; }
+  70.74688797% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: ease-in; }
+  72.40663900% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: linear; }
+  72.61410788% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: ease-out; }
+  75.10373444% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: linear; }
+  85.47717842% { transform: matrix(0.99254614,0.12186934,-0.12186934,0.99254614,51.00225449,185.39151001); animation-timing-function: ease-in-out; }
+  100.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,16.00000000,230.00000000); animation-timing-function: linear; }
+}
+.character-eye2 { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-name: character-eye2; }
+@keyframes character-eye2 {
+  0.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-timing-function: linear; }
+  20.74688797% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-timing-function: ease-in; }
+  22.40663900% { transform: matrix(1.07053187,-0.09173194,-0.09173194,0.32360079,546.25114043,391.08141126); animation-timing-function: linear; }
+  22.61410788% { transform: matrix(1.07053187,-0.09173194,-0.09173194,0.32360079,546.25114043,391.08141126); animation-timing-function: ease-out; }
+  25.10373444% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-timing-function: linear; }
+  35.47717842% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-timing-function: ease-in-out; }
+  50.00000000% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,563.13409773,330.95460483); animation-timing-function: linear; }
+  70.74688797% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,563.13409773,330.95460483); animation-timing-function: ease-in; }
+  72.40663900% { transform: matrix(1.07373159,0.03941684,-0.13048520,0.31000940,559.13263043,409.98315796); animation-timing-function: linear; }
+  72.61410788% { transform: matrix(1.07373159,0.03941684,-0.13048520,0.31000940,559.13263043,409.98315796); animation-timing-function: ease-out; }
+  75.10373444% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,563.13409773,330.95460483); animation-timing-function: linear; }
+  85.47717842% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,563.13409773,330.95460483); animation-timing-function: ease-in-out; }
+  100.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,542.05407715,312.06466247); animation-timing-function: linear; }
+}
+.character-eye1 { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-name: character-eye1; }
+@keyframes character-eye1 {
+  0.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-timing-function: linear; }
+  20.74688797% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-timing-function: ease-in; }
+  22.40663900% { transform: matrix(1.07053187,-0.09173194,-0.09173194,0.32360079,421.49552520,394.25813856); animation-timing-function: linear; }
+  22.61410788% { transform: matrix(1.07053187,-0.09173194,-0.09173194,0.32360079,421.49552520,394.25813856); animation-timing-function: ease-out; }
+  25.10373444% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-timing-function: linear; }
+  35.47717842% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-timing-function: ease-in-out; }
+  50.00000000% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,438.90607039,327.63197299); animation-timing-function: linear; }
+  70.74688797% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,438.90607039,327.63197299); animation-timing-function: ease-in; }
+  72.40663900% { transform: matrix(1.07373159,0.03941684,-0.13048520,0.31000940,434.90454205,406.66058716); animation-timing-function: linear; }
+  72.61410788% { transform: matrix(1.07373159,0.03941684,-0.13048520,0.31000940,434.90454205,406.66058716); animation-timing-function: ease-out; }
+  75.10373444% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,438.90607039,327.63197299); animation-timing-function: linear; }
+  85.47717842% { transform: matrix(0.99254615,0.12186935,-0.12186935,0.99254615,438.90607039,327.63197299); animation-timing-function: ease-in-out; }
+  100.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,418.34704590,323.90645935); animation-timing-function: linear; }
+}
+.character-leaf { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-name: character-leaf; }
+@keyframes character-leaf {
+  0.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: linear; }
+  20.74688797% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: ease-in; }
+  22.40663900% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: linear; }
+  22.61410788% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: ease-out; }
+  25.10373444% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: linear; }
+  35.47717842% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: ease-in-out; }
+  50.00000000% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: linear; }
+  70.74688797% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: ease-in; }
+  72.40663900% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: linear; }
+  72.61410788% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: ease-out; }
+  75.10373444% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: linear; }
+  85.47717842% { transform: matrix(0.46947160,0.88294762,-0.88294762,0.46947160,693.76403809,86.31891632); animation-timing-function: ease-in-out; }
+  100.00000000% { transform: matrix(1.00000000,0.00000000,0.00000000,1.00000000,406.66101074,14.23486328); animation-timing-function: linear; }
+}
+@keyframes figma-spinner {
+  0.00000000% { transform: rotate(0deg); }
+  1.00000000% { transform: rotate(2.511deg); }
+  2.00000000% { transform: rotate(10.528deg); }
+  3.00000000% { transform: rotate(24.862deg); }
+  4.00000000% { transform: rotate(46.436deg); }
+  5.00000000% { transform: rotate(76.243deg); }
+  6.00000000% { transform: rotate(115.219deg); }
+  7.00000000% { transform: rotate(163.988deg); }
+  8.00000000% { transform: rotate(222.383deg); }
+  9.00000000% { transform: rotate(288.839deg); }
+  10.00000000% { transform: rotate(360deg); }
+  11.00000000% { transform: rotate(431.162deg); }
+  12.00000000% { transform: rotate(497.617deg); }
+  13.00000000% { transform: rotate(556.012deg); }
+  14.00000000% { transform: rotate(604.781deg); }
+  15.00000000% { transform: rotate(643.757deg); }
+  16.00000000% { transform: rotate(673.564deg); }
+  17.00000000% { transform: rotate(695.138deg); }
+  18.00000000% { transform: rotate(709.472deg); }
+  19.00000000% { transform: rotate(717.489deg); }
+  20.00000000% { transform: rotate(720deg); }
+  21.00000000% { transform: rotate(722.511deg); }
+  22.00000000% { transform: rotate(730.528deg); }
+  23.00000000% { transform: rotate(744.862deg); }
+  24.00000000% { transform: rotate(766.436deg); }
+  25.00000000% { transform: rotate(796.243deg); }
+  26.00000000% { transform: rotate(835.219deg); }
+  27.00000000% { transform: rotate(883.988deg); }
+  28.00000000% { transform: rotate(942.383deg); }
+  29.00000000% { transform: rotate(1008.839deg); }
+  30.00000000% { transform: rotate(1080deg); }
+  31.00000000% { transform: rotate(1151.162deg); }
+  32.00000000% { transform: rotate(1217.617deg); }
+  33.00000000% { transform: rotate(1276.012deg); }
+  34.00000000% { transform: rotate(1324.781deg); }
+  35.00000000% { transform: rotate(1363.757deg); }
+  36.00000000% { transform: rotate(1393.564deg); }
+  37.00000000% { transform: rotate(1415.138deg); }
+  38.00000000% { transform: rotate(1429.472deg); }
+  39.00000000% { transform: rotate(1437.489deg); }
+  40.00000000% { transform: rotate(1440deg); }
+  41.00000000% { transform: rotate(1442.511deg); }
+  42.00000000% { transform: rotate(1450.528deg); }
+  43.00000000% { transform: rotate(1464.862deg); }
+  44.00000000% { transform: rotate(1486.436deg); }
+  45.00000000% { transform: rotate(1516.243deg); }
+  46.00000000% { transform: rotate(1555.219deg); }
+  47.00000000% { transform: rotate(1603.988deg); }
+  48.00000000% { transform: rotate(1662.383deg); }
+  49.00000000% { transform: rotate(1728.838deg); }
+  50.00000000% { transform: rotate(1800deg); }
+  51.00000000% { transform: rotate(1871.161deg); }
+  52.00000000% { transform: rotate(1937.617deg); }
+  53.00000000% { transform: rotate(1996.012deg); }
+  54.00000000% { transform: rotate(2044.781deg); }
+  55.00000000% { transform: rotate(2083.757deg); }
+  56.00000000% { transform: rotate(2113.563deg); }
+  57.00000000% { transform: rotate(2135.138deg); }
+  58.00000000% { transform: rotate(2149.472deg); }
+  59.00000000% { transform: rotate(2157.489deg); }
+  60.00000000% { transform: rotate(2160deg); }
+  61.00000000% { transform: rotate(2162.511deg); }
+  62.00000000% { transform: rotate(2170.528deg); }
+  63.00000000% { transform: rotate(2184.862deg); }
+  64.00000000% { transform: rotate(2206.436deg); }
+  65.00000000% { transform: rotate(2236.243deg); }
+  66.00000000% { transform: rotate(2275.219deg); }
+  67.00000000% { transform: rotate(2323.988deg); }
+  68.00000000% { transform: rotate(2382.383deg); }
+  69.00000000% { transform: rotate(2448.839deg); }
+  70.00000000% { transform: rotate(2520deg); }
+  71.00000000% { transform: rotate(2591.162deg); }
+  72.00000000% { transform: rotate(2657.617deg); }
+  73.00000000% { transform: rotate(2716.012deg); }
+  74.00000000% { transform: rotate(2764.781deg); }
+  75.00000000% { transform: rotate(2803.757deg); }
+  76.00000000% { transform: rotate(2833.564deg); }
+  77.00000000% { transform: rotate(2855.138deg); }
+  78.00000000% { transform: rotate(2869.472deg); }
+  79.00000000% { transform: rotate(2877.489deg); }
+  80.00000000% { transform: rotate(2880deg); }
+  81.00000000% { transform: rotate(2872.466deg); }
+  82.00000000% { transform: rotate(2848.417deg); }
+  83.00000000% { transform: rotate(2805.414deg); }
+  84.00000000% { transform: rotate(2740.691deg); }
+  85.00000000% { transform: rotate(2651.272deg); }
+  86.00000000% { transform: rotate(2534.342deg); }
+  87.00000000% { transform: rotate(2388.037deg); }
+  88.00000000% { transform: rotate(2212.852deg); }
+  89.00000000% { transform: rotate(2013.485deg); }
+  90.00000000% { transform: rotate(1800deg); }
+  91.00000000% { transform: rotate(1586.516deg); }
+  92.00000000% { transform: rotate(1387.148deg); }
+  93.00000000% { transform: rotate(1211.963deg); }
+  94.00000000% { transform: rotate(1065.658deg); }
+  95.00000000% { transform: rotate(948.728deg); }
+  96.00000000% { transform: rotate(859.309deg); }
+  97.00000000% { transform: rotate(794.586deg); }
+  98.00000000% { transform: rotate(751.583deg); }
+  99.00000000% { transform: rotate(727.534deg); }
+  100.00000000% { transform: rotate(720deg); }
+}
