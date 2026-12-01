@@ -16,3 +16,7 @@ html.is-stage, html.is-stage body { height: 100%; overflow: hidden; background: 
 
 /* Real phones/tablets: hide the design's drawn status bar, island and home bar; layout space is kept. */
 html.is-real-device .status-bar, html.is-real-device .home-indicator, html.is-real-device .app-status-bar, html.is-real-device .app-home-indicator { visibility: hidden; }
+
+/* Real devices: onboarding never scrolls; the page is a fixed, centered window (see onboardingFit in App.js). */
+html.is-fixed-onboarding, html.is-fixed-onboarding body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--onboarding-background, #f3f7f5); }
+html.is-fixed-onboarding .device-host.is-fit-onboarding { overflow: hidden; overflow: clip; }
