@@ -58,4 +58,5 @@
 - QR은 열린 주소(`location.origin + pathname`)로 그 자리에서 생성하므로 배포 주소가 바뀌어도 수정할 필요가 없습니다. QR 생성은 `vendor/qrcode.js`(qrcode-generator 2.0.4, MIT, Kazuhiko Arase)를 사용합니다.
 - 프레임 안에서 화면을 이동하면 주소창의 `#/경로`도 함께 바뀝니다.
 - 휴대폰·태블릿과 단일 미리보기 HTML은 지금처럼 전체 화면으로 나옵니다.
+- 실제 휴대폰·태블릿(터치 화면)에서는 디자인에 그려진 상태바·다이내믹 아일랜드·홈 바를 숨깁니다. 기기 자체의 것과 겹치지 않게 하기 위함이며, 자리는 그대로 비워 두어 레이아웃은 바뀌지 않습니다. 데스크톱 프레임 화면에서는 그대로 보입니다.
 - 관련 파일: `src/stage.js`, `src/stage.css`, `public/assets/iphone-17-pro-frame.png`.

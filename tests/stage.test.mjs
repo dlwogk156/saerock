@@ -33,3 +33,10 @@ test('standalone preview stays full screen without the stage', () => {
   assert.ok(!html.includes('stage.js'));
   assert.ok(!html.includes('stage.css'));
 });
+
+test('real touch devices hide the drawn status bar and home bar; the desktop frame keeps them', () => {
+  const stage = read('src/stage.js');
+  assert.ok(stage.indexOf("window.self !== window.top") < stage.indexOf("is-real-device"));
+  assert.match(stage, /matchMedia\('\(pointer: coarse\)'\)\.matches\) document\.documentElement\.classList\.add\('is-real-device'\)/);
+  assert.match(read('src/stage.css'), /html\.is-real-device \.status-bar, html\.is-real-device \.home-indicator, html\.is-real-device \.app-status-bar, html\.is-real-device \.app-home-indicator \{ visibility: hidden; \}/);
+});
