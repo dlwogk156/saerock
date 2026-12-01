@@ -35,3 +35,11 @@ test('real-device rules: onboarding fixed, app screens lose the 62px status band
   assert.match(app, /useTrimBottomWhitespace\(realDevice && appPage, route, scale\);/);
   assert.match(fs.readFileSync(path.join(root, 'src/stage.css'), 'utf8'), /html\.is-fixed-onboarding, html\.is-fixed-onboarding body \{ height: 100%; overflow: hidden;/);
 });
+
+test('real devices: status bar area takes each screen top color; header blur starts at the visible top', () => {
+  assert.match(app, /homeHero \? '#078565'/);
+  assert.match(app, /setProperty\('--page-top', theme\)/);
+  const css = fs.readFileSync(path.join(root, 'src/stage.css'), 'utf8');
+  assert.match(css, /html\.is-real-device, html\.is-real-device body \{ background: var\(--page-top, #f3f7f5\); \}/);
+  assert.match(css, /html\.is-real-device \.app-header::before \{ top: 62px; \}/);
+});
