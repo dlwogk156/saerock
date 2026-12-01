@@ -1,0 +1,257 @@
+{
+  "id": "884:16081",
+  "name": "my / 메인",
+  "texts": [
+    {
+      "id": "I884:16083;884:21312",
+      "text": "다람님",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16083;884:21313",
+      "text": "새록과 함께한 지 221일",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 12,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16084;884:21216",
+      "text": "내 식물 · 디바이스",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16084;884:21217",
+      "text": "추가",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 12,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16085;884:21329",
+      "text": "오래오래사라라",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 16,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16085;884:21330",
+      "text": "필레아페페 · 거실 창가",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 12,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16087;884:13115",
+      "text": "알림 · 방해 금지",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 16,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16088;884:13115",
+      "text": "계정",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 16,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16089;981:8547",
+      "text": "9:41",
+      "size": 17.670000076293945,
+      "weight": 700,
+      "line": {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      "spacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16092;884:12817",
+      "text": "home",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16092;884:12821",
+      "text": "touch",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16092;884:12825",
+      "text": "around",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16092;884:12829",
+      "text": "my",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I1057:20633;884:12871",
+      "text": "saerock",
+      "font": {
+        "family": "Comfortaa",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      "size": 27.75042152404785,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -5
+      }
+    }
+  ]
+}

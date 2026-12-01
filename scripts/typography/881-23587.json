@@ -1,0 +1,684 @@
+{
+  "id": "881:23587",
+  "name": "touch / 주간 호흡 패턴 분석",
+  "rows": [
+    [
+      "I978:8559;978:8489",
+      "11월 16일 ~ 11월 22일",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I978:8547;978:8453",
+      "주간",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I978:8547;978:8455",
+      "월간",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I881:23599;884:21219;884:21216",
+      "오래오래사라라의 호흡 패턴",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5489;936:5459",
+      "새록필로우의 한 마디",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5489;936:5463",
+      "호흡이 불안정한 날이 많아요.\n날씨가 추워졌기 때문일까요?",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5534;936:5524",
+      "현재 호흡 패턴",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5534;936:5526",
+      "안정호흡",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5579;936:5553",
+      "가장 많이 보인 호흡패턴",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5579;965:30086",
+      "쉼 호흡",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5579;936:5554",
+      "이번주에는 안정호흡패턴을 많이 보였어요",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I936:5579;936:5555",
+      "7일 중 3일",
+      null,
+      26,
+      null,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I881:23601;884:21219;884:21216",
+      "다람님의 수면 및 휴식 패턴",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13402",
+      "22시",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13403",
+      "2시",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13404",
+      "6시",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13405",
+      "10시",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13410",
+      "토",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13414",
+      "일",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13419",
+      "월",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13424",
+      "화",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13428",
+      "수",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13432",
+      "목",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13437",
+      "금",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13441",
+      "수면",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15772;884:13444",
+      "휴식",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30212",
+      "평균 수면 시간",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30213",
+      "7h 16m",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30215",
+      "지난주보다 ▲ +12분",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30218",
+      "평균 휴식 시간",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30219",
+      "2h 05m",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I965:30224;965:30221",
+      "지난주보다 ▼ −8분",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I881:23604;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I881:23605;884:12844",
+      "호흡 패턴 분석",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I881:23607;884:12783",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I881:23607;884:12787",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I881:23607;884:12791",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I881:23607;884:12795",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

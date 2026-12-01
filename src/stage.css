@@ -1,0 +1,15 @@
+/* Desktop presentation stage: the app runs unchanged inside an iPhone 17 Pro frame.
+   Only active on wide screens with a fine pointer (see stage.js); phones and tablets get the app full screen. */
+html.is-stage, html.is-stage body { height: 100%; overflow: hidden; background: #e5ebe8; }
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; height: 100vh; padding: 24px 40px; font-family: 'SUIT', sans-serif; color: #10372b; }
+.stage-side { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; }
+.stage-logo { width: 162px; height: 133px; }
+.stage-course { margin: 0; font-size: 15px; font-weight: 700; line-height: 21px; letter-spacing: -0.3px; color: #4b6a5f; }
+.stage-qr { width: 176px; height: 176px; padding: 14px; border-radius: 24px; background: #fff; box-shadow: 0 8px 28px rgba(16, 55, 43, 0.1); }
+.stage-qr svg { display: block; width: 100%; height: 100%; }
+.stage-qr-label { margin: 0; font-size: 15px; font-weight: 700; line-height: 21px; letter-spacing: -0.3px; }
+.stage-url { margin: -10px 0 0; font-size: 13px; font-weight: 400; line-height: 18px; color: #4b6a5f; word-break: break-all; max-width: 220px; }
+.stage-phone-box { position: relative; width: calc(450px * var(--stage-scale, 1)); height: calc(920px * var(--stage-scale, 1)); }
+.stage-phone { position: absolute; top: 0; left: 0; width: 450px; height: 920px; transform: scale(var(--stage-scale, 1)); transform-origin: 0 0; }
+.stage-screen { position: absolute; left: 24px; top: 23px; width: 402px; height: 874px; border: 0; border-radius: 56px; background: #f3f7f5; }
+.stage-frame { position: absolute; inset: 0; width: 450px; height: 920px; pointer-events: none; user-select: none; }

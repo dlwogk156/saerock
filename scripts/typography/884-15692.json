@@ -1,0 +1,420 @@
+{
+  "id": "884:15692",
+  "name": "home / 새순 발견",
+  "rows": [
+    [
+      "I884:15693;884:14590;884:21248",
+      "D+221",
+      {
+        "family": "SUIT Variable",
+        "style": "Bold"
+      },
+      15,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15693;884:14590;884:21253",
+      "오래오래사라라",
+      {
+        "family": "SUIT Variable",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15693;884:14590;884:21254",
+      "몬스테라",
+      {
+        "family": "SUIT Variable",
+        "style": "Medium"
+      },
+      16,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15693;884:14590;884:21256;884:21228",
+      "추가",
+      {
+        "family": "SUIT Variable",
+        "style": "Medium"
+      },
+      13,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15693;884:14590;884:21257;884:12935",
+      "알림",
+      {
+        "family": "SUIT Variable",
+        "style": "Medium"
+      },
+      13,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15693;884:14590;884:21257;884:12936;884:21239",
+      "1",
+      {
+        "family": "SUIT Variable",
+        "style": "ExtraBold"
+      },
+      12,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15696;884:14620",
+      "새록스톤이 상태 변화를 감지했어요",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15696;884:14621",
+      "오래오래사라라에게 어떤 변화가 생겼을까요?",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15698;884:14665",
+      "연결됨",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15698;884:14666",
+      "새록스톤",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15698;884:14667",
+      "배터리 82%",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15699;884:14665",
+      "연결됨",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15699;884:14666",
+      "새록필로우",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      20,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15699;884:14667",
+      "배터리 82%",
+      {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      12,
+      500,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15700;884:14637",
+      "필로우 사운드",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15701;884:14650",
+      "필로우 패턴",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      17,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15702;884:21301",
+      "새순을 발견했군요! touch에서 일지를 열람해 보세요",
+      {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      14,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15704;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ],
+    [
+      "I965:29464;884:12871",
+      "saerock",
+      {
+        "family": "Comfortaa",
+        "style": "Bold",
+        "variationSettings": {
+          "wght": 700
+        }
+      },
+      27.75042152404785,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": -5
+      }
+    ],
+    [
+      "I884:15707;884:12766",
+      "home",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15707;884:12770",
+      "touch",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15707;884:12774",
+      "around",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ],
+    [
+      "I884:15707;884:12778",
+      "my",
+      {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      12,
+      600,
+      {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    ]
+  ]
+}

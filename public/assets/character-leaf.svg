@@ -1,0 +1,19 @@
+<svg width="113" height="206" viewBox="0 0 113 206" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<use xlink:href="#stroke0_884_14686" fill="url(#paint0_radial_884_14686)"/>
+<mask id="stroke1_884_14686" fill="white">
+<use xlink:href="#stroke0_884_14686"/>
+</mask>
+<path d="M110.376 116.133C96.5014 173.008 36.4306 185.073 31.3351 205.96C36.4306 185.073 -11.3363 146.701 2.53812 89.8267C16.4125 32.9523 73.7578 32.0598 81.5788 0C73.7578 32.0598 124.25 59.2592 110.376 116.133Z" stroke-width="22" stroke-linejoin="round" stroke="url(#paint1_linear_884_14686)" mask="url(#stroke1_884_14686)"/>
+<defs>
+<radialGradient id="paint0_radial_884_14686" cx="0" cy="0" r="1" gradientTransform="matrix(-62.2731 129.179 -58.1159 -85.3608 65.3977 78.9715)" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8CE60F"/>
+<stop offset="0.439313" stop-color="#CAFF00"/>
+<stop offset="0.809762" stop-color="#EDFFE8"/>
+</radialGradient>
+<linearGradient id="paint1_linear_884_14686" x1="-3.36786e-08" y1="61.0121" x2="125.798" y2="91.734" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="1" stop-color="#CCFF23"/>
+</linearGradient>
+<path id="stroke0_884_14686" d="M110.376 116.133C96.5014 173.008 36.4306 185.073 31.3351 205.96C36.4306 185.073 -11.3363 146.701 2.53812 89.8267C16.4125 32.9523 73.7578 32.0598 81.5788 0C73.7578 32.0598 124.25 59.2592 110.376 116.133Z"/>
+</defs>
+</svg>

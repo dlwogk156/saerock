@@ -1,0 +1,1 @@
+<div data-layer="dim" className="Dim" style={{width: 402, height: 874, left: 0, top: 0, position: 'absolute', background: 'rgba(0, 0, 0, 0.45)'}} />

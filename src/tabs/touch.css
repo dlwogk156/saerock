@@ -1,0 +1,284 @@
+/* touch 탭 — Figma 1129 프로토타입 기준 402px 좌표. 공통 viewport(.app-scroll) 안에서만 쓰입니다. */
+.touch-page { position: relative; width: 402px; background: #f3f7f5; letter-spacing: -0.02em; }
+.touch-dashboard { min-height: 1166px; padding: 163px 20px 150px; display: flex; flex-direction: column; gap: 12px; }
+.touch-section-title { margin: 0; height: 24px; font-size: 17px; font-weight: 700; line-height: 23.8px; color: #0e2a22; }
+.touch-section-title em { font-style: normal; color: #008a68; }
+
+/* 헤더 아래 고정 TAB (884:15754) */
+.touch-tabs { position: absolute; top: 116px; left: 20px; z-index: 21; width: 362px; height: 30px; display: flex; gap: 9px; pointer-events: auto; }
+.touch-tab { flex: 0 0 114.68px; height: 30px; border-radius: 30px; background: #fff; color: #c2d4cb; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.02em; transition: background-color .2s ease-out, color .2s ease-out; }
+.touch-tab.is-active { background: #dce8e2; color: #fff; cursor: default; }
+
+/* 공통 카드 문구 */
+.touch-card-heading { position: absolute; left: 16px; width: 200px; text-align: left; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; color: #fff; }
+.touch-card-heading em { font-style: normal; color: #caff00; }
+.touch-signal { position: absolute; left: 16px; height: 20px; display: flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; color: #caff00; }
+.touch-signal-dot { width: 8px; height: 8px; border-radius: 50%; background: #caff00; box-shadow: 0 4px 16px rgba(182, 240, 42, .6); }
+
+/* 현재 호흡 패턴 카드 (884:15732) — 마스크 모양 안에서 영상 재생 */
+.touch-breath-card { position: relative; flex: none; width: 362px; height: 302px; background: transparent; }
+.touch-breath-mask { position: absolute; inset: 0; overflow: hidden; background: #8fd777; -webkit-mask: url('../../assets/touch/breath-mask.svg') 0 0 / 362px 302px no-repeat; mask: url('../../assets/touch/breath-mask.svg') 0 0 / 362px 302px no-repeat; }
+.touch-breath-mask video { position: absolute; left: -5px; top: -35px; width: 372.83px; height: 372.83px; object-fit: cover; }
+.touch-breath-card .touch-card-heading { top: 21px; }
+.touch-breath-card .touch-signal { top: 100px; }
+.touch-breath-arrow { position: absolute; left: 304px; top: 242px; }
+
+/* 현재 사운드 패턴 카드 (884:15741) */
+.touch-sound-card { position: relative; flex: none; width: 362px; height: 224px; border-radius: 24px; overflow: hidden; background: linear-gradient(112deg, #51534d 0%, #caff00 100%); box-shadow: inset 0 0 25.4px rgba(202, 255, 0, .44); }
+.touch-sound-card .touch-card-heading { top: 27px; }
+.touch-sound-card .touch-signal { top: 106px; }
+
+/* 원 Motion/ 연두 */
+.touch-orb { position: absolute; left: 252px; top: 26px; width: 86px; height: 86px; border-radius: 200px; overflow: hidden; background: radial-gradient(ellipse 83.56% 66.12% at 57.98% 38.34%, #8ce60f 0%, #caff00 44%, #edffe8 81%); box-shadow: inset 19px 0 13.7px #fff, 0 0 31.4px rgba(140, 230, 15, .8); }
+.touch-orb-blob { position: absolute; border-radius: 50%; filter: blur(11px); animation: 6.4s ease-in-out infinite; }
+.touch-orb-blob.is-a { background: rgba(140, 230, 15, .95); animation-name: touch-orb-a; }
+.touch-orb-blob.is-b { background: rgba(237, 255, 232, .95); animation-name: touch-orb-b; }
+.touch-orb-blob.is-c { background: rgba(202, 255, 0, .9); animation-name: touch-orb-c; }
+@keyframes touch-orb-a {
+  0%, 100% { left: 6.9px; top: 6.9px; width: 66.2px; height: 66.2px; }
+  25% { left: 45.7px; top: 11.7px; width: 80.6px; height: 80.6px; }
+  50% { left: 44.9px; top: 56.9px; width: 66.2px; height: 66.2px; }
+  75% { left: -4.3px; top: 41.7px; width: 80.6px; height: 80.6px; }
+}
+@keyframes touch-orb-b {
+  0%, 100% { left: 62.6px; top: 60.6px; width: 58.9px; height: 58.9px; }
+  25% { left: 2.2px; top: 50.2px; width: 71.7px; height: 71.7px; }
+  50% { left: 12.6px; top: 4.6px; width: 58.9px; height: 58.9px; }
+  75% { left: 54.2px; top: 2.2px; width: 71.7px; height: 71.7px; }
+}
+@keyframes touch-orb-c {
+  0%, 100% { left: 36.2px; top: 38.2px; width: 51.5px; height: 51.5px; }
+  25% { left: 40.6px; top: -1.4px; width: 62.7px; height: 62.7px; }
+  50% { left: 2.2px; top: 36.2px; width: 51.5px; height: 51.5px; }
+  75% { left: 60.6px; top: 40.6px; width: 62.7px; height: 62.7px; }
+}
+
+/* 돌봄 카드 */
+.touch-counts { display: flex; justify-content: space-between; align-items: flex-start; width: 362px; }
+.touch-glass { position: relative; border-radius: 24px; background: rgba(255, 255, 255, .62); box-shadow: 0 10px 28px rgba(30, 58, 18, .07), inset 0 0 0 1px #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.touch-card-title { position: absolute; display: block; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; color: #0e2a22; white-space: nowrap; }
+
+/* 물준횟수 (물결 + 모션) */
+.touch-water { flex: none; width: 168px; height: 230px; overflow: hidden; }
+.touch-water-title { left: 16px; top: 15px; }
+.touch-water-clip, .touch-wave, .touch-water-value { transition-duration: .9s; transition-timing-function: cubic-bezier(.34, 1.25, .64, 1); }
+.touch-water-clip { position: absolute; left: 0; width: 168px; overflow: hidden; transition-property: top, height, opacity; }
+.touch-wave { position: absolute; max-width: none; transition-property: left, top; }
+.touch-water-value { position: absolute; left: 73px; width: 23px; height: 60px; margin: 0; text-align: center; font-size: 50px; font-weight: 800; line-height: 70px; letter-spacing: -1px; color: #8ce60f; transition-property: top; }
+
+/* 창문그래프 v1 ↔ v2 */
+.touch-window { flex: none; width: 179px; height: 231px; text-align: left; transition: height .3s ease-out; }
+.touch-window.is-open { height: 263px; }
+.touch-window-title { left: 17px; top: 15px; }
+.touch-window-day { position: absolute; top: 47px; width: 11.14px; height: 137px; }
+.touch-window-day i { position: absolute; left: 0; width: 11px; display: block; }
+.touch-window-track { top: 0; height: 120px; border-radius: 20px; background: #dce8e2; }
+.touch-window-fill { border-radius: 5.5px; background: #caff00; }
+.touch-window-day b { position: absolute; left: 0; top: 120px; width: 11.14px; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; color: #8fa79d; }
+.touch-window-average { position: absolute; left: 17px; top: 192px; width: 144px; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; color: #4b6a5f; transition: top .3s ease-out; }
+.touch-window-average em { font-style: normal; color: #8ce60f; }
+.touch-window-more { opacity: 0; transition: opacity .3s ease-out; }
+.touch-window.is-open .touch-window-average { top: 200px; }
+.touch-window.is-open .touch-window-more { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .touch-orb-blob { animation: none; }
+  .touch-water-clip, .touch-wave, .touch-water-value, .touch-window, .touch-window-average, .touch-window-more { transition: none; }
+}
+
+/* Touch reports and journals: original 402px Figma coordinates. */
+.touch-original-art { display: block; position: relative; flex: none; overflow: visible; }
+.touch-original-art > img { position: absolute; max-width: none; }
+.touch-analysis { padding: 128px 20px 158px; display: flex; flex-direction: column; gap: 12px; min-height: 1638px; }
+.touch-analysis.is-monthly { padding-bottom: 138px; min-height: 1845px; }
+.touch-analysis h3, .touch-journal h1, .touch-journal p, .touch-calendar-page h2, .touch-calendar-page h3, .touch-period-dialog h2, .touch-period-dialog h3 { margin: 0; }
+.touch-analysis-controls { width: 362px; height: 90px; display: flex; flex-direction: column; gap: 12px; }
+.touch-period-row { height: 32px; display: flex; align-items: center; justify-content: space-between; }
+.touch-small-arrow { background: transparent; color: #1b3e30; width: 24px; height: 32px; flex: none; display: flex; align-items: center; justify-content: center; }
+.touch-period-label { display: flex; align-items: center; justify-content: center; gap: 8px; background: transparent; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-period-segments { width: 362px; height: 46px; display: flex; padding: 4px; border-radius: 24px; background: #fff; }
+.touch-period-segments button { width: 177px; border-radius: 22px; background: transparent; color: #8fa79d; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-period-segments .is-active { color: #0e2a22; background: #f3f7f5; }
+.touch-pillow-message { width: 362px; height: 327.8172px; flex: none; padding: 16px 18px; border-radius: 24px; background-size: 100% 100%; background-repeat: no-repeat; color: #fff; }
+.touch-pillow-message.is-monthly { height: 299.8172px; }
+.touch-pillow-message h3, .touch-card-title-row h3, .touch-month-stats h3, .touch-yearly-card h3 { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-speech { display: table; position: relative; margin: 12px auto 0; padding: 12px 20px; border-radius: 20px; background: #edffe8; color: #4b6a5f; text-align: center; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; white-space: nowrap; }
+.touch-speech::after, .touch-day-speech::after { content: ''; position: absolute; bottom: -15px; left: calc(50% - 16px); border-left: 16px solid transparent; border-right: 16px solid transparent; border-top: 16px solid #edffe8; }
+.touch-pillow-message .touch-original-art { margin: 12px auto 0; }
+.touch-current-pattern { width: 362px; height: 221px; flex: none; border-radius: 24px; padding: 17px; }
+.touch-card-title-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; min-height: 27px; }
+.touch-current-pattern .touch-original-art { margin-top: 6px; }
+.touch-current-pattern h3 { display: flex; align-items: center; gap: 10px; }
+.touch-analysis-marker { position: absolute; left: 313px; top: 64.1836px; }
+.touch-analysis-badge { display: inline-block; flex: none; background: #caff00; color: #00402f; padding: 5px 12px; border-radius: 18px; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-frequent-pattern { width: 362px; height: 241px; position: relative; flex: none; border-radius: 24px; overflow: hidden; padding: 30.5px 16px; background-size: cover; background-position: center; color: #fff; }
+.touch-frequent-pattern h3 { color: #fff; }
+.touch-frequent-pattern > p { margin-top: 6px; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-frequent-days { position: absolute; left: 16px; bottom: 30.5px; font-size: 26px; font-weight: 500; line-height: 36.4px; letter-spacing: -.52px; }
+.touch-frequent-days strong { font-weight: 800; }
+.touch-month-stats { display: grid; grid-template-columns: 192px 154px; gap: 12px; width: 362px; height: 269px; }
+.touch-stability, .touch-discomfort-stat { position: relative; height: 269px; border-radius: 24px; overflow: hidden; padding: 17px; }
+.touch-month-stats h3 { white-space: nowrap; }
+.touch-stability-ring { position: absolute; top: 51px; left: 17px; width: 158px; height: 158px; display: flex; align-items: center; justify-content: center; color: #8ce60f; }
+.touch-stability-ring svg { position: absolute; inset: 0; }
+.touch-stability-ring strong, .touch-discomfort-stat > strong { font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -.52px; }
+.touch-discomfort-stat > strong { position: absolute; left: 0; top: 57px; width: 154px; text-align: center; color: #8fa79d; z-index: 1; }
+.touch-orange-orb { display: block; position: absolute; top: 77.5996px; left: 0; width: 154px; height: 192px; }
+.touch-comparison { display: table; position: relative; border-radius: 18px; padding: 8px 10px; background: #ffffffb3; color: #4b6a5f; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; white-space: nowrap; }
+.touch-month-stats .touch-comparison { position: absolute; left: 12px; bottom: 17px; }
+.touch-comparison em { font-style: normal; color: #00cde7; }
+.touch-discomfort-stat .touch-comparison em { color: #ff6635; }
+.touch-sleep-totals { display: flex; gap: 10px; width: 362px; }
+.touch-sleep-total { width: 176px; height: 120px; border-radius: 24px; padding: 12px 14px; }
+.touch-sleep-total h3 { color: #4b6a5f; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-sleep-total > strong { display: block; margin-top: 7px; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -.52px; }
+.touch-sleep-total .touch-comparison { margin-top: 7px; padding: 5px 10px; }
+.touch-yearly-card { width: 362px; height: 291px; padding: 20px; border-radius: 24px; background: #fff; }
+.touch-yearly-card h3 { color: #4b6a5f; white-space: nowrap; }
+.touch-yearly-card em { font-style: normal; color: #008a68; }
+.touch-year-legend { display: flex; gap: 16px; height: 17px; margin-top: 10px; color: #008a68; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-year-legend > span:last-child { color: #e94b3e; }
+.touch-year-scroll { margin-top: 16px; width: 322px; height: 184px; border-radius: 16px; background: #f3f7f5; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.touch-year-scroll::-webkit-scrollbar { display: none; }
+.touch-year-scroll:focus-visible { outline: 2px solid #008a68; outline-offset: 3px; }
+.touch-year-content { position: relative; width: 800px; height: 184px; }
+.touch-year-month { position: absolute; text-align: center; color: #8fa79d; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-empty-period { border-radius: 24px; padding: 32px 20px; text-align: center; }
+.touch-empty-period h3 { font-size: 20px; line-height: 28px; font-weight: 700; }
+.touch-empty-period p { margin: 12px 0 20px; color: #4b6a5f; font-size: 14px; line-height: 19.6px; }
+
+.touch-journal { padding: 170px 20px 171px; min-height: 874px; display: flex; flex-direction: column; gap: 12px; background: linear-gradient(#fff,#f3f7f5); }
+.touch-journal-summary { width: 362px; height: 385px; flex: none; border-radius: 24px; padding: 36px 18px; text-align: center; background-size: 100% 100%; background-repeat: no-repeat; }
+.touch-journal-summary h1 { color: #16845e; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -.52px; white-space: nowrap; }
+.touch-journal-summary .touch-original-art { margin: 21px auto; }
+.touch-journal-character { width: 151.57894897460938px; height: 144px; margin: 21px auto; position: relative; }
+.touch-journal-character > .animated-character { transform: scale(.8944099378882); transform-origin: left top; }
+.touch-journal-summary-date { color: #4b6a5f; font-size: 17px; line-height: 23.8px; letter-spacing: -.34px; font-weight: 700; }
+.touch-journal-caption { color: #4b6a5f; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-journal-summary .touch-journal-caption { margin-top: 4px; }
+.touch-open-journal { margin-top: 12px; min-height: 32px; padding: 6px 12px; border-radius: 20px; background: #009d74; color: #caff00; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-older-journal { width: 362px; border: 1px solid #fff; border-radius: 32px; background: linear-gradient(110deg,#fff,#d4f181); box-shadow: 0 10px 28px #1e3a1212; }
+.touch-older-journal > button { width: 100%; min-height: 60px; padding: 18px 20px; display: flex; align-items: center; gap: 10px; background: transparent; border-radius: 32px; text-align: left; }
+.touch-older-journal strong { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-older-journal button > span:not(.touch-journal-chevron) { font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-journal-chevron { margin-left: auto; transition: transform .3s ease; }
+.touch-journal-chevron.is-open { transform: rotate(180deg); }
+.touch-older-journal-content { padding: 0 20px 20px; color: #4b6a5f; font-size: 14px; line-height: 19.6px; }
+.touch-journal.is-detail { padding-bottom: 150px; }
+.touch-journal-detail { width: 362px; padding: 20px 18px 18px; border-radius: 28px; background-size: 100% 100%; background-repeat: no-repeat; }
+.touch-journal-detail-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.touch-journal-detail-header h1 { color: #4b6a5f; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -.52px; }
+.touch-journal-detail-header button { border-radius: 20px; padding: 6px 12px; background: #fff9; color: #4b6a5f; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-journal-range { margin-top: 4px !important; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-journal-detail .touch-journal-caption { margin-top: 4px; }
+.touch-growth-photo { margin-top: 6px; width: 325px; height: 333px; border-radius: 24px; object-fit: cover; }
+.touch-journal-stats { display: flex; gap: 10px; width: 326px; margin-top: 20px; }
+.touch-journal-stats > div { flex: 1; min-height: 69px; border-radius: 20px; padding: 12px 14px; background: #fff9; border: 1px solid #fff; display: flex; flex-direction: column; gap: 2px; }
+.touch-journal-stats span, .touch-timeline time { color: #8fa79d; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-journal-stats strong { color: #008a68; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-timeline { margin: 20px 0 0; padding: 0; list-style: none; }
+.touch-timeline li { height: 63px; display: flex; align-items: flex-start; gap: 12px; position: relative; }
+.touch-timeline li > time { width: 40px; padding-top: 12px; flex: none; }
+.touch-timeline li > span { width: 10px; height: 10px; margin-top: 15px; border-radius: 50%; background: #edffe8; flex: none; position: relative; }
+.touch-timeline li:not(:last-child) > span::after { content: ''; position: absolute; left: 4px; top: 10px; height: 53px; width: 2px; background: #edffe8; }
+.touch-timeline li > p { width: 250px; padding: 11px 16px; border-radius: 24px; background: #ffffffb3; border: 1px solid #fff; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-timeline li > p.is-highlighted { background: #dcff5c; border-color: transparent; }
+.touch-journal-collapse { display: block; margin: 24px auto 0; padding: 12px 18px; border-radius: 25px; background: #fff9; border: 1px solid #fff; color: #4b6a5f; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -.28px; }
+
+.touch-calendar-page { padding: 170px 20px 145px; min-height: 1890px; background: radial-gradient(ellipse at 10% 56%,#caff00a0,transparent 55%),linear-gradient(110deg,#c8eee5 5%,#cee500 32%,#89b45c 73%); }
+[data-route="touch-calendar"] .app-brand { filter: brightness(0) invert(1); }
+[data-route="touch-calendar"] .touch-tab { background: #ffffff62; color: #fff; }
+[data-route="touch-calendar"] .touch-tab.is-active { background: #edffe8; color: #8fa79d; }
+.touch-day-hero { width: 326px; height: 486px; margin: 24px auto 0; position: relative; text-align: center; }
+.touch-day-badge { display: inline-block; margin-top: 7px; padding: 0 10px; border-radius: 20px; background: #dcff5c; color: #00402f; font-size: 15px; font-weight: 700; line-height: 22.5px; letter-spacing: 0; }
+.touch-day-navigation { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; color: #fff; }
+.touch-day-navigation .touch-small-arrow { color: #fff; }
+.touch-day-navigation p { font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-day-speech { position: absolute; left: 46.5px; top: 105px; width: 233px; min-height: 106px; padding: 12px 14px; border-radius: 20px; background: #edffe8; color: #4b6a5f; }
+.touch-day-speech > p { margin-bottom: 8px; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-day-speech > h2 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; }
+.touch-day-hero .touch-original-art { position: absolute; top: 258px; left: 53px; }
+.touch-day-memo { margin-top: 24px; width: 362px; min-height: 207px; padding: 16px 18px; border: 1px solid #fff; border-radius: 24px; display: flex; flex-direction: column; gap: 12px; background: #ffffffe0; }
+.touch-day-memo textarea { resize: vertical; width: 324px; min-height: 92px; padding: 14px; border: none; border-radius: 16px; background: #dce8e2; color: #0e2a22; font-family: inherit; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; scroll-margin-block: 18px; }
+.touch-day-memo textarea::placeholder { color: #8fa79d; }
+.touch-day-memo textarea:focus-visible { outline: 2px solid #008a68; outline-offset: 2px; }
+.touch-save-record { align-self: flex-start; display: inline-block; border-radius: 20px; min-height: 33px; padding: 8px 16px; background: #caff00; color: #008a68; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-save-record:disabled { color: #8fa79d; background: #dce8e2; cursor: default; }
+.touch-condition-card { margin-top: 24px; width: 362px; height: 262px; border-radius: 24px; border: 1px solid #fff; padding: 16px 18px; position: relative; overflow: hidden; background: #ffffffe0; }
+.touch-condition-control { margin-top: 12px; }
+.touch-condition-options { width: 324px; height: 34px; overflow: hidden; position: relative; z-index: 2; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; mask-image: linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); -webkit-mask-image: linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); }
+.touch-condition-track { display: flex; width: 324px; transition: transform .36s cubic-bezier(.22,.8,.25,1); }
+.touch-condition-options button { flex: 0 0 108px; width: 108px; min-height: 32px; text-align: center; white-space: nowrap; color: #8fa79d; opacity: .55; background: transparent; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; padding: 2px 0; border-radius: 12px; transition: color .25s,opacity .25s; }
+.touch-condition-options button[aria-pressed=true] { color: #0e2a22; opacity: 1; }
+.touch-condition-pointer { position: absolute; top: 87px; left: 174px; border-left: 7px solid transparent; border-right: 7px solid transparent; border-top: 5px solid #4b6a5f; z-index: 1; }
+.touch-condition-wheel-clip { position: absolute; left: 19px; width: 324px; top: 101px; bottom: 0; overflow: hidden; touch-action: pan-y; cursor: grab; mask-image: linear-gradient(#000 45%,transparent 100%); -webkit-mask-image: linear-gradient(#000 45%,transparent 100%); }
+.touch-condition-wheel { position: absolute; left: 42px; top: 0; width: 240px; height: 240px; transform-origin: 120px 120px; transition: transform .36s cubic-bezier(.22,.8,.25,1); }
+.touch-condition-control.is-dragging .touch-condition-track,.touch-condition-control.is-dragging .touch-condition-wheel { transition: none; }
+.touch-condition-control.is-dragging .touch-condition-options { cursor: grabbing; }
+.touch-condition-accessible { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.touch-condition-options button:focus-visible,.touch-condition-wheel-clip:focus-visible { outline: 2px solid #008a68; outline-offset: -2px; }
+.touch-demo-caption,.touch-cache-caption { font-size: 12px; font-weight: 400; line-height: 16.8px; letter-spacing: -.24px; color: #4b6a5f; margin-top: 8px; }
+.touch-analysis > .touch-demo-caption { margin: -14px 0 16px; }
+.touch-demo-sleep-chart { width: 362px; height: 220px; border-radius: 24px; background: #ffffffe0; }
+.touch-demo-sleep-chart text { font-family: SUIT,sans-serif; font-size: 12px; fill: #4b6a5f; }
+.touch-condition-card .touch-save-record { position: absolute; bottom: 15px; left: 18px; z-index: 1; }
+.touch-archive-title { margin-top: 24px !important; }
+.touch-month-calendar { width: 362px; min-height: 346px; margin-top: 24px; padding: 16px 20px 20px; border-radius: 24px; background: #ffffffe0; border: 1px solid #fff; }
+.touch-calendar-month { height: 25px; display: flex; justify-content: space-between; align-items: center; }
+.touch-calendar-month h3 { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-calendar-month .touch-small-arrow { color: #008a68; }
+.touch-calendar-grid { display: grid; grid-template-columns: repeat(7,1fr); align-items: center; justify-items: center; gap: 18px 0; margin-top: 12px; }
+.touch-calendar-weekday { font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; color: #8fa79d; }
+.touch-calendar-grid button { width: 32px; height: 32px; border-radius: 16px; background: transparent; color: #8fa79d; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-calendar-grid .has-entry { background: #caff00; color: #0e2a22; }
+.touch-calendar-grid .has-sample { background: #7fe6f4; color: #0e2a22; }
+.touch-calendar-grid .is-selected { outline: 2px solid #008a68; outline-offset: 2px; }
+.touch-selected-day { margin-top: 24px; padding: 18px 20px; width: 362px; min-height: 82px; border-radius: 24px; background: #ffffffe0; }
+.touch-selected-day h3 { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-selected-day p { margin-top: 6px; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; color: #8fa79d; white-space: pre-wrap; overflow-wrap: anywhere; }
+.touch-selected-day .touch-save-record { margin-top: 12px; }
+
+.touch-dialog-overlay { position: absolute; inset: 0; width: 402px; z-index: 40; display: flex; align-items: flex-end; justify-content: center; background: #000b; overflow-y: auto; }
+.touch-period-dialog { width: 402px; flex: none; padding: 12px 20px 40px; border-radius: 28px 28px 0 0; background: #fff; max-height: 100%; overflow-y: auto; }
+.touch-sheet-handle { width: 40px; height: 4px; border-radius: 2px; background: #c2d4cb; margin: 0 auto 20px; }
+.touch-period-dialog h2 { font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -.4px; }
+.touch-picker-subtitle { color: #4b6a5f; margin-top: 8px; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-picker-heading { display: flex; align-items: center; justify-content: space-between; margin: 18px 0 12px; }
+.touch-picker-heading h3 { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-picker-heading .touch-small-arrow { color: #008a68; }
+.touch-picker-selection { color: #008a68; margin: 0 0 16px; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-month-options { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+.touch-month-options button { background: #f3f7f5; border-radius: 25px; min-height: 48px; color: #00402f; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-month-options .is-selected { background: #008a68; color: #caff00; font-weight: 600; }
+.touch-week-options { display: flex; flex-direction: column; gap: 8px; }
+.touch-week-options button { display: flex; align-items: center; justify-content: space-between; min-height: 48px; border-radius: 12px; padding: 12px 16px; background: #f3f7f5; border: 1.5px solid transparent; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-week-options span { color: #8fa79d; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
+.touch-week-options .is-selected { background: #008a6830; border-color: #008a68; }
+.touch-picker-actions { display: flex; gap: 10px; margin-top: 18px; }
+.touch-picker-actions > button, .touch-picker-actions > a { border-radius: 28px; padding: 14px 18px; min-height: 50px; background: #edffe8; color: #4b6a5f; text-decoration: none; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-picker-actions > button:first-child { background: #dce8e2; color: #8fa79d; }
+.touch-share-preview { margin-top: 16px; border-radius: 24px; width: 325px; height: 333px; object-fit: cover; }
+@media (prefers-reduced-motion: reduce) { .touch-journal-chevron, .touch-condition-wheel, .touch-condition-track, .touch-condition-options button { transition: none; } }
+
+/* Report waveform: one shared, calm six-second demo cycle. */
+.touch-live-wave { display: block; margin-top: 6px; overflow: hidden; }
+.touch-breath-motion { transform-origin: 164px 154px; animation: touch-breath-amplitude 6s ease-in-out infinite; }
+.touch-live-trace { stroke-dasharray: 24 76; animation: touch-breath-trace 6s linear infinite; }
+.touch-live-dot { offset-distance: 0%; offset-rotate: 0deg; animation: touch-breath-dot 6s linear infinite; }
+@keyframes touch-breath-amplitude { 0%,100% { transform: scaleY(.88); } 50% { transform: scaleY(1); } }
+@keyframes touch-breath-trace { to { stroke-dashoffset: -100; } }
+@keyframes touch-breath-dot { to { offset-distance: 100%; } }
+.touch-year-select { display: flex; align-items: center; gap: 8px; color: #4b6a5f; font-size: 14px; line-height: 19.6px; letter-spacing: -.28px; }
+.touch-year-select > select { font: inherit; font-weight: 600; color: #00402f; background: #f3f7f5; border: 1px solid #dce8e2; border-radius: 12px; min-height: 42px; padding: 6px 10px; }
+.touch-year-select > select:focus-visible { outline: 2px solid #008a68; outline-offset: 2px; }
+.touch-picker-heading { min-height: 42px; }
+.touch-calendar-jump-button { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: inherit; font: inherit; padding: 0; }
+.touch-calendar-jump-button::after { content: ''; width: 6px; height: 6px; border-right: 1.5px solid #008a68; border-bottom: 1.5px solid #008a68; transform: rotate(45deg) translateY(-2px); }
+.touch-calendar-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 16px 0 6px; }
+.touch-calendar-jump-actions { display: flex; width: 100%; justify-content: center; gap: 10px; }
+.touch-calendar-jump-actions button { min-height: 40px; border-radius: 20px; padding: 8px 20px; color: #4b6a5f; background: #dce8e2; font-size: 14px; line-height: 19.6px; }
+.touch-calendar-jump-actions button:last-child { background: #caff00; color: #00402f; }
+@media (prefers-reduced-motion: reduce) {
+  .touch-breath-motion,.touch-live-trace,.touch-live-dot { animation: none; }
+  .touch-live-dot { offset-distance: 50%; }
+}

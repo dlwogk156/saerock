@@ -1,0 +1,2186 @@
+[
+  {
+    "selector": ".auth-button span",
+    "frame": "884:15345",
+    "node": "884:15353",
+    "text": "구글 계정으로 시작하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".auth-heading h1",
+    "frame": "884:15362",
+    "node": "884:15365",
+    "text": "새록과 함께 시작해요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "25px",
+      "font-weight": "700",
+      "line-height": "35px",
+      "letter-spacing": "-0.5px"
+    }
+  },
+  {
+    "selector": ".auth-heading p",
+    "frame": "884:15362",
+    "node": "884:15366",
+    "text": "이메일로 간단하게 가입할 수 있어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".auth-field label",
+    "frame": "884:15362",
+    "node": "884:15368",
+    "text": "이메일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".text-input",
+    "frame": "884:15362",
+    "node": "I884:15369;884:21241",
+    "text": "example@email.com",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".agreement-row span",
+    "frame": "884:15362",
+    "node": "I884:15379;884:13687",
+    "text": "[필수] 서비스 이용약관 동의",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".all-agreements span",
+    "frame": "884:15362",
+    "node": "I884:15377;884:13687",
+    "text": "약관에 모두 동의해요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".terms-view",
+    "frame": "884:15362",
+    "node": "I884:15379;884:13688",
+    "text": "보기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".primary-button",
+    "frame": "884:15362",
+    "node": "I884:15382;884:13055",
+    "text": "가입하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".auth-switch, .forgot-password",
+    "frame": "884:15386",
+    "node": "884:15398",
+    "text": "비밀번호를 잊으셨나요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".profile-heading h1",
+    "frame": "884:15402",
+    "node": "884:15406",
+    "text": "식집사님께 궁금한 게 있어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "25px",
+      "font-weight": "700",
+      "line-height": "35px",
+      "letter-spacing": "-0.5px"
+    }
+  },
+  {
+    "selector": ".profile-heading p",
+    "frame": "884:15402",
+    "node": "884:15407",
+    "text": "알려주신 정보에 맞춰 돌봄 안내를 준비할게요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".field label, .field legend",
+    "frame": "884:15402",
+    "node": "884:15410",
+    "text": "이름",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".pill",
+    "frame": "884:16167",
+    "node": "I884:16182;884:13653",
+    "text": "여성",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".search-input input",
+    "frame": "884:15655",
+    "node": "I884:15673;884:21873",
+    "text": "식물 종류를 검색해 보세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".frequent-plants > p",
+    "frame": "884:16167",
+    "node": "884:16175",
+    "text": "사진 변경",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".level-card strong",
+    "frame": "884:16081",
+    "node": "I884:16084;884:21216",
+    "text": "내 식물 · 디바이스",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".level-card span",
+    "frame": "884:15362",
+    "node": "884:15366",
+    "text": "이메일로 간단하게 가입할 수 있어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".completion-copy h1",
+    "frame": "884:15566",
+    "node": "884:15570",
+    "text": "모든 준비가 끝났어요!",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".completion-copy p",
+    "frame": "884:15566",
+    "node": "884:15571",
+    "text": "오래오래사라라와 숨을 맞춰볼까요?\n센서돌과 바디필로우가 곁에서 함께해요.",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".start-now",
+    "frame": "884:15566",
+    "node": "884:15572",
+    "text": "지금 시작하기 >",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "700",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".setup-heading h1",
+    "frame": "1020:7166",
+    "node": "1020:7169",
+    "text": "디바이스를 연결해요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "25px",
+      "font-weight": "700",
+      "line-height": "35px",
+      "letter-spacing": "-0.5px"
+    }
+  },
+  {
+    "selector": ".setup-heading p",
+    "frame": "1020:7166",
+    "node": "1020:7170",
+    "text": "전원을 켜고 기다리세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".device-pair-text h2",
+    "frame": "1020:7166",
+    "node": "I1020:7172;884:13202",
+    "text": "새록스톤",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".device-pair-text p",
+    "frame": "1020:7166",
+    "node": "I1020:7172;884:13203",
+    "text": "찾는 중이에요…",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".scan-later-button, .scan-progress > span",
+    "frame": "1020:7186",
+    "node": "1020:7195",
+    "text": "다음에 스캔하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".day-badge",
+    "frame": "884:15576",
+    "node": "I884:15577;884:14590;884:21248",
+    "text": "D+221",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "15px",
+      "font-weight": "700",
+      "line-height": "22.5px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".home-name h1",
+    "frame": "884:15576",
+    "node": "I884:15577;884:14590;884:21253",
+    "text": "오래오래사라라",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "30px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".home-name p",
+    "frame": "884:15576",
+    "node": "I884:15577;884:14590;884:21254",
+    "text": "몬스테라",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "24px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".home-add, .home-notification",
+    "frame": "884:15576",
+    "node": "I884:15577;884:14590;884:21256;884:21228",
+    "text": "추가",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "13px",
+      "font-weight": "500",
+      "line-height": "19.5px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".home-notification i",
+    "frame": "884:15576",
+    "node": "I884:15577;884:14590;884:21257;884:12936;884:21239",
+    "text": "1",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "800",
+      "line-height": "18px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".home-status-card h2",
+    "frame": "884:15576",
+    "node": "I884:15580;884:14620",
+    "text": "새록스톤이 상태 변화를 감지했어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".home-status-card p",
+    "frame": "884:15576",
+    "node": "I884:15580;884:14621",
+    "text": "오래오래사라라에게 어떤 변화가 생겼을까요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-device-card h2",
+    "frame": "884:15576",
+    "node": "I884:15582;884:14666",
+    "text": "새록스톤",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".home-device-card p",
+    "frame": "884:15576",
+    "node": "I884:15582;884:14665",
+    "text": "연결됨",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".home-entry h2",
+    "frame": "884:15576",
+    "node": "I884:15584;884:14637",
+    "text": "필로우 사운드",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".home-newleaf-hint p",
+    "frame": "884:15692",
+    "node": "I884:15702;884:21301",
+    "text": "새순을 발견했군요! touch에서 일지를 열람해 보세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-notification-section h1",
+    "frame": "884:15637",
+    "node": "884:15640",
+    "text": "오늘",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-notification-copy > span",
+    "frame": "884:15637",
+    "node": "I884:15642;884:13135",
+    "text": "새순이 발견돼 새 일지가 열렸어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".home-notification-copy time",
+    "frame": "884:15637",
+    "node": "I884:15642;884:13136",
+    "text": "10분 전",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".home-empty-card h1",
+    "frame": "884:15709",
+    "node": "884:15714",
+    "text": "식물을 추가해주세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".home-empty-card p",
+    "frame": "884:15709",
+    "node": "884:15715",
+    "text": "식물과 디바이스를 등록하고 숨을 맞춰보세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-plant-dialog h2",
+    "frame": "884:15655",
+    "node": "884:15660",
+    "text": "새 식물 등록",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".home-plant-dialog-top p",
+    "frame": "884:15655",
+    "node": "884:15661",
+    "text": "함께할 식물을 하나 더 알려주세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-plant-photo p",
+    "frame": "884:15655",
+    "node": "884:15667",
+    "text": "사진 추가 (선택)",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".home-plant-field",
+    "frame": "884:15655",
+    "node": "884:15669",
+    "text": "식물 이름",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".home-plant-field input",
+    "frame": "884:15655",
+    "node": "I884:15670;884:21241",
+    "text": "이름을 지어 주세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".home-plant-actions button",
+    "frame": "884:15655",
+    "node": "I884:15676;884:13667",
+    "text": "등록하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".sound-power",
+    "frame": "884:15614",
+    "node": "I884:15616;884:13118",
+    "text": "호흡 소리 켜기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".sound-volume-top label",
+    "frame": "884:15614",
+    "node": "I884:15618;884:13754",
+    "text": "소리 크기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".sound-volume-top > span",
+    "frame": "884:15614",
+    "node": "I884:15618;884:13755",
+    "text": "60%",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".available-sounds h1, .locked-sounds-heading h2",
+    "frame": "884:15614",
+    "node": "884:15620",
+    "text": "바디필로우 호흡 소리",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".sound-item-copy strong",
+    "frame": "884:15614",
+    "node": "I884:15621;884:14802",
+    "text": "안정숨",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".sound-item-copy > span, .sound-duration, .locked-sounds-heading > span",
+    "frame": "884:15614",
+    "node": "I884:15622;884:14803",
+    "text": "편안한 순간 같이 숨쉬어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".app-title-row p, .sound-header p",
+    "frame": "884:15614",
+    "node": "I884:15633;884:12844",
+    "text": "호흡 소리",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-summary h1",
+    "frame": "884:15857",
+    "node": "884:15863",
+    "text": "우리집 도전과제",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".around-summary p",
+    "frame": "884:15857",
+    "node": "884:15864",
+    "text": "새록 스톤이 집 환경을 스캔하고\n도전과제를 생성했어요!",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".around-summary-progress > span, .around-section-label",
+    "frame": "884:15857",
+    "node": "884:15868",
+    "text": "열린 과제",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-summary-progress strong",
+    "frame": "884:15857",
+    "node": "884:15871",
+    "text": "2 / 8",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-mission-description",
+    "frame": "884:15857",
+    "node": "I1113:23512;1113:23175;858:4046",
+    "text": "줄기가 길어 허리가 꺾이고 있어요. \n나무젓가락을 활용해 지지대를 만들어보세요.",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".around-mission-primary",
+    "frame": "884:15857",
+    "node": "I1113:23512;1113:23175;858:4045",
+    "text": "도전 인증하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-completed-label strong",
+    "frame": "884:15857",
+    "node": "I1002:6527;1002:6500",
+    "text": "가습기 곁으로 옮기기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".around-completed-label > span",
+    "frame": "884:15857",
+    "node": "I1002:6527;1002:6501",
+    "text": "10월 6일 열림",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-reward > strong",
+    "frame": "884:15857",
+    "node": "884:15890",
+    "text": "1",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".around-reward > p",
+    "frame": "884:15857",
+    "node": "884:15891",
+    "text": "도전과제 3개를 완료하면\n새로운 호흡 사운드가 열려요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-locked-item",
+    "frame": "884:15857",
+    "node": "I981:8259;981:8256",
+    "text": "???",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".around-scan-heading",
+    "frame": "884:15857",
+    "node": "I884:15910;884:21219;884:21216",
+    "text": "스캔하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-house-heading h2",
+    "frame": "884:15857",
+    "node": "884:15942",
+    "text": "우리집 스캔현황",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".around-house-heading p",
+    "frame": "884:15857",
+    "node": "884:15943",
+    "text": "플러스 버튼을 눌러 도구를 추가해보세요.",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-map-bubble",
+    "frame": "884:15857",
+    "node": "I981:8283;981:8280",
+    "text": "남향 큰 창",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-rescan-button strong",
+    "frame": "884:15857",
+    "node": "884:15949",
+    "text": "다시 스캔하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".around-rescan-button > span > span",
+    "frame": "884:15857",
+    "node": "884:15950",
+    "text": "집에 변화가 생겼나요? \n다시 스캔하고 재밌는 도전과제를 만나보세요.",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-check-description h1",
+    "frame": "884:16048",
+    "node": "884:16055",
+    "text": "사진을 확인하고 있어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".around-check-description p",
+    "frame": "884:16048",
+    "node": "884:16056",
+    "text": "AI가 미션을 실천했는지 살펴보는 중이에요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-check-stepper strong",
+    "frame": "884:16048",
+    "node": "I884:16057;884:13827",
+    "text": "사진 업로드",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-check-stepper li > span > span",
+    "frame": "884:16048",
+    "node": "I884:16057;884:13828",
+    "text": "확인 중…",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".around-completion-heading h1",
+    "frame": "884:16064",
+    "node": "884:16070",
+    "text": "미션 완료!",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".around-share-badge, .around-share-info > div",
+    "frame": "884:16064",
+    "node": "I884:16071;884:21819",
+    "text": "도전과제 인증",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".around-share-info h2",
+    "frame": "884:16064",
+    "node": "I884:16071;884:21820",
+    "text": "나무 젓가락 지지대 만들기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".around-share-info > p",
+    "frame": "884:16064",
+    "node": "I884:16071;884:21821",
+    "text": "오래오래사라라와 함께한 지 221일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".around-completion-actions button",
+    "frame": "884:16064",
+    "node": "I884:16074;884:13667",
+    "text": "인증 공유하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".around-photo-sheet h2",
+    "frame": "1002:6407",
+    "node": "I1002:6422;884:21840",
+    "text": "인증사진 올리기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".around-photo-sheet > button",
+    "frame": "1002:6407",
+    "node": "I1002:6422;884:21843",
+    "text": "사진 찍기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".around-photo-sheet > button.around-sheet-cancel",
+    "frame": "1002:6407",
+    "node": "I1002:6422;884:21849",
+    "text": "취소",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-profile-copy strong",
+    "frame": "884:16081",
+    "node": "I884:16083;884:21312",
+    "text": "다람님",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".my-profile-copy > span",
+    "frame": "884:16081",
+    "node": "I884:16083;884:21313",
+    "text": "새록과 함께한 지 221일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-section-heading h1",
+    "frame": "884:16081",
+    "node": "I884:16084;884:21216",
+    "text": "내 식물 · 디바이스",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".my-section-heading button",
+    "frame": "884:16081",
+    "node": "I884:16084;884:21217",
+    "text": "추가",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-plant-row-copy strong",
+    "frame": "884:16081",
+    "node": "I884:16085;884:21329",
+    "text": "오래오래사라라",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "700",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-plant-row-copy > span",
+    "frame": "884:16081",
+    "node": "I884:16085;884:21330",
+    "text": "필레아페페 · 거실 창가",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "700",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-list-row",
+    "frame": "884:16094",
+    "node": "I884:16102;884:13118",
+    "text": "불편 신호 알림",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-main-list .my-list-row > span:first-child",
+    "frame": "884:16081",
+    "node": "I884:16087;884:13115",
+    "text": "알림 · 방해 금지",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "700",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-row-value",
+    "frame": "884:16150",
+    "node": "I884:16156;884:13122",
+    "text": "saerock@email.com",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-label",
+    "frame": "884:16094",
+    "node": "884:16100",
+    "text": "알림 받기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-limit-chips button",
+    "frame": "884:16094",
+    "node": "I884:16108;884:13065",
+    "text": "3회",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-profile-avatar-edit > button:last-of-type",
+    "frame": "884:16167",
+    "node": "884:16175",
+    "text": "사진 변경",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-field > span",
+    "frame": "884:16167",
+    "node": "884:16177",
+    "text": "닉네임",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-field > input, .my-field > select",
+    "frame": "884:16167",
+    "node": "I884:16178;884:21241",
+    "text": "다람",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-choices button",
+    "frame": "884:16167",
+    "node": "I884:16182;884:13653",
+    "text": "여성",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-soft-button",
+    "frame": "884:16167",
+    "node": "I884:16195;884:13667",
+    "text": "저장하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-day-badge",
+    "frame": "884:16201",
+    "node": "884:16208",
+    "text": "D+221",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-plant-summary-copy h1",
+    "frame": "884:16201",
+    "node": "884:16209",
+    "text": "오래오래사라라",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".my-plant-summary-copy > p",
+    "frame": "884:16201",
+    "node": "884:16210",
+    "text": "필레아 페페 · 거실 창가",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-stat-row",
+    "frame": "884:16201",
+    "node": "884:16215",
+    "text": "식물 종류",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-device-row-copy > strong",
+    "frame": "884:16201",
+    "node": "884:16235",
+    "text": "센서돌",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-device-row-copy > span",
+    "frame": "884:16201",
+    "node": "884:16238",
+    "text": "연결됨 · 배터리 82%",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-danger-link",
+    "frame": "884:16201",
+    "node": "884:16252",
+    "text": "이 식물 삭제하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-device-summary h1",
+    "frame": "884:16262",
+    "node": "884:16270",
+    "text": "센서돌",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".my-device-connection-badge",
+    "frame": "884:16262",
+    "node": "884:16273",
+    "text": "연결됨",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-withdraw-notice h2",
+    "frame": "884:16322",
+    "node": "884:16328",
+    "text": "탈퇴하기 전에 확인해 주세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-withdraw-notice p",
+    "frame": "884:16322",
+    "node": "884:16329",
+    "text": "성장일지, 새순 기록, 도전과제 기록이 모두 사라지고 다시 되돌릴 수 없어요.",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-withdraw-agreement",
+    "frame": "884:16322",
+    "node": "I884:16337;884:13687",
+    "text": "안내 내용을 모두 확인했어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-withdraw-button",
+    "frame": "884:16322",
+    "node": "884:16339",
+    "text": "탈퇴하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-confirm-dialog h2",
+    "frame": "1057:19812",
+    "node": "1057:19815",
+    "text": "로그아웃할까요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".my-confirm-dialog > p",
+    "frame": "1057:19812",
+    "node": "1057:19816",
+    "text": "다시 로그인하면 기록을 이어서 볼 수 있어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-overlay-actions button",
+    "frame": "1057:19812",
+    "node": "I1057:19818;884:13663",
+    "text": "취소",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".my-quiet-heading h2",
+    "frame": "884:16121",
+    "node": "884:16126",
+    "text": "방해 금지 시간",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".my-quiet-heading p",
+    "frame": "884:16121",
+    "node": "884:16127",
+    "text": "이 시간에는 알림을 보내지 않아요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-time-wheel-wrap > span",
+    "frame": "884:16121",
+    "node": "884:16130",
+    "text": "시작",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".my-time-wheel button",
+    "frame": "884:16121",
+    "node": "I1003:7317;1003:7122",
+    "text": "오후 11:00",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".my-edit-plant-dialog h2",
+    "frame": "884:15655",
+    "node": "884:15660",
+    "text": "새 식물 등록",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".my-edit-photo-button",
+    "frame": "884:15655",
+    "node": "884:15667",
+    "text": "사진 추가 (선택)",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-section-title",
+    "frame": "884:15729",
+    "node": "I884:15731;884:21219;884:21216",
+    "text": "새록필로우의 교감",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-tab",
+    "frame": "884:15729",
+    "node": "I884:15754;884:15026;884:14786",
+    "text": "대시보드",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-card-heading",
+    "frame": "884:15729",
+    "node": "884:15736",
+    "text": "오래오래사라라의 \n현재 호흡 패턴",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".touch-signal",
+    "frame": "884:15729",
+    "node": "884:15739",
+    "text": "현재 교감 중",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-card-title",
+    "frame": "884:15729",
+    "node": "I884:15749;884:14833",
+    "text": "물 준 횟수",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-water-value",
+    "frame": "884:15729",
+    "node": "I884:15749;884:14828",
+    "text": "0",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "50px",
+      "font-weight": "800",
+      "line-height": "70px",
+      "letter-spacing": "-1px"
+    }
+  },
+  {
+    "selector": ".touch-window-day b",
+    "frame": "884:15729",
+    "node": "I884:15750;884:13219",
+    "text": "토",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-window-average",
+    "frame": "884:15729",
+    "node": "I884:15750;884:13247",
+    "text": "평균 3시간",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-period-label, .touch-picker-heading h3",
+    "frame": "881:23587",
+    "node": "I978:8559;978:8489",
+    "text": "11월 16일 ~ 11월 22일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-period-segments button",
+    "frame": "881:23587",
+    "node": "I978:8547;978:8453",
+    "text": "주간",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-pillow-message h3, .touch-card-title-row h3, .touch-month-stats h3, .touch-yearly-card h3",
+    "frame": "881:23587",
+    "node": "I936:5489;936:5459",
+    "text": "새록필로우의 한 마디",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-speech",
+    "frame": "881:23587",
+    "node": "I936:5489;936:5463",
+    "text": "호흡이 불안정한 날이 많아요.\n날씨가 추워졌기 때문일까요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".touch-analysis-badge",
+    "frame": "881:23587",
+    "node": "I936:5534;936:5526",
+    "text": "안정호흡",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-frequent-pattern > p",
+    "frame": "881:23587",
+    "node": "I936:5579;936:5554",
+    "text": "이번주에는 안정호흡패턴을 많이 보였어요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-sleep-total h3, .touch-comparison, .touch-year-legend",
+    "frame": "881:23587",
+    "node": "I965:30224;965:30212",
+    "text": "평균 수면 시간",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-sleep-total > strong, .touch-stability-ring strong, .touch-discomfort-stat > strong",
+    "frame": "881:23587",
+    "node": "I965:30224;965:30213",
+    "text": "7h 16m",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".touch-journal-summary h1",
+    "frame": "884:15810",
+    "node": "I884:15811;884:13465",
+    "text": "세번째 새순을 발견하셨군요!",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".touch-journal-summary-date",
+    "frame": "884:15810",
+    "node": "I884:15811;884:13468",
+    "text": "10월 21일 ~ 11월 6일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-journal-caption",
+    "frame": "884:15810",
+    "node": "I884:15811;884:13469",
+    "text": "새록스톤이 찍은 사진을 열어볼까요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-open-journal",
+    "frame": "884:15810",
+    "node": "I884:15811;884:13472",
+    "text": "기록 열어보기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-older-journal strong",
+    "frame": "884:15810",
+    "node": "I1003:6604;1003:6434",
+    "text": "두번째 새순",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-older-journal button > span:not(.touch-journal-chevron)",
+    "frame": "884:15810",
+    "node": "I1003:6604;1003:6435",
+    "text": "10월 21일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-journal-detail-header h1",
+    "frame": "884:15831",
+    "node": "I884:15833;884:13503",
+    "text": "세번째 새순",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "26px",
+      "font-weight": "800",
+      "line-height": "36.4px",
+      "letter-spacing": "-0.52px"
+    }
+  },
+  {
+    "selector": ".touch-journal-detail-header button, .touch-journal-range, .touch-journal-collapse",
+    "frame": "884:15831",
+    "node": "I884:15833;884:13506",
+    "text": "공유하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-journal-stats span, .touch-timeline time",
+    "frame": "884:15831",
+    "node": "I884:15833;884:13513",
+    "text": "교감",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-journal-stats strong",
+    "frame": "884:15831",
+    "node": "I884:15833;884:13514",
+    "text": "18회",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-timeline li > p",
+    "frame": "884:15831",
+    "node": "I884:15833;884:13522;884:13548",
+    "text": "세번째 새순 발견",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-day-badge",
+    "frame": "884:16357",
+    "node": "884:16368",
+    "text": "D+221",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "15px",
+      "font-weight": "700",
+      "line-height": "22.5px",
+      "letter-spacing": "0px"
+    }
+  },
+  {
+    "selector": ".touch-day-navigation p",
+    "frame": "884:16357",
+    "node": "884:16371",
+    "text": "2026년 11월 26일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-day-speech > p",
+    "frame": "884:16357",
+    "node": "884:16374",
+    "text": "새록스톤의 질문",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-day-speech > h2",
+    "frame": "884:16357",
+    "node": "884:16375",
+    "text": "오늘은 오래오래사라라의\n잎 무늬는 어땠나요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".touch-day-memo textarea",
+    "frame": "884:16357",
+    "node": "I884:16404;884:14066",
+    "text": "잎의 변화를 관찰해보았나요?",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-save-record",
+    "frame": "884:16357",
+    "node": "I884:16404;884:14069",
+    "text": "저장하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-condition-options button",
+    "frame": "884:16357",
+    "node": "I884:16405;884:14989",
+    "text": "양호해요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-calendar-month h3, .touch-selected-day h3",
+    "frame": "884:16357",
+    "node": "I998:7391;998:5389;884:21514",
+    "text": "2026년 11월",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "17px",
+      "font-weight": "700",
+      "line-height": "23.8px",
+      "letter-spacing": "-0.34px"
+    }
+  },
+  {
+    "selector": ".touch-calendar-weekday",
+    "frame": "884:16357",
+    "node": "I998:7391;998:5389;884:21518",
+    "text": "일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-calendar-grid button",
+    "frame": "884:16357",
+    "node": "I998:7391;998:5389;981:7583;981:7554",
+    "text": "1",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-selected-day p",
+    "frame": "884:16357",
+    "node": "I998:7391;998:5511;998:5214",
+    "text": "기록이 있는 날짜를 눌러 확인해 보세요",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-period-dialog h2",
+    "frame": "884:15779",
+    "node": "I884:15783;884:14410",
+    "text": "월 선택",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "20px",
+      "font-weight": "700",
+      "line-height": "28px",
+      "letter-spacing": "-0.4px"
+    }
+  },
+  {
+    "selector": ".touch-picker-subtitle",
+    "frame": "884:15779",
+    "node": "I884:15783;884:14411",
+    "text": "2026년 10월",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-month-options button",
+    "frame": "884:15779",
+    "node": "I884:15783;884:14419",
+    "text": "1월",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "400",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-month-options .is-selected",
+    "frame": "884:15779",
+    "node": "I884:15783;884:14439",
+    "text": "10월",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "14px",
+      "font-weight": "600",
+      "line-height": "19.6px",
+      "letter-spacing": "-0.28px"
+    }
+  },
+  {
+    "selector": ".touch-picker-actions > button, .touch-picker-actions > a",
+    "frame": "884:15779",
+    "node": "I884:15786;884:13667",
+    "text": "적용하기",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-week-options button",
+    "frame": "997:5249",
+    "node": "I997:5294;997:5150",
+    "text": "11월 2일 ~ 11월 8일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "16px",
+      "font-weight": "500",
+      "line-height": "22.4px",
+      "letter-spacing": "-0.32px"
+    }
+  },
+  {
+    "selector": ".touch-week-options span, .touch-picker-selection",
+    "frame": "997:5249",
+    "node": "I997:5294;997:5147",
+    "text": "선택한 주: 11월 16일 ~ 11월 22일",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  },
+  {
+    "selector": ".touch-year-month",
+    "frame": "881:23617",
+    "node": "I936:5830;936:5814",
+    "text": "1월",
+    "css": {
+      "font-family": "'SUIT', sans-serif",
+      "font-size": "12px",
+      "font-weight": "500",
+      "line-height": "16.8px",
+      "letter-spacing": "-0.24px"
+    }
+  }
+]

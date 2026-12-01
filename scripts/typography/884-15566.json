@@ -1,0 +1,75 @@
+{
+  "id": "884:15566",
+  "name": "onboarding / 설정 완료",
+  "rows": [
+    [
+      "884:15570",
+      "모든 준비가 끝났어요!",
+      {
+        "family": "SUIT",
+        "style": "ExtraBold"
+      },
+      26,
+      800,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15571",
+      "오래오래사라라와 숨을 맞춰볼까요?\n센서돌과 바디필로우가 곁에서 함께해요.",
+      {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      14,
+      400,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "884:15572",
+      "지금 시작하기 >",
+      {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      14,
+      700,
+      {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    ],
+    [
+      "I884:15573;981:8547",
+      "9:41",
+      null,
+      17.670000076293945,
+      590,
+      {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    ]
+  ]
+}

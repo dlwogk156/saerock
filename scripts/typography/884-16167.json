@@ -1,0 +1,362 @@
+{
+  "id": "884:16167",
+  "name": "my / 프로필 편집",
+  "texts": [
+    {
+      "id": "884:16175",
+      "text": "사진 변경",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 12,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16177",
+      "text": "닉네임",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16178;884:21241",
+      "text": "다람",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16180",
+      "text": "성별",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16182;884:13653",
+      "text": "여성",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16183;884:13651",
+      "text": "남성",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16184;884:13651",
+      "text": "선택 안 함",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16186",
+      "text": "나이",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16187;884:21241",
+      "text": "나이를 입력해 주세요",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16189",
+      "text": "식집사 단계",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16191;884:13651",
+      "text": "초보",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16192;884:13653",
+      "text": "중급",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16193;884:13651",
+      "text": "프로",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16195;884:13667",
+      "text": "저장하기",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16196;981:8547",
+      "text": "9:41",
+      "size": 17.670000076293945,
+      "weight": 590,
+      "line": {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      "spacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16197;884:12844",
+      "text": "프로필 편집",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16199;884:12817",
+      "text": "home",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16199;884:12821",
+      "text": "touch",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16199;884:12825",
+      "text": "around",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16199;884:12829",
+      "text": "my",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  ]
+}

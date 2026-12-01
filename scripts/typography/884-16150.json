@@ -1,0 +1,236 @@
+{
+  "id": "884:16150",
+  "name": "my / 계정",
+  "texts": [
+    {
+      "id": "I884:16156;884:13121",
+      "text": "이메일",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16156;884:13122",
+      "text": "saerock@email.com",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16157;884:13121",
+      "text": "로그인 방식",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16157;884:13122",
+      "text": "카카오",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16158;884:13115",
+      "text": "비밀번호 변경",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16160;884:13115",
+      "text": "로그아웃",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16161;884:13115",
+      "text": "회원 탈퇴",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16162;981:8547",
+      "text": "9:41",
+      "size": 17.670000076293945,
+      "weight": 590,
+      "line": {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      "spacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16163;884:12844",
+      "text": "계정",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16165;884:12817",
+      "text": "home",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16165;884:12821",
+      "text": "touch",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16165;884:12825",
+      "text": "around",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16165;884:12829",
+      "text": "my",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  ]
+}

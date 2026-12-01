@@ -1,0 +1,347 @@
+/* Generated from scripts/typography/*.json by generate_typography.py. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* Figma 884:15345 · 884:15353 */
+.auth-button span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15362 · 884:15365 */
+.auth-heading h1 { font-family: 'SUIT', sans-serif; font-size: 25px; font-weight: 700; line-height: 35px; letter-spacing: -0.5px; }
+/* Figma 884:15362 · 884:15366 */
+.auth-heading p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15362 · 884:15368 */
+.auth-field label { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15362 · I884:15369;884:21241 */
+.text-input { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15362 · I884:15379;884:13687 */
+.agreement-row span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15362 · I884:15377;884:13687 */
+.all-agreements span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15362 · I884:15379;884:13688 */
+.terms-view { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15362 · I884:15382;884:13055 */
+.primary-button { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15386 · 884:15398 */
+.auth-switch, .forgot-password { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15402 · 884:15406 */
+.profile-heading h1 { font-family: 'SUIT', sans-serif; font-size: 25px; font-weight: 700; line-height: 35px; letter-spacing: -0.5px; }
+/* Figma 884:15402 · 884:15407 */
+.profile-heading p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15402 · 884:15410 */
+.field label, .field legend { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16167 · I884:16182;884:13653 */
+.pill { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15655 · I884:15673;884:21873 */
+.search-input input { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16167 · 884:16175 */
+.frequent-plants > p { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16081 · I884:16084;884:21216 */
+.level-card strong { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15362 · 884:15366 */
+.level-card span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15566 · 884:15570 */
+.completion-copy h1 { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15566 · 884:15571 */
+.completion-copy p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15566 · 884:15572 */
+.start-now { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 700; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 1020:7166 · 1020:7169 */
+.setup-heading h1 { font-family: 'SUIT', sans-serif; font-size: 25px; font-weight: 700; line-height: 35px; letter-spacing: -0.5px; }
+/* Figma 1020:7166 · 1020:7170 */
+.setup-heading p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 1020:7166 · I1020:7172;884:13202 */
+.device-pair-text h2 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 1020:7166 · I1020:7172;884:13203 */
+.device-pair-text p { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 1020:7186 · 1020:7195 */
+.scan-later-button, .scan-progress > span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15576 · I884:15577;884:14590;884:21248 */
+.day-badge { font-family: 'SUIT', sans-serif; font-size: 15px; font-weight: 700; line-height: 22.5px; letter-spacing: 0px; }
+/* Figma 884:15576 · I884:15577;884:14590;884:21253 */
+.home-name h1 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 30px; letter-spacing: 0px; }
+/* Figma 884:15576 · I884:15577;884:14590;884:21254 */
+.home-name p { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 24px; letter-spacing: 0px; }
+/* Figma 884:15576 · I884:15577;884:14590;884:21256;884:21228 */
+.home-add, .home-notification { font-family: 'SUIT', sans-serif; font-size: 13px; font-weight: 500; line-height: 19.5px; letter-spacing: 0px; }
+/* Figma 884:15576 · I884:15577;884:14590;884:21257;884:12936;884:21239 */
+.home-notification i { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 800; line-height: 18px; letter-spacing: 0px; }
+/* Figma 884:15576 · I884:15580;884:14620 */
+.home-status-card h2 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15576 · I884:15580;884:14621 */
+.home-status-card p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15576 · I884:15582;884:14666 */
+.home-device-card h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15576 · I884:15582;884:14665 */
+.home-device-card p { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15576 · I884:15584;884:14637 */
+.home-entry h2 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15692 · I884:15702;884:21301 */
+.home-newleaf-hint p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15637 · 884:15640 */
+.home-notification-section h1 { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15637 · I884:15642;884:13135 */
+.home-notification-copy > span { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15637 · I884:15642;884:13136 */
+.home-notification-copy time { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15709 · 884:15714 */
+.home-empty-card h1 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15709 · 884:15715 */
+.home-empty-card p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15655 · 884:15660 */
+.home-plant-dialog h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15655 · 884:15661 */
+.home-plant-dialog-top p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15655 · 884:15667 */
+.home-plant-photo p { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15655 · 884:15669 */
+.home-plant-field { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15655 · I884:15670;884:21241 */
+.home-plant-field input { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15655 · I884:15676;884:13667 */
+.home-plant-actions button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15614 · I884:15616;884:13118 */
+.sound-power { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15614 · I884:15618;884:13754 */
+.sound-volume-top label { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15614 · I884:15618;884:13755 */
+.sound-volume-top > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15614 · 884:15620 */
+.available-sounds h1, .locked-sounds-heading h2 { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15614 · I884:15621;884:14802 */
+.sound-item-copy strong { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15614 · I884:15622;884:14803 */
+.sound-item-copy > span, .sound-duration, .locked-sounds-heading > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15614 · I884:15633;884:12844 */
+.app-title-row p, .sound-header p { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15857 · 884:15863 */
+.around-summary h1 { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15857 · 884:15864 */
+.around-summary p { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15857 · 884:15868 */
+.around-summary-progress > span, .around-section-label { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15857 · 884:15871 */
+.around-summary-progress strong { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15857 · I1113:23512;1113:23175;858:4046 */
+.around-mission-description { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15857 · I1113:23512;1113:23175;858:4045 */
+.around-mission-primary { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15857 · I1002:6527;1002:6500 */
+.around-completed-label strong { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15857 · I1002:6527;1002:6501 */
+.around-completed-label > span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15857 · 884:15890 */
+.around-reward > strong { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15857 · 884:15891 */
+.around-reward > p { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15857 · I981:8259;981:8256 */
+.around-locked-item { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15857 · I884:15910;884:21219;884:21216 */
+.around-scan-heading { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15857 · 884:15942 */
+.around-house-heading h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15857 · 884:15943 */
+.around-house-heading p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15857 · I981:8283;981:8280 */
+.around-map-bubble { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15857 · 884:15949 */
+.around-rescan-button strong { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15857 · 884:15950 */
+.around-rescan-button > span > span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16048 · 884:16055 */
+.around-check-description h1 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:16048 · 884:16056 */
+.around-check-description p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16048 · I884:16057;884:13827 */
+.around-check-stepper strong { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16048 · I884:16057;884:13828 */
+.around-check-stepper li > span > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16064 · 884:16070 */
+.around-completion-heading h1 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:16064 · I884:16071;884:21819 */
+.around-share-badge, .around-share-info > div { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16064 · I884:16071;884:21820 */
+.around-share-info h2 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:16064 · I884:16071;884:21821 */
+.around-share-info > p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16064 · I884:16074;884:13667 */
+.around-completion-actions button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 1002:6407 · I1002:6422;884:21840 */
+.around-photo-sheet h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 1002:6407 · I1002:6422;884:21843 */
+.around-photo-sheet > button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 1002:6407 · I1002:6422;884:21849 */
+.around-photo-sheet > button.around-sheet-cancel { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16081 · I884:16083;884:21312 */
+.my-profile-copy strong { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:16081 · I884:16083;884:21313 */
+.my-profile-copy > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 700; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16081 · I884:16084;884:21216 */
+.my-section-heading h1 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:16081 · I884:16084;884:21217 */
+.my-section-heading button { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 700; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16081 · I884:16085;884:21329 */
+.my-plant-row-copy strong { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 700; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16081 · I884:16085;884:21330 */
+.my-plant-row-copy > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 700; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16094 · I884:16102;884:13118 */
+.my-list-row { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16081 · I884:16087;884:13115 */
+.my-main-list .my-list-row > span:first-child { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 700; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16150 · I884:16156;884:13122 */
+.my-row-value { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16094 · 884:16100 */
+.my-label { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16094 · I884:16108;884:13065 */
+.my-limit-chips button { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16167 · 884:16175 */
+.my-profile-avatar-edit > button:last-of-type { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16167 · 884:16177 */
+.my-field > span { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16167 · I884:16178;884:21241 */
+.my-field > input, .my-field > select { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16167 · I884:16182;884:13653 */
+.my-choices button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16167 · I884:16195;884:13667 */
+.my-soft-button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16201 · 884:16208 */
+.my-day-badge { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16201 · 884:16209 */
+.my-plant-summary-copy h1 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:16201 · 884:16210 */
+.my-plant-summary-copy > p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16201 · 884:16215 */
+.my-stat-row { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16201 · 884:16235 */
+.my-device-row-copy > strong { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16201 · 884:16238 */
+.my-device-row-copy > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16201 · 884:16252 */
+.my-danger-link { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16262 · 884:16270 */
+.my-device-summary h1 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:16262 · 884:16273 */
+.my-device-connection-badge { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16322 · 884:16328 */
+.my-withdraw-notice h2 { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16322 · 884:16329 */
+.my-withdraw-notice p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16322 · I884:16337;884:13687 */
+.my-withdraw-agreement { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16322 · 884:16339 */
+.my-withdraw-button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 1057:19812 · 1057:19815 */
+.my-confirm-dialog h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 1057:19812 · 1057:19816 */
+.my-confirm-dialog > p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 1057:19812 · I1057:19818;884:13663 */
+.my-overlay-actions button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16121 · 884:16126 */
+.my-quiet-heading h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:16121 · 884:16127 */
+.my-quiet-heading p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16121 · 884:16130 */
+.my-time-wheel-wrap > span { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16121 · I1003:7317;1003:7122 */
+.my-time-wheel button { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15655 · 884:15660 */
+.my-edit-plant-dialog h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15655 · 884:15667 */
+.my-edit-photo-button { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15729 · I884:15731;884:21219;884:21216 */
+.touch-section-title { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15729 · I884:15754;884:15026;884:14786 */
+.touch-tab { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:15729 · 884:15736 */
+.touch-card-heading { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15729 · 884:15739 */
+.touch-signal { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15729 · I884:15749;884:14833 */
+.touch-card-title { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15729 · I884:15749;884:14828 */
+.touch-water-value { font-family: 'SUIT', sans-serif; font-size: 50px; font-weight: 800; line-height: 70px; letter-spacing: -1px; }
+/* Figma 884:15729 · I884:15750;884:13219 */
+.touch-window-day b { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15729 · I884:15750;884:13247 */
+.touch-window-average { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 881:23587 · I978:8559;978:8489 */
+.touch-period-label, .touch-picker-heading h3 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 881:23587 · I978:8547;978:8453 */
+.touch-period-segments button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 881:23587 · I936:5489;936:5459 */
+.touch-pillow-message h3, .touch-card-title-row h3, .touch-month-stats h3, .touch-yearly-card h3 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 881:23587 · I936:5489;936:5463 */
+.touch-speech { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 881:23587 · I936:5534;936:5526 */
+.touch-analysis-badge { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 881:23587 · I936:5579;936:5554 */
+.touch-frequent-pattern > p { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 881:23587 · I965:30224;965:30212 */
+.touch-sleep-total h3, .touch-comparison, .touch-year-legend { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 881:23587 · I965:30224;965:30213 */
+.touch-sleep-total > strong, .touch-stability-ring strong, .touch-discomfort-stat > strong { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15810 · I884:15811;884:13465 */
+.touch-journal-summary h1 { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15810 · I884:15811;884:13468 */
+.touch-journal-summary-date { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15810 · I884:15811;884:13469 */
+.touch-journal-caption { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15810 · I884:15811;884:13472 */
+.touch-open-journal { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15810 · I1003:6604;1003:6434 */
+.touch-older-journal strong { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15810 · I1003:6604;1003:6435 */
+.touch-older-journal button > span:not(.touch-journal-chevron) { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15831 · I884:15833;884:13503 */
+.touch-journal-detail-header h1 { font-family: 'SUIT', sans-serif; font-size: 26px; font-weight: 800; line-height: 36.4px; letter-spacing: -0.52px; }
+/* Figma 884:15831 · I884:15833;884:13506 */
+.touch-journal-detail-header button, .touch-journal-range, .touch-journal-collapse { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15831 · I884:15833;884:13513 */
+.touch-journal-stats span, .touch-timeline time { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:15831 · I884:15833;884:13514 */
+.touch-journal-stats strong { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:15831 · I884:15833;884:13522;884:13548 */
+.touch-timeline li > p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16357 · 884:16368 */
+.touch-day-badge { font-family: 'SUIT', sans-serif; font-size: 15px; font-weight: 700; line-height: 22.5px; letter-spacing: 0px; }
+/* Figma 884:16357 · 884:16371 */
+.touch-day-navigation p { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16357 · 884:16374 */
+.touch-day-speech > p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16357 · 884:16375 */
+.touch-day-speech > h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:16357 · I884:16404;884:14066 */
+.touch-day-memo textarea { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16357 · I884:16404;884:14069 */
+.touch-save-record { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16357 · I884:16405;884:14989 */
+.touch-condition-options button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 884:16357 · I998:7391;998:5389;884:21514 */
+.touch-calendar-month h3, .touch-selected-day h3 { font-family: 'SUIT', sans-serif; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; }
+/* Figma 884:16357 · I998:7391;998:5389;884:21518 */
+.touch-calendar-weekday { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 884:16357 · I998:7391;998:5389;981:7583;981:7554 */
+.touch-calendar-grid button { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:16357 · I998:7391;998:5511;998:5214 */
+.touch-selected-day p { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15779 · I884:15783;884:14410 */
+.touch-period-dialog h2 { font-family: 'SUIT', sans-serif; font-size: 20px; font-weight: 700; line-height: 28px; letter-spacing: -0.4px; }
+/* Figma 884:15779 · I884:15783;884:14411 */
+.touch-picker-subtitle { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15779 · I884:15783;884:14419 */
+.touch-month-options button { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 400; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15779 · I884:15783;884:14439 */
+.touch-month-options .is-selected { font-family: 'SUIT', sans-serif; font-size: 14px; font-weight: 600; line-height: 19.6px; letter-spacing: -0.28px; }
+/* Figma 884:15779 · I884:15786;884:13667 */
+.touch-picker-actions > button, .touch-picker-actions > a { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 997:5249 · I997:5294;997:5150 */
+.touch-week-options button { font-family: 'SUIT', sans-serif; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -0.32px; }
+/* Figma 997:5249 · I997:5294;997:5147 */
+.touch-week-options span, .touch-picker-selection { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+/* Figma 881:23617 · I936:5830;936:5814 */
+.touch-year-month { font-family: 'SUIT', sans-serif; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; }
+
+/* Exact outlined Figma labels: Noto Sans KR Bold and Gothic A1 Bold.
+   Keep their line boxes at the source dimensions; no fallback font is involved. */
+.figma-type-label { display: inline-block; vertical-align: top; flex: none; }
+.around-mission-heading { font-size: 0; }
+.around-mission-heading p, .around-mission-heading h2, .around-mission-back h3 { display: flex; align-items: center; justify-content: center; }
+.around-mission-front .around-mission-heading h2 { background: none; -webkit-text-fill-color: initial; }
+.home-empty-add, .scan-start-button { display: flex; align-items: center; justify-content: center; }
+

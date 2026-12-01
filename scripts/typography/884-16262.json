@@ -1,0 +1,344 @@
+{
+  "id": "884:16262",
+  "name": "my / 디바이스 · 센서돌",
+  "texts": [
+    {
+      "id": "884:16270",
+      "text": "센서돌",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 20,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16273",
+      "text": "연결됨",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 12,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16275",
+      "text": "기기 상태",
+      "font": {
+        "family": "SUIT",
+        "style": "SemiBold"
+      },
+      "size": 14,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16278",
+      "text": "배터리",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16279",
+      "text": "82%",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16282",
+      "text": "마지막 동기화",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16283",
+      "text": "방금 전",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16286",
+      "text": "놓인 곳",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16287",
+      "text": "거실 창가",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16290",
+      "text": "연결된 식물",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16291",
+      "text": "오래오래사라라",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16293;884:13667",
+      "text": "다시 연결하기",
+      "font": {
+        "family": "SUIT",
+        "style": "Medium"
+      },
+      "size": 16,
+      "weight": 500,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "884:16295",
+      "text": "연결 해제",
+      "font": {
+        "family": "SUIT",
+        "style": "Regular"
+      },
+      "size": 14,
+      "weight": 400,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16296;981:8547",
+      "text": "9:41",
+      "size": 17.670000076293945,
+      "weight": 590,
+      "line": {
+        "unit": "PIXELS",
+        "value": 22
+      },
+      "spacing": {
+        "unit": "PIXELS",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16297;884:12844",
+      "text": "센서돌",
+      "font": {
+        "family": "SUIT",
+        "style": "Bold"
+      },
+      "size": 17,
+      "weight": 700,
+      "line": {
+        "unit": "PERCENT",
+        "value": 139.9999976158142
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": -2
+      }
+    },
+    {
+      "id": "I884:16299;884:12817",
+      "text": "home",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16299;884:12821",
+      "text": "touch",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16299;884:12825",
+      "text": "around",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    },
+    {
+      "id": "I884:16299;884:12829",
+      "text": "my",
+      "font": {
+        "family": "THICCCBOI",
+        "style": "Semi Bold"
+      },
+      "size": 12,
+      "weight": 600,
+      "line": {
+        "unit": "PERCENT",
+        "value": 150
+      },
+      "spacing": {
+        "unit": "PERCENT",
+        "value": 0
+      }
+    }
+  ]
+}
