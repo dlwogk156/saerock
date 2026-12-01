@@ -26,3 +26,6 @@ html.is-real-device, html.is-real-device body { background: var(--page-top, #f3f
 /* Real devices: the header blur starts at the visible top edge (the 62px band above is trimmed), so Safari
    does not sample the clipped area and darken the top of the screen. */
 html.is-real-device .app-header::before { top: 62px; }
+/* Real devices: the header starts with the same solid color as the browser status bar area and fades out,
+   so content scrolling under it blends into the top instead of meeting a hard edge. */
+html.is-real-device .app-header::before { background: linear-gradient(to bottom, var(--page-top, #f3f7f5) 0, var(--page-top, #f3f7f5) 22px, transparent 100%); }

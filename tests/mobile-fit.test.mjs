@@ -43,3 +43,8 @@ test('real devices: status bar area takes each screen top color; header blur sta
   assert.match(css, /html\.is-real-device, html\.is-real-device body \{ background: var\(--page-top, #f3f7f5\); \}/);
   assert.match(css, /html\.is-real-device \.app-header::before \{ top: 62px; \}/);
 });
+
+test('real devices: header begins with the status bar color and fades out (no hard top edge)', () => {
+  const css = fs.readFileSync(path.join(root, 'src/stage.css'), 'utf8');
+  assert.match(css, /html\.is-real-device \.app-header::before \{ background: linear-gradient\(to bottom, var\(--page-top, #f3f7f5\) 0, var\(--page-top, #f3f7f5\) 22px, transparent 100%\); \}/);
+});
