@@ -23227,6 +23227,62 @@ function useOffscreenPause() {
   }, []);
 }
 
+// Real phones/tablets only (marked by the desktop stage script); the desktop frame and standalone file keep the design as is.
+const isRealDevice = () => typeof document !== 'undefined' && document.documentElement.classList.contains('is-real-device');
+// Onboarding content spans design y 120~770; this window (plus margin) is kept and centered, never scrolled.
+const ONBOARDING_WINDOW = { top: 104, bottom: 786 };
+// The drawn status bar band hidden on real devices; app screens move up by this much.
+const STATUS_BAR_TRIM = 62;
+function onboardingFit(viewportWidth, viewportHeight, maxScale) {
+  const need = ONBOARDING_WINDOW.bottom - ONBOARDING_WINDOW.top;
+  const scale = Math.min(maxScale, viewportHeight / need);
+  const visible = viewportHeight / scale;
+  const center = (ONBOARDING_WINDOW.top + ONBOARDING_WINDOW.bottom) / 2;
+  const offsetY = visible >= 874 ? (visible - 874) / 2 : -Math.min(Math.max(center - visible / 2, 0), 874 - visible);
+  return { scale, x: Math.max(0, (viewportWidth - 402 * scale) / 2), y: offsetY * scale };
+}
+
+// Space kept under the last item so the GNB sits clear of it (same as the scroll padding).
+const GNB_CLEARANCE = 142;
+// Real devices: Figma frame heights leave long empty tails on many screens. Shrink the page so the
+// last item ends GNB_CLEARANCE above the bottom, and never below one screen (no scroll into blank).
+function useTrimBottomWhitespace(enabled, route, scale) {
+  useLayoutEffect(() => {
+    if (!enabled || typeof MutationObserver === 'undefined') return undefined;
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const scroller = document.querySelector('.app-scroll:not(.is-fixed-content)');
+      const page = scroller?.firstElementChild;
+      if (!page) return;
+      // Wrappers (e.g. Around/My route divs) and the frame-height page inside them shrink together.
+      const chain = [page];
+      while (chain.at(-1).children.length === 1) chain.push(chain.at(-1).firstElementChild);
+      chain.forEach(element => { element.style.height = ''; element.style.minHeight = ''; });
+      const top = page.getBoundingClientRect().top;
+      let last = 0;
+      page.querySelectorAll('*').forEach(element => {
+        if (element.children.length && !element.matches('button, img, svg, video, p, h1, h2, h3, span, a, li, input, textarea')) return;
+        const rect = element.getBoundingClientRect();
+        if (rect.width < 2 || rect.height < 2) return;
+        const style = getComputedStyle(element);
+        if (style.visibility === 'hidden' || style.display === 'none' || Number(style.opacity) === 0) return;
+        last = Math.max(last, (rect.bottom - top) / scale);
+      });
+      const target = Math.max(scroller.clientHeight, Math.ceil(last + GNB_CLEARANCE));
+      if (scroller.scrollHeight > target + 4) chain.forEach(element => { if (element.offsetHeight > target) { element.style.height = target + 'px'; element.style.minHeight = '0'; } });
+    };
+    const schedule = () => { if (!frame) frame = requestAnimationFrame(measure); };
+    measure();
+    const observer = new MutationObserver(schedule);
+    const scroller = document.querySelector('.app-scroll');
+    if (scroller) observer.observe(scroller, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['class', 'aria-expanded', 'aria-pressed', 'aria-checked'] });
+    window.addEventListener('resize', schedule);
+    const late = setTimeout(schedule, 500);
+    return () => { observer.disconnect(); window.removeEventListener('resize', schedule); clearTimeout(late); if (frame) cancelAnimationFrame(frame); };
+  }, [enabled, route, scale]);
+}
+
 function App() {
   const [route, setRoute] = useState(() => resolveRoute(location.hash));
   useOffscreenPause();
@@ -23239,6 +23295,9 @@ function App() {
   const showAppToast = message => { setAppToast(message); setAppToastKey(value => value + 1); };
   const [width, setWidth] = useState(402);
   const [viewportHeight, setViewportHeight] = useState(() => typeof window === 'undefined' ? 874 : (window.visualViewport?.height || window.innerHeight));
+  const realDevice = useState(isRealDevice)[0];
+  // Layout height that ignores the on-screen keyboard, so onboarding does not rescale while typing.
+  const [stableHeight, setStableHeight] = useState(() => typeof window === 'undefined' ? 874 : window.innerHeight);
   const [soundState, dispatchSound] = React.useReducer(soundReducer, { ...INITIAL_SOUND, enabled: resolveRoute(location.hash) !== 'home-sound-off', playing: resolveRoute(location.hash) === 'home-sound-off' ? null : 0 });
   const previousPage = useRef(route);
   const homeBeforeAdd = useRef('home');
@@ -23277,7 +23336,10 @@ function App() {
   }, []);
   useLayoutEffect(() => { const observer = new ResizeObserver(entries => setWidth(entries[0].contentRect.width)); observer.observe(hostRef.current); return () => observer.disconnect(); }, []);
   useLayoutEffect(() => {
-    const updateHeight = () => setViewportHeight(window.visualViewport?.height || window.innerHeight);
+    const updateHeight = () => {
+      setViewportHeight(window.visualViewport?.height || window.innerHeight);
+      if (!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) setStableHeight(window.innerHeight);
+    };
     updateHeight();
     window.addEventListener('resize', updateHeight);
     window.visualViewport?.addEventListener('resize', updateHeight);
@@ -23303,6 +23365,9 @@ function App() {
     document.title = route.startsWith('touch') ? '새록 · Touch' : route.startsWith('my') ? '새록 · My' : route.startsWith('around') ? '새록 · Around' : route.startsWith('home') ? '새록 · 홈' : '새록 · 온보딩';
     const theme = route === 'start' || route === 'home' ? '#008a68' : (route === 'setup' || route === 'done' ? '#34c759' : '#f3f7f5');
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme);
+    const fixed = isRealDevice() && !['touch', 'home', 'around', 'my'].some(tab => route.startsWith(tab));
+    document.documentElement.classList.toggle('is-fixed-onboarding', fixed);
+    document.documentElement.style.setProperty('--onboarding-background', theme);
   }, [route]);
   const openInfo = (title, message) => setModal({ type: 'info', title, message });
   const onNavigateNode = node => {
@@ -23319,7 +23384,10 @@ function App() {
   const myPage = route.startsWith('my');
   const myOverlay = Boolean(MY_OVERLAY_PARENTS[route]) && route !== 'my-add-plant';
   const aroundOverlay = route === 'around-tool' || route === 'around-upload';
-  const logicalHeight = appPage ? viewportHeight / scale : ROUTES[route].height;
+  const trim = realDevice && appPage ? STATUS_BAR_TRIM : 0;
+  const fitOnboarding = realDevice && !appPage;
+  const fit = fitOnboarding ? onboardingFit(width, stableHeight, scale) : null;
+  const logicalHeight = appPage ? viewportHeight / scale + trim : ROUTES[route].height;
   const addingPlant = route === 'home-add-plant' || route === 'my-add-plant';
   const closePlant = () => navigate(route === 'my-add-plant' ? 'my' : homeBeforeAdd.current, { duration: 0, replace: true });
   const registerPlant = plant => {
@@ -23357,8 +23425,11 @@ function App() {
     header: h(AppHeader, { brand: myPage ? route === 'my' || route === 'my-add-plant' : aroundPage ? route === 'around' || aroundOverlay : !route.startsWith('home-sound') && route !== 'home-notifications', title: myPage ? MY_TITLES[route] : aroundPage ? route === 'around-scan' ? '우리집 스캔' : '미션 인증' : route === 'home-notifications' ? '알림' : '호흡 소리', asset, backLabel: myPage ? '이전 화면으로 돌아가기' : aroundPage ? 'Around로 돌아가기' : '홈으로 돌아가기', onBack: () => navigate(myPage ? ['my-device', 'my-pillow'].includes(route) ? myDeviceReturn.current : MY_BACK_ROUTES[route] || 'my' : aroundPage ? 'around' : 'home', { duration: 350 }) }),
     footer: h(AppFooter, { asset, activeTab: myPage ? 'my' : aroundPage ? 'around' : 'home', navigationAsset: myPage ? 'my-nav-shadow.svg' : aroundPage ? 'around-nav-shadow.svg' : 'home-nav-shadow.svg', availableTabs: ['home', 'touch', 'around', 'my'], onTabChange: tab => navigate(tab, { duration: 0 }) }),
   }, content) : content;
-  return h('main', { className: 'device-host' + (appPage ? ' is-app-viewport' : ''), ref: hostRef, style: { '--scale': scale, '--device-width': requestedWidth >= 320 && requestedWidth <= 430 ? `${requestedWidth}px` : '402px', height: logicalHeight * scale } },
-    h('div', { className: 'design-canvas', style: { transform: `scale(${scale})`, height: logicalHeight } },
+  useTrimBottomWhitespace(realDevice && appPage, route, scale);
+  const hostHeight = fit ? stableHeight : (logicalHeight - trim) * scale;
+  const canvasTransform = fit ? `translate(${fit.x}px, ${fit.y}px) scale(${fit.scale})` : trim ? `translateY(${-trim * scale}px) scale(${scale})` : `scale(${scale})`;
+  return h('main', { className: 'device-host' + (appPage ? ' is-app-viewport' : '') + (fit ? ' is-fit-onboarding' : ''), ref: hostRef, style: { '--scale': scale, '--device-width': requestedWidth >= 320 && requestedWidth <= 430 ? `${requestedWidth}px` : '402px', height: hostHeight } },
+    h('div', { className: 'design-canvas', style: { transform: canvasTransform, height: logicalHeight } },
       h('div', { inert: modal || addingPlant || aroundOverlay || myOverlay ? true : undefined }, framedContent),
       addingPlant ? h(HomePlantDialog, { logicalHeight, onClose: closePlant, onRegister: registerPlant }) : null,
       aroundOverlay ? h(AroundOverlay, { key: route, route, navigate, asset, state: aroundState, dispatch: dispatchAround, logicalHeight, Toast: AppToast }) : null,
