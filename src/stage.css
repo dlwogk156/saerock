@@ -20,3 +20,9 @@ html.is-real-device .status-bar, html.is-real-device .home-indicator, html.is-re
 /* Real devices: onboarding never scrolls; the page is a fixed, centered window (see onboardingFit in App.js). */
 html.is-fixed-onboarding, html.is-fixed-onboarding body { height: 100%; overflow: hidden; overscroll-behavior: none; background: var(--onboarding-background, #f3f7f5); }
 html.is-fixed-onboarding .device-host.is-fit-onboarding { overflow: hidden; overflow: clip; }
+
+/* Real devices: the browser's status bar area takes the top color of the current screen instead of grey. */
+html.is-real-device, html.is-real-device body { background: var(--page-top, #f3f7f5); }
+/* Real devices: the header blur starts at the visible top edge (the 62px band above is trimmed), so Safari
+   does not sample the clipped area and darken the top of the screen. */
+html.is-real-device .app-header::before { top: 62px; }

@@ -645,12 +645,15 @@ export function App() {
   useEffect(() => {
     document.body.dataset.screen = route;
     document.title = route.startsWith('touch') ? '새록 · Touch' : route.startsWith('my') ? '새록 · My' : route.startsWith('around') ? '새록 · Around' : route.startsWith('home') ? '새록 · 홈' : '새록 · 온보딩';
-    const theme = route === 'start' || route === 'home' ? '#008a68' : (route === 'setup' || route === 'done' ? '#34c759' : '#f3f7f5');
+    // Color at the very top of each screen; Safari tints its status bar area from the page background.
+    const homeHero = ['home', 'home-discomfort', 'home-newleaf', 'home-add-plant'].includes(route) && !(Array.isArray(draft.plants) && !draft.plants.length);
+    const theme = route === 'start' ? '#008a68' : route === 'setup' || route === 'done' ? '#34c759' : homeHero ? '#078565' : '#f3f7f5';
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme);
     const fixed = isRealDevice() && !['touch', 'home', 'around', 'my'].some(tab => route.startsWith(tab));
     document.documentElement.classList.toggle('is-fixed-onboarding', fixed);
     document.documentElement.style.setProperty('--onboarding-background', theme);
-  }, [route]);
+    document.documentElement.style.setProperty('--page-top', theme);
+  }, [route, Array.isArray(draft.plants) ? draft.plants.length : -1]);
   const openInfo = (title, message) => setModal({ type: 'info', title, message });
   const onNavigateNode = node => {
     const target = Object.keys(ROUTES).find(key => ROUTES[key].node === node);
