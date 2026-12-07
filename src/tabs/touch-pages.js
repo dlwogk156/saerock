@@ -71,8 +71,10 @@ const BreathBackground = ({ asset }) => {
     preference.addEventListener('change', sync);
     return () => preference.removeEventListener('change', sync);
   }, []);
-  return th('video', { ref: video, className: 'touch-pattern-video', src: asset('touch/breath.mp4'),
-    poster: asset('touch/pattern-background.png'), muted: true, loop: true, playsInline: true, preload: 'none', 'aria-hidden': true });
+  const poster = asset('touch/pattern-background.png');
+  return th('div', { className: 'touch-pattern-backdrop', style: { backgroundImage: `url('${poster}')` }, 'aria-hidden': true },
+    th('video', { ref: video, className: 'touch-pattern-video', src: asset('touch/breath.mp4'),
+      poster, muted: true, loop: true, playsInline: true, preload: 'none' }));
 };
 
 function TouchBreathWave() {
@@ -116,7 +118,7 @@ export function TouchAnalysis({ monthly, draft, state, dispatch, navigate, asset
         th('article', { className: 'touch-stability touch-glass' }, th('h3', null, '이번달 안정호흡 비율'), th('div', { className: 'touch-stability-ring', role: 'img', 'aria-label': '안정호흡 비율 ' + report.stability + '퍼센트' }, th('svg', { width: 158, height: 158, viewBox: '0 0 158 158', 'aria-hidden': true }, th('circle', { cx: 79, cy: 79, r: 71, fill: 'none', stroke: '#dce8e2', strokeWidth: 15 }), th('circle', { cx: 79, cy: 79, r: 71, fill: 'none', stroke: '#8ce60f', strokeWidth: 15, strokeLinecap: 'round', strokeDasharray: `${446.1 * report.stability / 100} 446.1`, transform: 'rotate(-90 79 79)' })), th('strong', null, report.stability + '%')), th('p', { className: 'touch-comparison' }, '지난달보다 ', th('em', null, difference(report.stability - previous.stability, '%p')))),
         th('article', { className: 'touch-discomfort-stat touch-glass' }, th('h3', null, '불편 신호 횟수'), th('strong', null, report.discomfort + '회'), th('img', { className: 'touch-orange-orb', src: asset('touch/analysis-orange-orb.svg'), width: 154, height: 192, alt: '' }), th('p', { className: 'touch-comparison' }, '지난달보다 ', th('em', null, difference(report.discomfort - previous.discomfort, '회')))))
       : th('article', { className: 'touch-current-pattern touch-glass' }, th('div', { className: 'touch-card-title-row' }, th('h3', null, th('img', { src: asset('touch/analysis-pulse.svg'), width: 24, height: 24, alt: '' }), '현재 호흡 패턴'), th('span', { className: 'touch-analysis-badge' }, '안정호흡')), th(TouchBreathWave)),
-      th('article', { className: 'touch-frequent-pattern', style: { backgroundImage: `linear-gradient(0deg,#254d1f99,transparent 80%),url('${asset('touch/pattern-background.png')}')` } }, th(BreathBackground, { asset }), th('div', { className: 'touch-card-title-row' }, th('h3', null, '가장 많이 보인 호흡패턴'), th('span', { className: 'touch-analysis-badge' }, report.calmDays >= report.days.length / 2 ? '쉼 호흡' : '불안정호흡')), th('p', null, (monthly ? '이번 달은 ' : '이번주에는 ') + (report.calmDays >= report.days.length / 2 ? '안정호흡패턴을 많이 보였어요' : '불안정호흡패턴을 많이 보였어요')), th('div', { className: 'touch-frequent-days' }, th(React.Fragment, null, report.days.length + '일 중 ', th('strong', null, (report.calmDays >= report.days.length / 2 ? report.calmDays : report.days.length - report.calmDays) + '일')))),
+      th('article', { className: 'touch-frequent-pattern' }, th(BreathBackground, { asset }), th('div', { className: 'touch-card-title-row' }, th('h3', null, '가장 많이 보인 호흡패턴'), th('span', { className: 'touch-analysis-badge' }, report.calmDays >= report.days.length / 2 ? '쉼 호흡' : '불안정호흡')), th('p', null, (monthly ? '이번 달은 ' : '이번주에는 ') + (report.calmDays >= report.days.length / 2 ? '안정호흡패턴을 많이 보였어요' : '불안정호흡패턴을 많이 보였어요')), th('div', { className: 'touch-frequent-days' }, th(React.Fragment, null, report.days.length + '일 중 ', th('strong', null, (report.calmDays >= report.days.length / 2 ? report.calmDays : report.days.length - report.calmDays) + '일')))),
       monthly ? th(TouchDailyBreathGraph, { days: report.days }) : null,
       th('h2', { className: 'touch-section-title' }, th('em', null, keeperName(draft)), '님의 수면 및 휴식 패턴'),
       th(TouchDemoSleepChart, { report, monthly }),

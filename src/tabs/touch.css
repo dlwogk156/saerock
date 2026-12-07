@@ -111,9 +111,12 @@
 .touch-current-pattern h3 { display: flex; align-items: center; gap: 10px; }
 .touch-analysis-marker { position: absolute; left: 313px; top: 64.1836px; }
 .touch-analysis-badge { display: inline-block; flex: none; background: #caff00; color: #00402f; padding: 5px 12px; border-radius: 18px; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; }
-.touch-frequent-pattern { width: 362px; height: 241px; position: relative; flex: none; border-radius: 24px; overflow: hidden; padding: 30.5px 16px; background-size: cover; background-position: center; color: #fff; }
-.touch-frequent-pattern h3 { color: #fff; }
-.touch-frequent-pattern > p { margin-top: 6px; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
+.touch-frequent-pattern { width: 362px; height: 241px; position: relative; isolation: isolate; flex: none; border-radius: 24px; overflow: hidden; padding: 30.5px 16px; background: #78cb63; color: #fff; }
+.touch-frequent-pattern::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, #82994a2b 8%, transparent 32%, #184b1714 48%, #163b15a3 100%); pointer-events: none; }
+.touch-pattern-backdrop { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: center; filter: saturate(1.43) hue-rotate(11deg) brightness(.98); }
+.touch-pattern-video { width: 100%; height: 100%; object-fit: cover; }
+.touch-frequent-pattern h3 { color: #0e2a22; }
+.touch-frequent-pattern > p { margin-top: 6px; color: #315c4c; font-size: 16px; font-weight: 500; line-height: 22.4px; letter-spacing: -.32px; }
 .touch-frequent-days { position: absolute; left: 16px; bottom: 30.5px; font-size: 26px; font-weight: 500; line-height: 36.4px; letter-spacing: -.52px; }
 .touch-frequent-days strong { font-weight: 800; }
 .touch-month-stats { display: grid; grid-template-columns: 192px 154px; gap: 12px; width: 362px; height: 269px; }
@@ -305,11 +308,6 @@
 .touch-year-options button:focus-visible { outline-offset: -2px; }
 .touch-small-arrow:disabled { opacity: .35; cursor: default; }
 
-.touch-frequent-pattern { isolation: isolate; padding: 30.5px 16px; }
-.touch-frequent-pattern::before { content: ''; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, #0d401515, #19321c28 45%, #18331882); pointer-events: none; }
-.touch-pattern-video { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; }
-.touch-frequent-pattern h3 { color: #0e2a22; }
-.touch-frequent-pattern > p { color: #173b2f; }
 .touch-daily-breath { padding: 20px; border-radius: 24px; }
 .touch-daily-breath svg { display: block; margin-top: 10px; }
 .touch-daily-breath text { fill: #4b6a5f; font: 12px SUIT, sans-serif; }
