@@ -186,7 +186,32 @@ h1, h2, p { margin: 0; }
 .home-screen { height: 1041px; background: #f3f7f5; }
 .home-hero { height: 506px; background: linear-gradient(to top,#3dd6a6,#007a5c); position: relative; }
 .home-ground { position: absolute; top: 383.171875px; left: 0; }
-.home-character { position: absolute; left: 0; top: 247px; }
+.home-character-button { position: absolute; left: 111px; top: 247px; width: 180px; height: 203px; background: transparent; border-radius: 46px; touch-action: manipulation; }
+.home-character-button:focus-visible { outline-color: #dcff5c; }
+.home-character-motion { position: absolute; inset: 0; pointer-events: none; transform-origin: 50% 90%; }
+.home-character { position: absolute; left: -111px; top: 0; max-width: none; }
+.home-character[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .home-character-motion[data-reaction="shake"] { animation: home-reaction-shake .66s ease-in-out; }
+  .home-character-motion[data-reaction="bounce"] { animation: home-reaction-bounce .74s ease-in-out; }
+  @keyframes home-reaction-shake {
+    0%, 100% { transform: none; }
+    18% { transform: translateX(-10px) rotate(-8deg); }
+    38% { transform: translateX(10px) rotate(8deg); }
+    58% { transform: translateX(-6px) rotate(-5deg); }
+    78% { transform: translateX(4px) rotate(3deg); }
+  }
+  @keyframes home-reaction-bounce {
+    0%, 100% { transform: none; }
+    16% { transform: scale(1.05,.93); }
+    43% { transform: translateY(-20px) scale(.98,1.03); }
+    68% { transform: scale(1.04,.95); }
+    82% { transform: translateY(-7px); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .home-character-motion[data-reaction="shake"], .home-character-motion[data-reaction="bounce"] { filter: brightness(1.09); }
+}
 .home-brand { position: absolute; left: 0; top: 62px; }
 .home-plant-info { position: absolute; left: 20px; top: 135px; width: 362px; display: flex; justify-content: space-between; align-items: flex-start; }
 .day-badge { display: inline-flex; align-items: center; height: 22px; padding: 0 10px; background: #dcff5c; border-radius: 20px; color: #008a68; font-size: 15px; line-height: 22.5px; font-weight: 700; }

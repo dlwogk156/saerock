@@ -1,5 +1,8 @@
 <svg width="402" height="203" viewBox="0 0 402 203" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
 <style>
+#home-character-smile { display: none; }
+#home-character-smile:target { display: inline; }
+#home-character-smile:target + .home-character-eyes { display: none; }
 @media (prefers-reduced-motion: no-preference) {
   .home-character-body {
     transform-origin: 201px 181px;
@@ -38,6 +41,10 @@
 <use xlink:href="#stroke0_1189_5832"/>
 </mask>
 <path d="M240.974 114.997C258.047 115.421 271.606 129.614 271.26 146.7C270.914 163.786 256.795 177.291 239.722 176.867C227.852 176.572 212.541 178.245 202.365 184.319C195.137 188.634 186.637 191.023 177.582 190.799C151.972 190.162 131.627 168.87 132.146 143.241C132.666 117.612 153.851 97.3527 179.461 97.989C188.517 98.2144 196.913 101.023 203.96 105.693C213.879 112.266 229.106 114.703 240.974 114.997Z" stroke-width="6" stroke="url(#paint8_linear_1189_5832)" mask="url(#stroke1_1189_5832)"/>
+<g id="home-character-smile" fill="none" stroke="#426f2a" stroke-width="3.2" stroke-linecap="round">
+<path d="M208.5 135 Q216.7 123 225 135"/>
+<path d="M231 136 Q239.5 124 248 136"/>
+</g>
 <g class="home-character-eyes" filter="url(#filter1_d_1189_5832)">
 <path d="M226.149 133.068C226.024 139.478 221.946 144.596 217.039 144.501C212.131 144.406 208.254 139.133 208.379 132.723C208.503 126.314 212.582 121.196 217.489 121.291C222.396 121.386 226.273 126.659 226.149 133.068Z" fill="url(#paint9_linear_1189_5832)"/>
 <path d="M248.666 134.059C248.541 140.469 244.462 145.587 239.555 145.492C234.648 145.397 230.771 140.124 230.895 133.715C231.02 127.305 235.098 122.187 240.006 122.282C244.913 122.377 248.79 127.65 248.666 134.059Z" fill="url(#paint10_linear_1189_5832)"/>

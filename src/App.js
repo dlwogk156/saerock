@@ -354,6 +354,36 @@ export function Modal({ type, title, message, onClose, onSkip, onRetryTag }) {
           onRetryTag ? h('button', { type: 'button', className: 'scan-confirm', onClick: onRetryTag }, '다시 시도하기') : null)
         : h('button', { type: 'button', className: 'primary-button', onClick: onClose }, '확인')));
 }
+const HOME_REACTIONS = [
+  { name: 'shake', duration: 680, description: '새록이 양옆으로 흔들려요.' },
+  { name: 'smile', duration: 1050, description: '새록이 눈웃음을 지어요.' },
+  { name: 'bounce', duration: 760, description: '새록이 통통 뛰어요.' },
+];
+
+function HomeCharacter() {
+  const [reaction, setReaction] = useState(null);
+  const nextReaction = useRef(0);
+  const timeout = useRef(null);
+  useEffect(() => () => clearTimeout(timeout.current), []);
+
+  const reactToTap = () => {
+    const next = HOME_REACTIONS[nextReaction.current];
+    nextReaction.current = (nextReaction.current + 1) % HOME_REACTIONS.length;
+    clearTimeout(timeout.current);
+    setReaction(next);
+    timeout.current = setTimeout(() => setReaction(null), next.duration);
+  };
+  const smiling = reaction?.name === 'smile';
+
+  return h(React.Fragment, null,
+    h('button', { type: 'button', className: 'home-character-button', 'aria-label': '새록 캐릭터와 교감하기', onClick: reactToTap },
+      h('span', { className: 'home-character-motion', 'data-reaction': reaction?.name, 'aria-hidden': true },
+        h(Image, { name: 'home-character.svg', width: 402, height: 203, className: 'home-character', hidden: smiling }),
+        h('img', { src: asset('home-character.svg') + '#home-character-smile', className: 'home-character', width: 402, height: 203,
+          hidden: !smiling, alt: '', draggable: false }))),
+    h('span', { className: 'sr-only', role: 'status' }, reaction?.description));
+}
+
 export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, myState, onTag }) {
   const plantName = draft.plantName || '오래오래사라라';
   const currentPlant = selectedMyPlant(draft);
@@ -369,7 +399,7 @@ export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, m
         h('div', { className: 'home-quick-actions' },
           h('button', { type: 'button', className: 'home-add', onClick: () => navigate?.('home-add-plant', { duration: 0 }), 'aria-label': '새 식물 추가' }, h(Image, { name: 'plus.svg', width: 24, height: 24 }), h('span', null, '추가')),
           h('button', { type: 'button', className: 'home-notification', onClick: () => navigate?.('home-notifications', { duration: 350 }), 'aria-label': '알림 열기' }, h(Image, { name: 'bell.svg', width: 24, height: 24 }), h('span', null, '알림'), !draft.notificationsRead ? h('i', null, '1') : null))),
-      h(Image, { name: 'home-character.svg', width: 402, height: 203, className: 'home-character' })),
+      h(HomeCharacter)),
     h('div', { className: 'home-panel' },
       h('div', { className: 'home-handle' }),
       h('button', { type: 'button', className: 'home-status-card', 'aria-haspopup': canTag ? 'dialog' : undefined, onClick: canTag ? onTag : () => onNavigateNode?.(newleaf ? '884:15810' : '881:23587') }, h('div', { className: 'home-glow-slot' }, discomfort ? h('span', { className: 'home-orb-discomfort', 'aria-hidden': true }) : h(Image, { name: 'home-glow.svg', className: 'home-glow' })),

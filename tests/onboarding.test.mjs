@@ -113,10 +113,15 @@ for (const [route, Component, props] of screens) test('React renders ' + route +
   assert.ok(!/src="(?:undefined|null|https?:)/.test(html));
   const assets = [...html.matchAll(/<img[^>]*src="\.\/assets\/([^"?]+)"/g)].map(m => m[1]);
   assert.ok(assets.length >= 2);
-  for (const name of assets) assert.ok(fs.statSync(path.join(root,'public/assets',name)).size > 0, name);
+  for (const url of assets) {
+    const [name, fragment] = url.split('#');
+    const file = path.join(root, 'public/assets', name);
+    assert.ok(fs.statSync(file).size > 0, name);
+    if (fragment) assert.ok(fs.readFileSync(file, 'utf8').includes(`id="${fragment}"`), url);
+  }
   for (const match of html.matchAll(/<img\b([^>]+)>/g)) {
     const attributes = match[1];
-    const name = attributes.match(/src="\.\/assets\/([^"]+)"/)?.[1];
+    const name = attributes.match(/src="\.\/assets\/([^"#?]+)/)?.[1];
     if (!name?.endsWith('.svg')) continue;
     const svg = fs.readFileSync(path.join(root,'public/assets',name),'utf8');
     for (const dimension of ['width','height']) {
