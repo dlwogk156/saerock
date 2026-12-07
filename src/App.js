@@ -327,7 +327,31 @@ export function ScanScreen({ route, navigate, askSkip }) {
         h('div', { className: 'scan-track' }, h('div', { className: 'scan-fill is-complete' })),
         h('span', { 'aria-hidden': true }, '100%')));
 }
-export function Modal({ type, title, message, onClose, onSkip, onRetryTag }) {
+const NFC_JOURNAL_URL = 'https://saerock-ochre.vercel.app/#' + ROUTES['touch-calendar'].path;
+
+function NfcTagSetup({ url }) {
+  const address = useRef(null);
+  const [feedback, setFeedback] = useState('');
+  const copyAddress = async () => {
+    try {
+      await navigator.clipboard.writeText(url);
+      setFeedback('주소를 복사했어요.');
+    } catch {
+      address.current?.focus();
+      address.current?.select();
+      setFeedback('선택한 주소를 복사해 주세요.');
+    }
+  };
+  return h('div', { className: 'nfc-tag-setup' },
+    h('label', { htmlFor: 'nfc-tag-address' }, '태그에 저장할 URL'),
+    h('div', { className: 'nfc-tag-address' },
+      h('input', { id: 'nfc-tag-address', ref: address, type: 'url', value: url, readOnly: true }),
+      h('button', { type: 'button', onClick: copyAddress }, '복사')),
+    h('p', { role: 'status', className: 'nfc-tag-copy-status' }, feedback),
+    h('p', { className: 'nfc-tag-instruction' }, 'NFC Tools에서 쓰기 → 레코드 추가 → URL / URI를 선택해 주소를 저장하세요.'));
+}
+
+export function Modal({ type, title, message, onClose, onSkip, onRetryTag, tagUrl, onOpenJournal }) {
   const boxRef = useRef(null);
   useEffect(() => {
     const previous = document.activeElement;
@@ -338,7 +362,7 @@ export function Modal({ type, title, message, onClose, onSkip, onRetryTag }) {
   }, [onClose]);
   function trap(event) {
     if (event.key !== 'Tab') return;
-    const buttons = boxRef.current.querySelectorAll('button:not(:disabled)');
+    const buttons = boxRef.current.querySelectorAll('button:not(:disabled), input[readonly]');
     if (event.shiftKey && document.activeElement === buttons[0]) { event.preventDefault(); buttons[buttons.length - 1].focus(); }
     else if (!event.shiftKey && document.activeElement === buttons[buttons.length - 1]) { event.preventDefault(); buttons[0].focus(); }
   }
@@ -346,12 +370,14 @@ export function Modal({ type, title, message, onClose, onSkip, onRetryTag }) {
     h('div', { ref: boxRef, className: 'modal-card ' + (type === 'skip' ? 'skip-modal' : 'info-modal'), role: 'dialog', 'aria-modal': true, 'aria-labelledby': 'modal-title', 'data-node-id': type === 'skip' ? '884:15721' : undefined, onClick: e => e.stopPropagation(), onKeyDown: trap },
       h('h2', { id: 'modal-title' }, type === 'skip' ? '스캔하지 않고 계속 하시겠어요?' : title),
       h('p', { role: type === 'nfc' ? 'status' : undefined }, type === 'skip' ? '식집사님의 집을 스캔했을 때 결과가 더욱 좋아요.' : message),
+      tagUrl ? h(NfcTagSetup, { url: tagUrl }) : null,
       type === 'skip' ? h('div', { className: 'modal-actions' },
         h('button', { type: 'button', className: 'skip-confirm', onClick: onSkip }, '스캔 없이 시작하기'),
         h('button', { type: 'button', className: 'scan-confirm', onClick: onClose }, '스캔 시작하기'))
         : type === 'nfc' ? h('div', { className: 'modal-actions nfc-modal-actions' },
           h('button', { type: 'button', className: 'skip-confirm', onClick: onClose }, '닫기'),
-          onRetryTag ? h('button', { type: 'button', className: 'scan-confirm', onClick: onRetryTag }, '다시 시도하기') : null)
+          onRetryTag ? h('button', { type: 'button', className: 'scan-confirm', onClick: onRetryTag }, '다시 시도하기') : null,
+          onOpenJournal ? h('button', { type: 'button', className: 'scan-confirm', onClick: onOpenJournal }, '오늘기록 바로 열기') : null)
         : h('button', { type: 'button', className: 'primary-button', onClick: onClose }, '확인')));
 }
 const HOME_REACTIONS = [
@@ -713,7 +739,12 @@ export function App() {
     stopTagReading();
     const title = '새록스톤 NFC 태깅';
     if (!window.isSecureContext || window.self !== window.top || typeof window.NDEFReader !== 'function') {
-      setModal({ type: 'nfc', title, message: '휴대폰을 새록스톤에 가까이 대세요. 태그에 오늘기록 링크가 들어 있으면 휴대폰에 뜨는 알림에서 열 수 있어요.' });
+      setModal({
+        type: 'nfc', title,
+        message: '아이폰은 NFC 태그에 저장된 주소를 시스템 알림으로 열어요. 주소를 저장한 뒤 아이폰 상단을 새록스톤에 가까이 대고 알림을 눌러주세요.',
+        tagUrl: NFC_JOURNAL_URL,
+        onOpenJournal: () => navigate('touch-calendar', { duration: 0 }),
+      });
       return;
     }
     const controller = new AbortController();

@@ -434,3 +434,11 @@ h1, h2, p { margin: 0; }
 }
 
 .nfc-modal-actions button { flex: 1; width: auto; }
+
+.nfc-tag-setup { margin-top: 12px; }
+.nfc-tag-setup label { display: block; margin-bottom: 5px; color: #0e2a22; font-size: 13px; font-weight: 700; }
+.nfc-tag-address { display: flex; gap: 6px; }
+.nfc-tag-address input { flex: 1; width: 0; min-width: 0; border: 1px solid #dce8e2; border-radius: 10px; background: #f3f7f5; padding: 8px; color: #0e2a22; font-size: 16px; }
+.nfc-tag-address button { flex: none; padding: 0 12px; border-radius: 10px; background: #edffe8; color: #006f54; font-size: 13px; font-weight: 700; }
+.nfc-tag-setup .nfc-tag-copy-status, .nfc-tag-setup .nfc-tag-instruction { margin: 6px 0 0; font-size: 13px; line-height: 1.45; }
+.nfc-tag-copy-status:empty { display: none; }
