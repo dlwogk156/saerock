@@ -223,8 +223,7 @@
 .touch-condition-card .touch-save-record { position: absolute; bottom: 15px; left: 18px; z-index: 1; }
 .touch-archive-title { margin-top: 24px !important; }
 .touch-month-calendar { width: 362px; min-height: 346px; margin-top: 24px; padding: 16px 20px 20px; border-radius: 24px; background: #ffffffe0; border: 1px solid #fff; }
-.touch-calendar-month { height: 25px; display: flex; justify-content: space-between; align-items: center; }
-.touch-calendar-month h3 { font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -.34px; }
+.touch-calendar-month { height: 38px; display: flex; justify-content: space-between; align-items: center; }
 .touch-calendar-month .touch-small-arrow { color: #008a68; }
 .touch-calendar-grid { display: grid; grid-template-columns: repeat(7,1fr); align-items: center; justify-items: center; gap: 18px 0; margin-top: 12px; }
 .touch-calendar-weekday { font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -.24px; color: #8fa79d; }
@@ -267,16 +266,14 @@
 @keyframes touch-breath-amplitude { 0%,100% { transform: scaleY(.88); } 50% { transform: scaleY(1); } }
 @keyframes touch-breath-trace { to { stroke-dashoffset: -100; } }
 @keyframes touch-breath-dot { to { offset-distance: 100%; } }
-.touch-year-select { display: flex; align-items: center; gap: 8px; color: #4b6a5f; font-size: 14px; line-height: 19.6px; letter-spacing: -.28px; }
-.touch-year-select > select { font: inherit; font-weight: 600; color: #00402f; background: #f3f7f5; border: 1px solid #dce8e2; border-radius: 12px; min-height: 42px; padding: 6px 10px; }
-.touch-year-select > select:focus-visible { outline: 2px solid #008a68; outline-offset: 2px; }
 .touch-picker-heading { min-height: 42px; }
-.touch-calendar-jump-button { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: inherit; font: inherit; padding: 0; }
-.touch-calendar-jump-button::after { content: ''; width: 6px; height: 6px; border-right: 1.5px solid #008a68; border-bottom: 1.5px solid #008a68; transform: rotate(45deg) translateY(-2px); }
-.touch-calendar-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 16px 0 6px; }
-.touch-calendar-jump-actions { display: flex; width: 100%; justify-content: center; gap: 10px; }
-.touch-calendar-jump-actions button { min-height: 40px; border-radius: 20px; padding: 8px 20px; color: #4b6a5f; background: #dce8e2; font-size: 14px; line-height: 19.6px; }
-.touch-calendar-jump-actions button:last-child { background: #caff00; color: #00402f; }
+.touch-calendar-date-selects { display: flex; align-items: center; gap: 8px; }
+.touch-year-dropdown, .touch-month-select { position: relative; }
+.touch-date-select { display: inline-flex; align-items: center; gap: 10px; min-height: 36px; padding: 6px 12px; border: 1px solid #dce8e2; border-radius: 12px; background: #f3f7f5; color: #00402f; font: inherit; font-size: 14px; font-weight: 600; }
+.touch-date-select::after, .touch-month-select::after { content: ''; width: 6px; height: 6px; border-right: 1.5px solid #008a68; border-bottom: 1.5px solid #008a68; transform: rotate(45deg) translateY(-2px); }
+.touch-month-select::after { position: absolute; top: 13px; right: 12px; pointer-events: none; }
+.touch-month-select select { appearance: none; padding-right: 26px; }
+.touch-month-select select:focus-visible { outline: 2px solid #008a68; outline-offset: 2px; }
 @media (prefers-reduced-motion: reduce) {
   .touch-breath-motion,.touch-live-trace,.touch-live-dot { animation: none; }
   .touch-live-dot { offset-distance: 50%; }
@@ -298,9 +295,9 @@
 .touch-older-journal-content .touch-timeline { margin-top: 12px; }
 .touch-older-journal-content .touch-timeline li > p { flex: 1; width: auto; }
 
-.touch-year-options { position: relative; display: grid; width: 110px; max-height: 144px; overflow-y: auto; border-radius: 12px; background: #f3f7f5; }
-.touch-year-options button { min-height: 36px; background: transparent; color: #00402f; font-size: 14px; }
-.touch-year-options button[aria-pressed="true"] { color: #fff; background: #006f54; }
+.touch-year-options { --year-row-height: 36px; position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); z-index: 5; display: grid; grid-auto-rows: var(--year-row-height); width: 110px; max-height: calc(5 * var(--year-row-height)); overflow-y: auto; overscroll-behavior: contain; border-radius: 12px; background: #f3f7f5; box-shadow: 0 4px 16px #0e2a2233; }
+.touch-year-options button { background: transparent; color: #00402f; font-size: 14px; }
+.touch-year-options button[aria-selected="true"] { color: #fff; background: #006f54; }
 .touch-year-options button:focus-visible { outline-offset: -2px; }
 .touch-small-arrow:disabled { opacity: .35; cursor: default; }
 

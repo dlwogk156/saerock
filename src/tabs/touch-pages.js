@@ -149,34 +149,67 @@ export function TouchJournal({ detail, draft, asset, navigate, Character }) {
 
 const MAX_ARCHIVE_MONTH = '2026-12';
 
-function TouchYearSelect({ year, onChange, label = '연도', compact = false }) {
-  const last = compact ? 2026 : Math.max(2100, year);
-  const first = Math.min(2000, year);
-  const years = Array.from({ length: last - first + 1 }, (_, index) => last - index);
-  const list = React.useRef(null);
+function TouchYearSelect({ year, onChange, label = '연도', maxYear = 2100 }) {
+  const first = Math.min(2000, year), last = Math.max(maxYear, year);
+  const [open, setOpen] = React.useState(false);
+  const field = React.useRef(null), trigger = React.useRef(null), list = React.useRef(null);
+  const id = React.useId();
+  React.useLayoutEffect(() => {
+    if (!open) return;
+    const selected = list.current?.querySelector('[aria-selected="true"]');
+    if (!selected) return;
+    selected.focus({ preventScroll: true });
+    list.current.scrollTop = selected.offsetTop - (list.current.clientHeight - selected.offsetHeight) / 2;
+  }, [open, year]);
   React.useEffect(() => {
-    if (!compact) return;
-    const selected = list.current?.querySelector('[aria-pressed="true"]');
-    if (selected) list.current.scrollTop = selected.offsetTop - 36;
-  }, [compact]);
-  return compact
-    ? th('div', { className: 'touch-year-options', ref: list, role: 'group', 'aria-label': label },
-      ...years.map(value => th('button', { type: 'button', key: value, 'aria-pressed': year === value, onClick: () => onChange(value) }, value + '년')))
-    : th('label', { className: 'touch-year-select' }, th('span', null, '연도'),
-      th('select', { value: year, 'aria-label': label, onChange: event => onChange(Number(event.target.value)) },
-        ...years.map(value => th('option', { key: value, value }, value + '년'))));
+    if (!open) return;
+    const closeOutside = event => { if (!field.current?.contains(event.target)) setOpen(false); };
+    document.addEventListener('pointerdown', closeOutside);
+    return () => document.removeEventListener('pointerdown', closeOutside);
+  }, [open]);
+
+  const close = () => { setOpen(false); trigger.current?.focus({ preventScroll: true }); };
+  const onKeyDown = event => {
+    if (!open) {
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') { event.preventDefault(); setOpen(true); }
+      return;
+    }
+    if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); close(); return; }
+    const active = Number(event.target.dataset.year ?? year);
+    const next = { ArrowUp: active + 1, ArrowDown: active - 1, Home: last, End: first }[event.key];
+    if (next === undefined) return;
+    event.preventDefault();
+    const value = Math.max(first, Math.min(last, next));
+    const option = list.current?.querySelector(`[data-year="${value}"]`);
+    if (option) { option.focus({ preventScroll: true }); option.scrollIntoView({ block: 'nearest' }); }
+  };
+
+  return th('div', {
+    className: 'touch-year-dropdown', ref: field, onKeyDown,
+    onBlur: event => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); },
+  },
+    th('button', { className: 'touch-date-select', type: 'button', ref: trigger, 'aria-label': label + ' ' + year + '년', 'aria-haspopup': 'listbox', 'aria-expanded': open, 'aria-controls': open ? id : undefined, onClick: () => setOpen(value => !value) }, year + '년'),
+    open ? th('div', { className: 'touch-year-options', id, ref: list, role: 'listbox', 'aria-label': label },
+      ...Array.from({ length: last - first + 1 }, (_, index) => {
+        const value = last - index;
+        return th('button', {
+          type: 'button', key: value, role: 'option', 'data-year': value, 'aria-selected': year === value,
+          tabIndex: -1, onClick: () => { onChange(value); close(); },
+        }, value + '년');
+      })) : null);
 }
 
 function TouchMonthGrid({ month, selected, entries, onSelect, onMonthChange }) {
-  const [jumping, setJumping] = React.useState(false), [jumpMonth, setJumpMonth] = React.useState(month);
-  React.useEffect(() => { setJumpMonth(month); }, [month]);
+  const [year, monthNumber] = month.split('-').map(Number);
   return th('div', { className: 'touch-month-calendar touch-glass' },
-    th('div', { className: 'touch-calendar-month' }, th(TouchArrow, { direction: 'left', onClick: () => onMonthChange(moveTouchMonth(month, -1)), label: '달력 이전 달' }), th('h3', null, th('button', { type: 'button', className: 'touch-calendar-jump-button', 'aria-label': '아카이브 연도와 월 선택', 'aria-expanded': jumping, onClick: () => setJumping(value => !value) }, touchMonthLabel(month))), th(TouchArrow, { onClick: () => onMonthChange(moveTouchMonth(month, 1)), label: '달력 다음 달', disabled: month >= MAX_ARCHIVE_MONTH })),
-    jumping ? th('div', { className: 'touch-calendar-jump' },
-      th(TouchYearSelect, { year: Number(jumpMonth.slice(0, 4)), label: '아카이브 연도', compact: true, onChange: value => setJumpMonth(value + jumpMonth.slice(4)) }),
-      th('label', { className: 'touch-year-select' }, th('span', null, '월'), th('select', { 'aria-label': '아카이브 월', value: Number(jumpMonth.slice(5)), onChange: event => setJumpMonth(jumpMonth.slice(0, 5) + String(event.target.value).padStart(2, '0')) }, ...Array.from({ length: 12 }, (_, i) => th('option', { key: i, value: i + 1 }, (i + 1) + '월')))),
-      th('div', { className: 'touch-calendar-jump-actions' }, th('button', { type: 'button', onClick: () => { setJumpMonth(month); setJumping(false); } }, '취소'), th('button', { type: 'button', onClick: () => { onMonthChange(jumpMonth); setJumping(false); } }, '적용')))
-      : null,
+    th('div', { className: 'touch-calendar-month' },
+      th(TouchArrow, { direction: 'left', onClick: () => onMonthChange(moveTouchMonth(month, -1)), label: '달력 이전 달' }),
+      th('div', { className: 'touch-calendar-date-selects' },
+        th(TouchYearSelect, { year, label: '연도', maxYear: Number(MAX_ARCHIVE_MONTH.slice(0, 4)), onChange: value => onMonthChange(value + month.slice(4)) }),
+        th('span', { className: 'touch-month-select' },
+          th('select', { className: 'touch-date-select', 'aria-label': '월', value: monthNumber, onChange: event => onMonthChange(month.slice(0, 5) + event.target.value.padStart(2, '0')) },
+            ...Array.from({ length: 12 }, (_, index) => th('option', { key: index, value: index + 1 }, (index + 1) + '월'))))),
+      th(TouchArrow, { onClick: () => onMonthChange(moveTouchMonth(month, 1)), label: '달력 다음 달', disabled: month >= MAX_ARCHIVE_MONTH })),
     th('div', { className: 'touch-calendar-grid' }, ...['일', '월', '화', '수', '목', '금', '토'].map(day => th('span', { className: 'touch-calendar-weekday', key: day }, day)), ...touchCalendarDays(month).map((date, index) => {
       if (!date) return th('span', { key: 'blank-' + index, 'aria-hidden': true });
       const day = Number(date.slice(-2)), saved = Boolean(entries[date] && Object.keys(entries[date]).length), sample = touchDemoEntry(date), visible = touchVisibleEntry(entries, date);
