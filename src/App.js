@@ -379,8 +379,7 @@ function HomeCharacter() {
     h('button', { type: 'button', className: 'home-character-button', 'aria-label': '새록 캐릭터와 교감하기', onClick: reactToTap },
       h('span', { className: 'home-character-motion', 'data-reaction': reaction?.name, 'aria-hidden': true },
         h(Image, { name: 'home-character.svg', width: 402, height: 203, className: 'home-character', hidden: smiling }),
-        h('img', { src: asset('home-character.svg') + '#home-character-smile', className: 'home-character', width: 402, height: 203,
-          hidden: !smiling, alt: '', draggable: false }))),
+        h(Image, { name: 'home-character-smile.svg', width: 402, height: 203, className: 'home-character', hidden: !smiling }))),
     h('span', { className: 'sr-only', role: 'status' }, reaction?.description));
 }
 
