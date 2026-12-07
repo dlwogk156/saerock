@@ -438,7 +438,7 @@ export function HomeNotifications({ draft = {}, navigate, updateDraft, onNavigat
   const plantName = draft.plantName || '오래오래사라라';
   const sections = [
     ['오늘', [
-      ['leaf', '새순이 발견돼 새 일지가 열렸어요', '10분 전', 'home-newleaf', true],
+      ['leaf', '새순이 발견돼 새 일지가 열렸어요', '10분 전', 'touch-journal-detail', true],
       ['bell', plantName + '가 불편 신호를 보냈어요', '2시간 전', 'home-discomfort'],
     ]],
     ['이번 주', [

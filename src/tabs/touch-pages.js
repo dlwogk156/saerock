@@ -39,23 +39,27 @@ function TouchYearGraph({ report }) {
 function TouchDailyBreathGraph({ days }) {
   const gradient = React.useId();
   const end = days.length - 1;
+  const plotTop = 12, plotHeight = 136;
+  const stableThreshold = 75;
   const x = index => 16 + index * 290 / end;
-  const y = score => 12 + (100 - score) * 1.34;
+  const y = score => plotTop + (100 - score) * plotHeight / 100;
   const ticks = [0, 6, 13, 20, 27, end].filter((day, index, values) => day <= end && values.indexOf(day) === index);
   return th('article', { className: 'touch-daily-breath touch-glass' },
     th('h3', null, '날짜별 호흡 상태'),
     th('p', { className: 'touch-year-legend' }, th('span', null, '● 안정권'), th('span', null, '● 불안정권')),
     th('svg', { width: 322, height: 172, viewBox: '0 0 322 172', role: 'img', 'aria-label': '선택한 달의 날짜별 호흡 상태' },
       th('defs', null, th('linearGradient', { id: gradient, x2: 0, y2: '100%' },
-        th('stop', { offset: '0%', stopColor: '#a0d9ad' }),
-        th('stop', { offset: '25%', stopColor: '#def2d9' }),
-        th('stop', { offset: '25%', stopColor: '#ffede8' }),
-        th('stop', { offset: '100%', stopColor: '#f4a498' }))),
-      th('rect', { fill: `url(#${gradient})`, width: 322, height: 136, rx: 14, y: 12 }),
-      th('line', { x1: 12, x2: 310, y1: y(75), y2: y(75), stroke: '#fff', strokeDasharray: '4 4' }),
+        th('stop', { offset: '0%', stopColor: '#92dcad' }),
+        th('stop', { offset: '15%', stopColor: '#cdeed8' }),
+        th('stop', { offset: (100 - stableThreshold) + '%', stopColor: '#fff' }),
+        th('stop', { offset: '45%', stopColor: '#fff' }),
+        th('stop', { offset: '73%', stopColor: '#f9d8d1' }),
+        th('stop', { offset: '100%', stopColor: '#f3a295' }))),
+      th('rect', { fill: `url(#${gradient})`, width: 322, height: plotHeight, rx: 14, y: plotTop }),
+      th('line', { x1: 12, x2: 310, y1: y(stableThreshold), y2: y(stableThreshold), stroke: '#718d83', strokeOpacity: .65, strokeDasharray: '4 4' }),
       th('polyline', { points: days.map((day, index) => `${x(index)},${y(day.stability)}`).join(' '), fill: 'none', stroke: '#075846', strokeWidth: 2, strokeLinejoin: 'round' }),
-      ...days.map((day, index) => th('circle', { key: day.date, cx: x(index), cy: y(day.stability), r: 2.8, fill: day.stability >= 75 ? '#075846' : '#a83d35' },
-        th('title', null, `${Number(day.date.slice(-2))}일 · ${day.stability >= 75 ? '안정권' : '불안정권'} ${day.stability}%`))),
+      ...days.map((day, index) => th('circle', { key: day.date, cx: x(index), cy: y(day.stability), r: 2.8, fill: day.stability >= stableThreshold ? '#075846' : '#a83d35' },
+        th('title', null, `${Number(day.date.slice(-2))}일 · ${day.stability >= stableThreshold ? '안정권' : '불안정권'} ${day.stability}%`))),
       ...ticks.map(index => th('text', { key: index, x: x(index), y: 166, textAnchor: 'middle' }, (index + 1) + '일'))));
 }
 
