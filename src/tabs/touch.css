@@ -54,36 +54,32 @@
 }
 
 /* 돌봄 카드 */
-.touch-counts { display: flex; justify-content: space-between; align-items: flex-start; width: 362px; }
+.touch-counts { display: flex; justify-content: space-between; width: 362px; }
 .touch-glass { position: relative; border-radius: 24px; background: rgba(255, 255, 255, .62); box-shadow: 0 10px 28px rgba(30, 58, 18, .07), inset 0 0 0 1px #fff; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .touch-card-title { position: absolute; display: block; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; color: #0e2a22; white-space: nowrap; }
 
 /* 물준횟수 (물결 + 모션) */
-.touch-water { flex: none; width: 168px; height: 230px; overflow: hidden; }
+.touch-water { flex: none; width: 168px; overflow: hidden; }
 .touch-water-title { left: 16px; top: 15px; }
 .touch-water-clip, .touch-wave, .touch-water-value { transition-duration: .9s; transition-timing-function: cubic-bezier(.34, 1.25, .64, 1); }
-.touch-water-clip { position: absolute; left: 0; width: 168px; overflow: hidden; transition-property: top, height, opacity; }
+.touch-water-clip { position: absolute; inset-inline: 0; bottom: 0; overflow: hidden; transition-property: top, opacity; }
 .touch-wave { position: absolute; max-width: none; transition-property: left, top; }
 .touch-water-value { position: absolute; left: 73px; width: 23px; height: 60px; margin: 0; text-align: center; font-size: 50px; font-weight: 800; line-height: 70px; letter-spacing: -1px; color: #8ce60f; transition-property: top; }
 
-/* 창문그래프 v1 ↔ v2 */
-.touch-window { flex: none; width: 179px; height: 231px; text-align: left; transition: height .3s ease-out; }
-.touch-window.is-open { height: 263px; }
-.touch-window-title { left: 17px; top: 15px; }
+/* 창문 개방 시간 */
+.touch-window { flex: none; width: 179px; height: 263px; text-align: left; }
+.touch-window-title { left: 17px; top: 15px; margin: 0; }
 .touch-window-day { position: absolute; top: 47px; width: 11.14px; height: 137px; }
 .touch-window-day i { position: absolute; left: 0; width: 11px; display: block; }
 .touch-window-track { top: 0; height: 120px; border-radius: 20px; background: #dce8e2; }
 .touch-window-fill { border-radius: 5.5px; background: #caff00; }
 .touch-window-day b { position: absolute; left: 0; top: 120px; width: 11.14px; font-size: 12px; font-weight: 500; line-height: 16.8px; letter-spacing: -0.24px; color: #8fa79d; }
-.touch-window-average { position: absolute; left: 17px; top: 192px; width: 144px; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; color: #4b6a5f; transition: top .3s ease-out; }
+.touch-window-average { position: absolute; left: 17px; top: 200px; width: 144px; font-size: 17px; font-weight: 700; line-height: 23.8px; letter-spacing: -0.34px; color: #4b6a5f; }
 .touch-window-average em { font-style: normal; color: #8ce60f; }
-.touch-window-more { opacity: 0; transition: opacity .3s ease-out; }
-.touch-window.is-open .touch-window-average { top: 200px; }
-.touch-window.is-open .touch-window-more { opacity: 1; }
 
 @media (prefers-reduced-motion: reduce) {
   .touch-orb-blob { animation: none; }
-  .touch-water-clip, .touch-wave, .touch-water-value, .touch-window, .touch-window-average, .touch-window-more { transition: none; }
+  .touch-water-clip, .touch-wave, .touch-water-value { transition: none; }
 }
 
 /* Touch reports and journals: original 402px Figma coordinates. */

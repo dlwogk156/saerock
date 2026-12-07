@@ -59,11 +59,11 @@ function SoundOrb() {
 // 물준횟수 (물결 + 모션) 884:14826 → 14817 → 14835 → 14844 → 14853
 // 0번에서 0.5초 뒤, 이후 각 단계 0.35초 뒤 다음 단계로 0.9초 동안 전환 (cubic-bezier .34,1.25,.64,1)
 const WATER_STEPS = [
-  { value: 0, opacity: .6, top: 226, height: 4, front: [-89, 228], back: [0, 226], valueTop: 161 },
-  { value: 1, top: 200, height: 30, front: [-74, 200], back: [-15, 202], valueTop: 135 },
-  { value: 2, top: 180, height: 50, front: [-59, 182], back: [-30, 180], valueTop: 115 },
-  { value: 3, top: 160, height: 70, front: [-44, 160], back: [-45, 162], valueTop: 95 },
-  { value: 4, top: 140, height: 90, front: [-29, 142], back: [-60, 140], valueTop: 75 },
+  { value: 0, opacity: .6, top: 226, front: [-89, 228], back: [0, 226], valueTop: 161 },
+  { value: 1, top: 200, front: [-74, 200], back: [-15, 202], valueTop: 135 },
+  { value: 2, top: 180, front: [-59, 182], back: [-30, 180], valueTop: 115 },
+  { value: 3, top: 160, front: [-44, 160], back: [-45, 162], valueTop: 95 },
+  { value: 4, top: 140, front: [-29, 142], back: [-60, 140], valueTop: 75 },
 ];
 const WATER_DELAYS = [500, 350, 350, 350];
 const WATER_DURATION = 900;
@@ -88,26 +88,21 @@ function WaterCount({ asset }) {
     onClick: () => setMetric(value => (value + 1) % CARE_COUNTS.length) },
     h('span', { className: 'touch-card-title touch-water-title' }, label),
     h('span', { className: 'touch-care-next', 'aria-hidden': true }, '›'),
-    h('span', { className: 'touch-water-clip', style: { top: s.top, height: s.height, opacity: s.opacity ?? 1 } },
+    h('span', { className: 'touch-water-clip', style: { top: s.top, opacity: s.opacity ?? 1 } },
       h('img', { className: 'touch-wave', src: asset('touch/wave-back.svg'), width: 300, height: 221, alt: '', draggable: false, style: { left: s.back[0], top: s.back[1] - s.top } }),
       h('img', { className: 'touch-wave', src: asset('touch/wave-front.svg'), width: 300, height: 211, alt: '', draggable: false, style: { left: s.front[0], top: s.front[1] - s.top } })),
     h('span', { className: 'touch-water-value', style: { top: s.valueTop }, 'aria-hidden': true }, metric === 0 ? s.value : count));
 }
 
-// 창문그래프 v1(884:13210) ↔ v2(884:13248): 누르면 Smart animate 0.3s ease-out
 const WINDOW_DAYS = [['토', 141, 10], ['일', 93, 40], ['월', 93, 60], ['화', 123, 40], ['수'], ['목', 128, 10], ['금']];
 function WindowGraph() {
-  const [open, setOpen] = useState(false);
-  return h('button', {
-    type: 'button', className: 'touch-window touch-glass' + (open ? ' is-open' : ''), 'data-node-id': '884:15750',
-    'aria-expanded': open, 'aria-label': '창문 개방 시간, 평균 3시간', onClick: () => setOpen(value => !value),
-  },
-    h('span', { className: 'touch-card-title touch-window-title' }, '창문 개방 시간'),
+  return h('article', { className: 'touch-window touch-glass', 'data-node-id': '884:15750' },
+    h('h3', { className: 'touch-card-title touch-window-title' }, '창문 개방 시간'),
     ...WINDOW_DAYS.map(([day, top, height], index) => h('span', { key: day, className: 'touch-window-day', style: { left: 17 + index * 22.143 }, 'aria-hidden': true },
       h('i', { className: 'touch-window-track' }),
       top ? h('i', { className: 'touch-window-fill', style: { top: top - 47, height } }) : null,
       h('b', null, day))),
-    h('span', { className: 'touch-window-average' }, '평균 ', h('em', null, '3시간'), h('span', { className: 'touch-window-more' }, ' 개방하고 있어요')));
+    h('span', { className: 'touch-window-average' }, '평균 ', h('em', null, '3시간'), ' 개방하고 있어요'));
 }
 
 function Dashboard({ navigate, draft, asset }) {
