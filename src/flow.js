@@ -11,7 +11,7 @@ export const ROUTES = {
   searching: { path: '/device-setup', node: '1020:7166', after: 4000, next: 'paired', height: 874 },
   paired: { path: '/device-setup/done', node: '1020:7176', after: 1200, next: 'scan', height: 874 },
   scan: { path: '/house-scan', node: '1020:7186', height: 874 },
-  scanning: { path: '/house-scan/ongoing', node: '1020:7198', after: 3300, next: 'scanned', height: 874 },
+  scanning: { path: '/house-scan/ongoing', node: '1020:7198', height: 874 },
   scanned: { path: '/house-scan/done', node: '1020:7207', after: 3000, next: 'done', height: 874 },
   done: { path: '/done', node: '884:15566', height: 874 },
   home: { path: '/home', node: '884:15576', height: 1041 },

@@ -154,7 +154,7 @@ test('journal reuses the same animated source component as onboarding and retain
   } finally { delete globalThis.location; delete globalThis.sessionStorage; }
 });
 
-test('condition text swipes snap to a matching triangular tip and stop at both ends', async () => {
+test('condition text swipes move the dial pointer and stop at both ends', async () => {
   const { touchConditionSlide, TouchConditionControl } = await import('../src/tabs/touch-condition.js');
   assert.equal(touchConditionSlide(1, -75), 2);
   assert.equal(touchConditionSlide(1, 75), 0);
@@ -165,7 +165,7 @@ test('condition text swipes snap to a matching triangular tip and stop at both e
     const html = renderToStaticMarkup(React.createElement(TouchConditionControl, { value, onChange() {} }));
     assert.ok(html.includes(`aria-valuenow="${index + 1}"`));
     assert.ok(html.includes(`aria-valuetext="${value}"`));
-    assert.ok(html.includes(`rotate(${-(index - 1) * 120}deg)`));
+    assert.ok(html.includes(`rotate(${(index - 1) * 53}deg)`));
   }
 });
 

@@ -3,7 +3,7 @@ export const INITIAL_MY = {
   avatar: null,
   devices: { stone: { connected: true }, pillow: { connected: true } },
 };
-export const MY_TITLES = { my: '', 'my-profile': '프로필 편집', 'my-notifications': '알림 · 방해 금지', 'my-dnd': '알림 · 방해 금지', 'my-account': '계정', 'my-password': '비밀번호 변경', 'my-withdraw': '회원 탈퇴', 'my-withdraw-confirm': '회원 탈퇴', 'my-plants': '내 식물', 'my-plant-edit': '내 식물', 'my-plant-delete': '내 식물', 'my-device': '센서돌', 'my-disconnect': '센서돌', 'my-pillow': '바디필로우', 'my-pillow-disconnect': '바디필로우', 'my-logout': '계정', 'my-add-plant': '' };
+export const MY_TITLES = { my: '', 'my-profile': '프로필 편집', 'my-notifications': '알림 · 방해 금지', 'my-dnd': '알림 · 방해 금지', 'my-account': '계정', 'my-password': '비밀번호 변경', 'my-withdraw': '회원 탈퇴', 'my-withdraw-confirm': '회원 탈퇴', 'my-plants': '내 식물', 'my-plant-edit': '내 식물', 'my-plant-delete': '내 식물', 'my-device': '새록스톤', 'my-disconnect': '새록스톤', 'my-pillow': '새록필로우', 'my-pillow-disconnect': '새록필로우', 'my-logout': '계정', 'my-add-plant': '' };
 export const MY_OVERLAY_PARENTS = { 'my-dnd': 'my-notifications', 'my-logout': 'my-account', 'my-disconnect': 'my-device', 'my-pillow-disconnect': 'my-pillow', 'my-plant-edit': 'my-plants', 'my-plant-delete': 'my-plants', 'my-withdraw-confirm': 'my-withdraw', 'my-add-plant': 'my' };
 export const MY_BACK_ROUTES = { 'my-profile': 'my', 'my-notifications': 'my', 'my-account': 'my', 'my-password': 'my-account', 'my-withdraw': 'my-account', 'my-plants': 'my', 'my-device': 'my-plants', 'my-pillow': 'my-plants' };
 

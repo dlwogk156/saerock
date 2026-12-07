@@ -75,14 +75,14 @@ test('automatic stages retain the original Figma timing and reach the right endp
   assert.equal(ROUTES.setup.after, 2500);
   assert.equal(ROUTES.searching.after, 4000);
   assert.equal(ROUTES.paired.after, 1200);
-  assert.equal(ROUTES.scanning.after, 3300);
+  assert.equal(ROUTES.scanning.after, undefined, 'camera capture controls scan completion');
   assert.equal(ROUTES.scanned.after, 3000);
   let route = 'setup';
   const visited = [];
   while (ROUTES[route].after) { assert.ok(!visited.includes(route)); visited.push(route); route = ROUTES[route].next; }
   assert.deepEqual(visited, ['setup','searching','paired']);
   assert.equal(route, 'scan');
-  assert.equal(ROUTES[ROUTES.scanning.next].next, 'done');
+  assert.equal(ROUTES.scanned.next, 'done');
 });
 
 test('mobile scaling preserves 402:874 geometry at common phone widths', () => {

@@ -45,13 +45,15 @@ export function TouchConditionControl({ value, onChange }) {
       tc('div', { className: 'touch-condition-track', style: { transform: `translateX(${108 - index * 108 + drag}px)` } }, ...TOUCH_CONDITIONS.map((condition, option) => tc('button', { key: condition, type: 'button', 'data-condition-index': option, 'aria-pressed': option === index, onClick: event => { if (event.defaultPrevented) return; select(option); } }, condition)))),
     tc('span', { className: 'touch-condition-pointer', 'aria-hidden': true }),
     tc('div', { className: 'touch-condition-wheel-clip', role: 'slider', tabIndex: 0, 'aria-label': '식물 컨디션 노브', 'aria-valuemin': 1, 'aria-valuemax': 3, 'aria-valuenow': index + 1, 'aria-valuetext': value, ...interaction },
-      tc('svg', { className: 'touch-condition-wheel', width: 240, height: 240, viewBox: '0 0 240 240', 'aria-hidden': true, style: { transform: `rotate(${-(index - 1) * 120 + drag / 108 * 120}deg)` } },
-        tc('defs', null,
-          tc('linearGradient', { id: 'condition-base', x1: 0, y1: 0, x2: 1, y2: 1 }, tc('stop', { stopColor: '#e8ffd9' }), tc('stop', { offset: 1, stopColor: '#c5ead8' })),
-          ...[['calm', '#a7eec7', .5, 0], ['great', '#d4fa7a', 1, 1], ['uneasy', '#ffd296', 0, 1]].map(([id, color, x, y]) => tc('radialGradient', { id: 'condition-' + id, key: id, cx: x, cy: y, r: .8 }, tc('stop', { stopColor: color }), tc('stop', { offset: 1, stopColor: color, stopOpacity: 0 })))),
-        ...['base', 'calm', 'great', 'uneasy'].map(fill => tc('path', { key: fill, d: 'M102.68 14 Q120 -16 137.32 14 L220.22 157.59 Q237.54 187.59 202.9 187.59 L37.1 187.59 Q2.46 187.59 19.78 157.59 Z', fill: `url(#condition-${fill})` })),
-        tc('path', { d: 'M102.68 14 Q120 -16 137.32 14 L220.22 157.59 Q237.54 187.59 202.9 187.59 L37.1 187.59 Q2.46 187.59 19.78 157.59 Z', fill: 'none', stroke: '#ffffffb3', strokeWidth: 2 }),
-        ...[[120, 27, '#479e77'], [201, 167, '#83a92f'], [39, 167, '#b8823d']].map(([cx, cy, fill], tip) => tc('circle', { key: tip, cx, cy, r: 5, fill, stroke: '#fff', strokeWidth: 3 })),
-        tc('circle', { cx: 120, cy: 120, r: 18, fill: '#ffffff40', stroke: '#ffffff90', strokeWidth: 1 }), tc('circle', { cx: 120, cy: 120, r: 3, fill: '#ffffffa0' }))),
+      tc('svg', { className: 'touch-condition-wheel', width: 324, height: 168, viewBox: '0 0 324 168', 'aria-hidden': true },
+        tc('defs', null, tc('linearGradient', { id: 'condition-base', x2: '100%', y2: '52%' },
+          tc('stop', { stopColor: '#ffddaa' }), tc('stop', { offset: .5, stopColor: '#e5fa68' }), tc('stop', { offset: 1, stopColor: '#91e6f0' }))),
+        tc('path', { d: 'M16 155a146 146 0 0 1 292 0v13H16z', fill: 'url(#condition-base)' }),
+        ...Array.from({ length: 25 }, (_, step) => tc('path', {
+          key: step, d: step % 6 === 0 ? 'M162 8v6' : 'M162 9v3',
+          transform: `rotate(${(step - 12) * 7} 162 155)`, stroke: '#315c4c70', strokeWidth: 1,
+        })),
+        tc('g', { className: 'touch-condition-indicator', style: { transform: `rotate(${(index - 1) * 53 - drag / 108 * 53}deg)` } },
+          tc('circle', { cx: 162, cy: 12, r: 4, fill: '#006f54', stroke: '#fff', strokeWidth: 1.5 })))),
     tc('span', { className: 'touch-condition-accessible', 'aria-live': 'polite' }, '선택한 컨디션 · ' + value));
 }

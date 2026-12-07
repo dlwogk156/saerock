@@ -1,6 +1,7 @@
 import React, { createRoot, flushSync } from '../vendor/react.mjs';
 
 import { ROUTES, PLANTS, DURATIONS, LEVELS, PROBLEMS, resolveRoute, toggleProblem, validateStep, validateSignup, serializableDraft, scaleForWidth, INITIAL_SOUND, soundReducer, touchAnalysisReturnTarget } from './flow.js';
+import { RoomScan } from './room-scan.js';
 import { AppHeader, AppFooter, AppViewport } from './layout.js';
 import { AroundTab, AroundOverlay } from './around.js';
 import { INITIAL_AROUND, aroundReducer, restoreAroundState } from './around-flow.js';
@@ -218,8 +219,8 @@ export function AuthScreen({ mode, navigate, openInfo }) {
           h('label', null,
             h('input', { type: 'checkbox', checked: terms[index], onChange: () => { setTerms(previous => previous.map((checked, i) => i === index ? !checked : checked)); setError(''); } }),
             h('span', null, label)),
-          h('button', { type: 'button', className: 'terms-view', 'aria-label': label + ' 보기', onClick: () => openInfo(label, '현재는 시연용 온보딩입니다. 실제 약관이 등록되어 있지 않으며 계정이 생성되거나 입력 정보가 서버로 전송되지 않습니다.') }, '보기'))))
-        : h('button', { type: 'button', className: 'forgot-password', onClick: () => openInfo('비밀번호를 잊으셨나요?', '이 시연본에서는 실제 비밀번호 재설정 메일을 보내지 않습니다.') }, '비밀번호를 잊으셨나요?'),
+          h('button', { type: 'button', className: 'terms-view', 'aria-label': label + ' 보기', onClick: () => openInfo(label, '등록된 약관이 없습니다. 입력한 정보는 이 브라우저에만 저장됩니다.') }, '보기'))))
+        : h('button', { type: 'button', className: 'forgot-password', onClick: () => openInfo('비밀번호를 잊으셨나요?', '비밀번호 재설정 메일을 보낼 수 없어요.') }, '비밀번호를 잊으셨나요?'),
       h('button', { type: 'submit', className: 'primary-button auth-submit' }, signup ? '가입하기' : '로그인'),
       signup ? h('button', { type: 'button', className: 'auth-switch', onClick: () => navigate('login', { duration: 350 }) }, '이미 계정이 있어요 · 로그인') : null),
     signup ? null : h('button', { type: 'button', className: 'login-signup-link auth-switch', onClick: () => navigate('signup', { duration: 350 }) }, '아직 계정이 없어요 · 회원가입'),
@@ -283,8 +284,8 @@ export function CompletionScreen({ route, draft, navigate, updateDraft }) {
   return h(Shell, { route, className: 'completion-screen ' + (done ? 'all-done-screen' : 'setup-intro-screen'), fade: false },
     h('div', { className: 'completion-content' }, h(AnimatedCharacter),
       h('div', { className: 'completion-copy' }, h('h1', null, done ? '모든 준비가 끝났어요!' : '이제 디바이스를 세팅해볼까요?'),
-        done ? h('p', null, (draft.plantName || '오래오래사라라') + '와 숨을 맞춰볼까요?', h('br'), '센서돌과 바디필로우가 곁에서 함께해요.')
-          : h('p', null, '센서돌과 바디필로우를 연결하고', h('br'), '우리집을 스캔해요')),
+        done ? h('p', null, (draft.plantName || '오래오래사라라') + '와 숨을 맞춰볼까요?', h('br'), '새록스톤과 새록필로우가 곁에서 함께해요.')
+          : h('p', null, '새록스톤과 새록필로우를 연결하고', h('br'), '우리집을 스캔해요')),
       done ? h('button', { type: 'button', className: 'start-now', onClick: () => { updateDraft({ onboardingComplete: true }); navigate('home', { duration: 0 }); } }, '지금 시작하기 >') : null));
 }
 function DeviceCard({ name, connected, pillow }) {
@@ -299,7 +300,7 @@ function SetupHeading({ scan }) {
     h('div', { className: 'progress compact-progress', 'aria-label': scan ? '설정 2단계' : '설정 1단계' },
       ...[1, 2].map(i => h('span', { className: 'progress-segment', key: i }, h('span', { className: 'progress-fill' + (i === 1 || scan ? ' is-complete' : '') })))),
     h('h1', null, scan ? '우리집을 스캔해요' : '디바이스를 연결해요'),
-    h('p', null, scan ? '센서돌을 들고 방을 천천히 한 바퀴 돌아주세요' : '전원을 켜고 기다리세요'));
+    h('p', null, scan ? '스마트폰 카메라로 방을 천천히 둘러보세요' : '전원을 켜고 기다리세요'));
 }
 export function DeviceScreen({ route }) {
   const [stoneFound, setStoneFound] = useState(false);
@@ -307,20 +308,24 @@ export function DeviceScreen({ route }) {
   return h(Shell, { route, className: 'setup-screen device-screen' }, h(SetupHeading, { scan: false }),
     h('div', { className: 'pair-cards' }, h(DeviceCard, { name: '새록스톤', connected: route === 'paired' || stoneFound }), h(DeviceCard, { name: '새록필로우', pillow: true, connected: route === 'paired' })));
 }
-function ScanArtwork({ moving = false }) {
-  return h('div', { className: 'scan-artwork' }, h(Image, { name: 'scan-beam.svg', width: 196, height: 140, className: 'scan-beam' + (moving ? ' is-moving' : '') }), h(Image, { name: 'scan-dot.svg', width: 14, height: 14, className: 'scan-dot' }));
+function ScanArtwork() {
+  return h('div', { className: 'scan-artwork' }, h(Image, { name: 'scan-beam.svg', width: 196, height: 140, className: 'scan-beam' }), h(Image, { name: 'scan-dot.svg', width: 14, height: 14, className: 'scan-dot' }));
 }
 export function ScanScreen({ route, navigate, askSkip }) {
-  const scanning = route === 'scanning', complete = route === 'scanned';
-  const [quarter, setQuarter] = useState(0);
-  useEffect(() => { if (!scanning) return; const timers = [20, 780, 1540, 2300].map((delay, i) => setTimeout(() => setQuarter((i + 1) * 25), delay)); return () => timers.forEach(clearTimeout); }, [scanning]);
-  return h(Shell, { route, className: 'setup-screen scan-screen' }, h(SetupHeading, { scan: true }), h(ScanArtwork, { moving: scanning }),
+  const scanning = route === 'scanning';
+  if (scanning) return h(Shell, { route, className: 'setup-screen scan-screen' },
+    h(SetupHeading, { scan: true }),
+    h(RoomScan, {
+      onComplete: () => navigate('scanned', { duration: 0, replace: true }),
+      onCancel: () => navigate('scan', { duration: 0, replace: true }),
+    }));
+  return h(Shell, { route, className: 'setup-screen scan-screen' }, h(SetupHeading, { scan: true }), h(ScanArtwork),
     route === 'scan' ? h('div', { className: 'scan-actions' },
-      h('button', { type: 'button', className: 'scan-start-button', onClick: () => navigate('scanning', { duration: 300 }) }, h(Image, { name: 'typography/scan-start-label.svg', width: 100, height: 24, className: 'figma-type-label', alt: '스캔 시작하기' })),
+      h('button', { type: 'button', className: 'scan-start-button', onClick: () => navigate('scanning', { duration: 0 }) }, h(Image, { name: 'typography/scan-start-label.svg', width: 100, height: 24, className: 'figma-type-label', alt: '스캔 시작하기' })),
       h('button', { type: 'button', className: 'scan-later-button', onClick: askSkip }, '다음에 스캔하기'))
-      : h('div', { className: 'scan-progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': complete ? 100 : quarter, 'aria-label': '우리집 스캔 진행률' },
-        h('div', { className: 'scan-track' }, h('div', { className: 'scan-fill' + (scanning ? ' is-running' : ' is-complete') })),
-        h('span', { 'aria-live': 'off' }, (complete ? 100 : quarter) + '%')));
+      : h('div', { className: 'scan-progress', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': 100, 'aria-label': '우리집 스캔 진행률' },
+        h('div', { className: 'scan-track' }, h('div', { className: 'scan-fill is-complete' })),
+        h('span', { 'aria-hidden': true }, '100%')));
 }
 export function Modal({ type, title, message, onClose, onSkip }) {
   const boxRef = useRef(null);
@@ -363,8 +368,8 @@ export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, m
       h(Image, { name: 'home-character.svg', width: 402, height: 203, className: 'home-character' })),
     h('div', { className: 'home-panel' },
       h('div', { className: 'home-handle' }),
-      h('button', { type: 'button', className: 'home-status-card', onClick: () => onNavigateNode?.(newleaf ? '884:15810' : '881:23587') }, h('div', { className: 'home-glow-slot' }, h(Image, { name: discomfort ? 'home-glow-discomfort.svg' : 'home-glow.svg', className: 'home-glow' })),
-        h('div', null, h('h2', null, '새록스톤이 상태 변화를 감지했어요'), h('p', null, discomfort ? '새록필로우가 호흡으로 알려주고 있어요.' : plantName + '에게 어떤 변화가 생겼을까요?'))),
+      h('button', { type: 'button', className: 'home-status-card', onClick: () => onNavigateNode?.(newleaf ? '884:15810' : '881:23587') }, h('div', { className: 'home-glow-slot' }, discomfort ? h('span', { className: 'home-orb-discomfort', 'aria-hidden': true }) : h(Image, { name: 'home-glow.svg', className: 'home-glow' })),
+        h('div', null, h('h2', null, discomfort ? '새록스톤이 상태 변화를 감지했어요' : newleaf ? '새순이 돋았어요' : '휴대폰을 새록스톤에 태깅해주세요'), h('p', null, discomfort ? '새록필로우가 호흡으로 알려주고 있어요.' : plantName + '에게 어떤 변화가 생겼을까요?'))),
       h('div', { className: 'home-device-row' }, ...['새록스톤', '새록필로우'].map((name, index) => { const connected = myState?.devices[index ? 'pillow' : 'stone'].connected !== false; return h('button', { type: 'button', className: 'home-device-card', key: name, onClick: () => navigate?.(index ? 'my-pillow' : 'my-device', { duration: 350 }) }, h('p', { className: 'home-device-status' + (connected ? '' : ' is-disconnected') }, h('i'), connected ? '연결됨' : '연결 해제됨'), h('h2', null, name), h('p', null, connected ? '배터리 82%' : '디바이스를 연결해 주세요')); })),
       ...[['필로우 사운드', 'home-sound.svg', 147, 33], ['필로우 패턴', 'home-pattern.svg', 142, 17]].map(([name, image, width, height], index) => h('button', { className: 'home-entry', key: name, type: 'button', onClick: index === 0 ? () => navigate?.('home-sound', { duration: 350 }) : () => onNavigateNode?.('881:23587') }, h('h2', null, name), h(Image, { name: image, width, height }), h(Image, { name: 'arrow-right.svg', width: 18, height: 18 }))),
       newleaf ? h('div', { className: 'home-newleaf-hint' }, h('span', { className: 'home-hint-dot' }, h(Image, { name: 'home-hint-dot.svg' })), h('p', null, '새순을 발견했군요! touch에서 일지를 열람해 보세요')) : null),
@@ -379,7 +384,7 @@ export function HomeNotifications({ draft = {}, navigate, updateDraft, onNavigat
     ]],
     ['이번 주', [
       ['task', "도전과제 '나무 젓가락 지지대 만들기'를 완료했어요", '어제', 'node:884:15857'],
-      ['leaf', '바디필로우가 안정 호흡으로 돌아왔어요', '11월 12일', 'home-sound'],
+      ['leaf', '새록필로우가 안정 호흡으로 돌아왔어요', '11월 12일', 'home-sound'],
       ['bell', plantName + '가 불편 신호를 보냈어요', '11월 11일', 'home-discomfort'],
     ]],
   ];
@@ -461,12 +466,12 @@ export function HomeSoundScreen({ navigate, route = 'home-sound', soundState, di
             h('input', { id: 'breathing-volume', type: 'range', min: 0, max: 100, step: 20, value: volume, disabled: !enabled, 'aria-valuetext': volume + '%', onChange: event => dispatch({ type: 'volume', value: event.target.value }) })),
           h('button', { type: 'button', className: 'volume-adjust', 'aria-label': '음량 키우기', disabled: !enabled || volume === 100, onClick: () => adjustVolume(20) }, h(Image, { name: 'sound-speaker.svg', width: 14, height: 14 })))),
       h('section', { className: 'available-sounds', 'aria-labelledby': 'available-sounds-title' },
-        h('h1', { id: 'available-sounds-title' }, '바디필로우 호흡 소리'),
+        h('h1', { id: 'available-sounds-title' }, '새록필로우 호흡 소리'),
         h('div', { className: 'sound-list' }, ...sounds.map(([name, description, duration], index) => {
           const active = enabled && playing === index;
           return h('button', { key: index, type: 'button', className: 'sound-item' + (active ? ' is-playing' : ' sound-glass'), 'aria-label': name + ' ' + duration + (active ? ' 일시정지' : ' 재생'), 'aria-pressed': active, disabled: !enabled, onClick: () => dispatch({ type: 'play', index }) },
             h('span', { className: 'sound-play-disc' }, h(Image, { name: active ? 'sound-pause.svg' : 'sound-play.svg', width: active ? 14 : 18, height: 18 })),
-            h('span', { className: 'sound-item-copy' }, h('strong', null, name), h('span', null, active ? '바디필로우에서 재생 중' : description)),
+            h('span', { className: 'sound-item-copy' }, h('strong', null, name), h('span', null, active ? '새록필로우에서 재생 중' : description)),
             h('span', { className: 'sound-duration' }, duration),
             h('span', { className: 'sound-orb-slot', 'aria-hidden': true }, h(Image, { name: active ? 'sound-orb-active.svg' : 'sound-orb.svg', width: active ? 103 : 76, height: active ? 103 : 76 })));
         }))),
@@ -681,11 +686,11 @@ export function App() {
     updateDraft(myPlantPatch(plants, id));
     navigate(route === 'my-add-plant' ? 'my' : 'home', { duration: 350, replace: true });
   };
-  const logout = () => { navigate('login', { duration: 350, replace: true }); showAppToast('로그아웃했어요. 시연 기록은 유지됩니다.'); };
+  const logout = () => { navigate('login', { duration: 350, replace: true }); showAppToast('로그아웃했어요.'); };
   const withdraw = () => {
     for (const key of ['saerock.onboarding', 'saerock.profile', 'saerock.my', 'saerock.around', 'saerock.touch', 'saerock.touch.back']) { try { sessionStorage.removeItem(key); } catch { /* Optional storage. */ } }
     setDraft({}); dispatchMy({ type: 'reset' }); dispatchAround({ type: 'reset' }); dispatchSound({ type: 'power', enabled: false });
-    navigate('start', { duration: 350, replace: true }); showAppToast('시연 데이터를 초기화했어요.');
+    navigate('start', { duration: 350, replace: true }); showAppToast('이 기기의 기록을 초기화했어요.');
   };
   let content;
   if (route === 'start') content = h(StartScreen, { onStart: kind => navigate(kind === 'login' ? 'login' : 'signup', { duration: kind === 'google' ? 0 : 350 }) });

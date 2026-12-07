@@ -1,4 +1,5 @@
 import React from '../vendor/react.mjs';
+import { RoomScan } from './room-scan.js';
 import { validateAroundTool } from './around-flow.js';
 
 const ah = React.createElement;
@@ -38,7 +39,7 @@ function AroundMain({ asset, navigate, state }) {
   const markers = [{ x: 67, y: 103, width: 74 }, { x: 164, y: 165, width: 57 }, { x: 224, y: 79, width: 57 }];
   return ah('section', { className: 'screen around-screen', 'data-node-id': '884:15857' },
     ah('section', { className: 'around-summary' },
-      ah('div', { className: 'around-summary-top' }, ah('div', null, ah('h1', null, '우리집 도전과제'), ah('p', null, '새록 스톤이 집 환경을 스캔하고', ah('br'), '도전과제를 생성했어요!')),
+      ah('div', { className: 'around-summary-top' }, ah('div', null, ah('h1', null, '우리집 도전과제'), ah('p', null, '집 환경을 스캔하고', ah('br'), '도전과제를 생성했어요!')),
         ah('div', { className: 'around-summary-trophy' }, aroundArt(asset, 'around-trophy.svg', { width: 81, height: 106 }))),
       ah('div', { className: 'around-summary-progress' }, ah('span', null, '열린 과제'), ah('div', { className: 'around-progress-bar', role: 'progressbar', 'aria-label': '열린 도전과제', 'aria-valuemin': 0, 'aria-valuemax': 8, 'aria-valuenow': 2 }, ah('i')), ah('strong', null, '2 / 8'))),
     ah('section', { className: 'around-quests' },
@@ -74,7 +75,7 @@ function AroundPhotoCheck({ asset, navigate, state, dispatch }) {
   if (!state.photo) return ah('section', { className: 'screen around-detail-screen', 'data-node-id': '884:16048' }, ah('div', { className: 'around-empty-photo' }, ah('h1', null, '인증할 사진을 선택해 주세요'), ah('p', null, '지지대와 식물이 함께 보이는 사진을 올려주세요.'), ah('button', { type: 'button', onClick: () => navigate('around-upload', { duration: 0, replace: true }) }, '사진 선택하기')));
   return ah('section', { className: 'screen around-detail-screen', 'data-node-id': '884:16048' },
     ah('div', { className: 'around-photo-check' }, ah('img', { src: state.photo, alt: '확인 중인 인증사진' }), ah('div', { className: 'around-photo-scan-beam', 'aria-hidden': true })),
-    ah('div', { className: 'around-check-description' }, ah('h1', null, '사진을 확인하고 있어요'), ah('p', null, 'AI가 미션을 실천했는지 살펴보는 중이에요'), ah('span', { className: 'around-demo-label' }, '프로토타입 시연')),
+    ah('div', { className: 'around-check-description' }, ah('h1', null, '사진을 확인하고 있어요'), ah('p', null, 'AI가 미션을 실천했는지 살펴보는 중이에요')),
     ah('ol', { className: 'around-check-stepper', 'aria-label': '인증 진행 상황', 'aria-live': 'polite' }, ...['사진 업로드', '식물 확인', '지지대 설치 확인', '미션 완료'].map((label, index) => ah('li', { key: label, className: index === step ? 'is-current' : index < step ? 'is-done' : '' },
       ah('span', { className: 'around-step-marker' }, aroundArt(asset, index <= step ? 'around-step-active.svg' : 'around-step-wait.svg', { width: 24, height: 24 }), index < 3 ? aroundArt(asset, 'around-step-line.svg', { width: 2, height: 30 }) : null),
       ah('span', null, ah('strong', null, label), ah('span', null, index < step ? '완료' : index === step ? '확인 중…' : '대기'))))));
@@ -118,18 +119,18 @@ function AroundCompletion({ asset, navigate, state, draft, showToast }) {
 
 function AroundRescan({ asset, navigate, dispatch, showToast }) {
   const [scanning, setScanning] = React.useState(false);
-  React.useEffect(() => {
-    if (!scanning) return;
-    const timer = setTimeout(() => { dispatch({ type: 'scan-complete' }); navigate('around', { duration: 350, replace: true }); showToast('우리집 스캔을 완료했어요.'); }, 3500);
-    return () => clearTimeout(timer);
-  }, [scanning]);
+  const leave = () => navigate('around', { duration: 0, replace: true });
   return ah('section', { className: 'screen around-detail-screen around-rescan-screen' },
-    ah('h1', null, scanning ? '우리집을 살펴보고 있어요' : '우리집 다시 스캔하기'),
-    ah('p', null, scanning ? '새록스톤이 집 환경을 확인하고 있어요.' : '새록스톤을 들고 식물 주변을 천천히 살펴보세요.'),
-    ah('div', { className: 'around-rescan-illustration' }, aroundArt(asset, 'around-house.svg', { width: 259, height: 183 }), scanning ? ah('div', { className: 'around-rescan-beam', 'aria-hidden': true }) : null),
-    ah('span', { className: 'around-demo-label' }, '프로토타입 시연'),
-    scanning ? ah('div', { className: 'around-rescan-progress', role: 'status' }, aroundArt(asset, 'spinner.svg', { width: 26, height: 26, className: 'around-scan-spinner' }), '스캔 중…') : ah('button', { type: 'button', className: 'primary-button', onClick: () => setScanning(true) }, '스캔 시작하기'),
-    ah('button', { type: 'button', className: 'around-scan-cancel', onClick: () => navigate('around', { duration: 350 }) }, scanning ? '스캔 취소' : '다음에 스캔하기'));
+    ah('h1', null, scanning ? '우리집을 스캔해요' : '우리집 다시 스캔하기'),
+    ah('p', null, '스마트폰 카메라로 식물 주변을 천천히 살펴보세요.'),
+    scanning ? ah(RoomScan, { onCancel: leave, onComplete: () => {
+      dispatch({ type: 'scan-complete' });
+      leave();
+      showToast('우리집 스캔을 완료했어요.');
+    } }) : ah(React.Fragment, null,
+      ah('div', { className: 'around-rescan-illustration' }, aroundArt(asset, 'around-house.svg', { width: 259, height: 183 })),
+      ah('button', { type: 'button', className: 'primary-button', onClick: () => setScanning(true) }, '스캔 시작하기'),
+      ah('button', { type: 'button', className: 'around-scan-cancel', onClick: leave }, '다음에 스캔하기')));
 }
 
 export function AroundTab({ route, navigate, asset, state, dispatch, draft, showToast }) {

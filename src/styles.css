@@ -380,3 +380,30 @@ h1, h2, p { margin: 0; }
 
 /* Off-screen / background-tab pause for looping motion (see useOffscreenPause in App.js). */
 .is-offscreen-paused, .is-offscreen-paused *, .is-page-hidden .touch-orb-blob, .is-page-hidden .character-layer { animation-play-state: paused !important; }
+
+.home-orb-discomfort {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 74% 44%, #ffde48 0%, #fff098 34%, #fffef4 74%);
+  box-shadow: 0 1px 16px #ffe26e73, inset 6px 1px 11px #fff;
+}
+.room-scan { width: 362px; margin: 16px auto 0; display: grid; justify-items: center; gap: 12px; }
+.room-scan-preview { width: 100%; height: 260px; position: relative; overflow: hidden; border-radius: 24px; background: #0e2a22; }
+.room-scan-preview[hidden] { display: none; }
+.room-scan-preview video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.room-scan-guide { position: absolute; inset: 24px; border: 2px solid #ffffffb3; border-radius: 20px; pointer-events: none; }
+.room-scan-status, .room-scan-error { margin: 0; text-align: center; }
+.room-scan-error { color: #9c302a; }
+.room-scan-frames { display: flex; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.room-scan-frames img { display: block; width: 72px; height: 54px; object-fit: cover; border-radius: 8px; }
+.room-scan .scan-later-button { width: auto; min-height: 36px; }
+.room-scan .scan-start-button:disabled { opacity: .6; cursor: wait; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .start-screen .logo-slot { animation: saerock-logo-entry .55s ease-out both; }
+  @keyframes saerock-logo-entry {
+    from { opacity: 0; transform: translateY(10px) scale(.96); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+}

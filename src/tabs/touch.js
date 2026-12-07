@@ -68,7 +68,11 @@ const WATER_STEPS = [
 const WATER_DELAYS = [500, 350, 350, 350];
 const WATER_DURATION = 900;
 
+const CARE_COUNTS = [['물 준 횟수', 4], ['분갈이', 1], ['잎 닦아주기', 2], ['창문 열어주기', 5]];
+
 function WaterCount({ asset }) {
+  const [metric, setMetric] = useState(0);
+  const [label, count] = CARE_COUNTS[metric];
   const [step, setStep] = useState(0);
   useEffect(() => {
     if (typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches) { setStep(WATER_STEPS.length - 1); return undefined; }
@@ -78,13 +82,16 @@ function WaterCount({ asset }) {
     });
     return () => timers.forEach(clearTimeout);
   }, []);
-  const s = WATER_STEPS[step];
-  return h('div', { className: 'touch-water touch-glass', 'data-node-id': '884:15749', role: 'img', 'aria-label': `이번 주 물 준 횟수 ${WATER_STEPS[WATER_STEPS.length - 1].value}회` },
-    h('p', { className: 'touch-card-title touch-water-title' }, '물 준 횟수'),
-    h('div', { className: 'touch-water-clip', style: { top: s.top, height: s.height, opacity: s.opacity ?? 1 } },
+  const s = WATER_STEPS[metric === 0 ? step : Math.min(count, WATER_STEPS.length - 1)];
+  return h('button', { type: 'button', className: 'touch-water touch-glass', 'data-node-id': '884:15749',
+    'aria-label': `이번 주 ${label} ${count}회. 다음 돌봄 항목 보기`,
+    onClick: () => setMetric(value => (value + 1) % CARE_COUNTS.length) },
+    h('span', { className: 'touch-card-title touch-water-title' }, label),
+    h('span', { className: 'touch-care-next', 'aria-hidden': true }, '›'),
+    h('span', { className: 'touch-water-clip', style: { top: s.top, height: s.height, opacity: s.opacity ?? 1 } },
       h('img', { className: 'touch-wave', src: asset('touch/wave-back.svg'), width: 300, height: 221, alt: '', draggable: false, style: { left: s.back[0], top: s.back[1] - s.top } }),
       h('img', { className: 'touch-wave', src: asset('touch/wave-front.svg'), width: 300, height: 211, alt: '', draggable: false, style: { left: s.front[0], top: s.front[1] - s.top } })),
-    h('p', { className: 'touch-water-value', style: { top: s.valueTop }, 'aria-hidden': true }, s.value));
+    h('span', { className: 'touch-water-value', style: { top: s.valueTop }, 'aria-hidden': true }, metric === 0 ? s.value : count));
 }
 
 // 창문그래프 v1(884:13210) ↔ v2(884:13248): 누르면 Smart animate 0.3s ease-out

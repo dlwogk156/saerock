@@ -92,8 +92,8 @@ function MyPlants({ asset, draft, state, navigate }) {
   return mh(MyPage, { route: 'my-plants', className: 'my-plants-page' },
     mh('div', { className: 'my-plant-summary my-glass' }, mh(MyPlantPhoto, { plant, asset, large: true }), mh('div', { className: 'my-plant-summary-copy' }, mh('span', { className: 'my-day-badge' }, 'D+' + plant.days), mh('h1', null, plant.name), mh('p', null, plant.type + ' · ' + plant.location))),
     mh('section', null, mh('h2', { className: 'my-label' }, '식물 정보'), mh(MyStats, { entries: [['식물 종류', plant.type], ['함께한 날', plant.days + '일'], ['키운 기간', plant.duration], ['새순 기록', plant.newleafs + '개']] })),
-    mh('section', { className: 'my-device-section' }, mh('h2', { className: 'my-label' }, '연결된 디바이스'), ...[['stone', '센서돌', 'my-device-leaf-20.svg', 82, 'my-device'], ['pillow', '바디필로우', 'my-pillow-20.svg', 64, 'my-pillow']].map(([key, name, icon, battery, route]) => mh('button', { key, type: 'button', className: 'my-device-row my-glass', onClick: () => navigate(route, { duration: 350 }) },
-      mh('span', { className: 'my-device-row-icon' }, myArt(asset, icon, { width: 20, height: 20 })), mh('span', { className: 'my-device-row-copy' }, mh('strong', null, name), mh('span', null, state.devices[key].connected ? myArt(asset, 'my-status-dot.svg', { width: 6, height: 6 }) : mh('i', { className: 'my-disconnected-dot' }), state.devices[key].connected ? '연결됨 · 배터리 ' + battery + '%' : '연결 해제됨')), myArt(asset, 'my-arrow-16.svg', { width: 16, height: 16 })))),
+    mh('section', { className: 'my-device-section' }, mh('h2', { className: 'my-label' }, '연결된 디바이스'), ...[['stone', '새록스톤', 'device-stone.svg', 82, 'my-device'], ['pillow', '새록필로우', 'device-pillow.svg', 64, 'my-pillow']].map(([key, name, icon, battery, route]) => mh('button', { key, type: 'button', className: 'my-device-row my-glass', onClick: () => navigate(route, { duration: 350 }) },
+      mh('span', { className: 'my-device-row-icon' }, myArt(asset, icon, { width: 24, height: 24 })), mh('span', { className: 'my-device-row-copy' }, mh('strong', null, name), mh('span', null, state.devices[key].connected ? myArt(asset, 'my-status-dot.svg', { width: 6, height: 6 }) : mh('i', { className: 'my-disconnected-dot' }), state.devices[key].connected ? '연결됨 · 배터리 ' + battery + '%' : '연결 해제됨')), myArt(asset, 'my-arrow-16.svg', { width: 16, height: 16 })))),
     mh('div', { className: 'my-plant-edit-actions' }, mh('button', { type: 'button', className: 'my-soft-button', onClick: () => navigate('my-plant-edit', { duration: 0 }) }, '식물 정보 수정')),
     mh('button', { type: 'button', className: 'my-danger-link', onClick: () => navigate('my-plant-delete', { duration: 0 }) }, '이 식물 삭제하기'));
 }
@@ -103,12 +103,12 @@ function MyDevice({ asset, draft, state, dispatch, navigate, showToast, pillow =
   const [reconnecting, setReconnecting] = React.useState(false);
   React.useEffect(() => {
     if (!reconnecting) return;
-    const timer = setTimeout(() => { dispatch({ type: 'device-connection', device, connected: true }); setReconnecting(false); showToast('디바이스를 연결했어요. (시연)'); }, 1200);
+    const timer = setTimeout(() => { dispatch({ type: 'device-connection', device, connected: true }); setReconnecting(false); showToast('디바이스를 연결했어요.'); }, 1200);
     return () => clearTimeout(timer);
   }, [reconnecting, device]);
   const plant = selectedMyPlant(draft);
   return mh(MyPage, { route: pillow ? 'my-pillow' : 'my-device', className: 'my-device-page' },
-    mh('section', { className: 'my-device-summary my-glass' }, mh('div', { className: 'my-device-emblem' }, myArt(asset, pillow ? 'my-pillow-20.svg' : 'my-device-leaf-36.svg', { width: pillow ? 20 : 36, height: pillow ? 20 : 36 })), mh('h1', null, pillow ? '바디필로우' : '센서돌'), mh('span', { className: 'my-device-connection-badge' }, connected ? myArt(asset, 'my-status-dot.svg', { width: 6, height: 6 }) : mh('i', { className: 'my-disconnected-dot' }), reconnecting ? '연결 중…' : connected ? '연결됨' : '연결 해제됨')),
+    mh('section', { className: 'my-device-summary my-glass' }, mh('div', { className: 'my-device-emblem' }, myArt(asset, pillow ? 'device-pillow.svg' : 'device-stone.svg', { width: 24, height: 24 })), mh('h1', null, pillow ? '새록필로우' : '새록스톤'), mh('span', { className: 'my-device-connection-badge' }, connected ? myArt(asset, 'my-status-dot.svg', { width: 6, height: 6 }) : mh('i', { className: 'my-disconnected-dot' }), reconnecting ? '연결 중…' : connected ? '연결됨' : '연결 해제됨')),
     mh('section', null, mh('h2', { className: 'my-label' }, '기기 상태'), mh(MyStats, { entries: [['배터리', connected ? pillow ? '64%' : '82%' : '—'], ['마지막 동기화', connected ? '방금 전' : '연결되지 않음'], ['놓인 곳', plant?.location || '거실 창가'], ['연결된 식물', connected ? plant?.name || '등록된 식물 없음' : '연결되지 않음']] })),
     mh('div', null, mh('button', { type: 'button', className: 'my-soft-button', disabled: reconnecting, onClick: () => setReconnecting(true) }, reconnecting ? '연결 중…' : '다시 연결하기')),
     mh('button', { type: 'button', className: 'my-danger-link', disabled: !connected || reconnecting, onClick: () => navigate(pillow ? 'my-pillow-disconnect' : 'my-disconnect', { duration: 0 }) }, '연결 해제'));
@@ -119,7 +119,7 @@ function MyPassword({ showToast, navigate }) {
   const save = event => {
     event.preventDefault(); const error = validateMyPassword({ current, password, confirmation });
     if (error) { showToast(error); return; }
-    setCurrent(''); setPassword(''); setConfirmation(''); navigate('my-account', { duration: 350 }); showToast('비밀번호 변경을 확인했어요. (시연)');
+    setCurrent(''); setPassword(''); setConfirmation(''); navigate('my-account', { duration: 350 }); showToast('비밀번호 변경을 확인했어요.');
   };
   return mh(MyPage, { route: 'my-password' }, mh('form', { className: 'my-form', onSubmit: save },
     mh(MyField, { label: '현재 비밀번호', type: 'password', autoComplete: 'off', placeholder: '현재 비밀번호 입력', value: current, onChange: event => setCurrent(event.target.value) }),
@@ -192,7 +192,7 @@ export function MyOverlay({ route, logicalHeight, asset, draft, updateDraft, sta
     'my-disconnect': ['연결 해제 할까요?', '센서 연결을 해제하면 다시 등록해야 해요.', '연결 해제', () => { dispatch({ type: 'device-connection', device: 'stone', connected: false }); close(); }, '884:16345'],
     'my-pillow-disconnect': ['연결 해제 할까요?', '필로우 연결을 해제하면 다시 등록해야 해요.', '연결 해제', () => { dispatch({ type: 'device-connection', device: 'pillow', connected: false }); close(); }],
     'my-plant-delete': ['이 식물을 삭제할까요?', '내 식물 목록에서 삭제돼요.', '삭제하기', () => { const patch = removeMyPlant(draft); updateDraft(patch); navigate(patch.plants.length ? 'my' : 'home-empty', { duration: 350, replace: true }); }],
-    'my-withdraw-confirm': ['정말 탈퇴하시겠어요?', '이 기기에 저장된 시연 기록이 삭제돼요.', '탈퇴하기', onWithdraw],
+    'my-withdraw-confirm': ['정말 탈퇴하시겠어요?', '이 기기에 저장된 기록이 삭제돼요.', '탈퇴하기', onWithdraw],
   };
   const confirmation = confirmations[route];
   return mh('div', { className: 'my-overlay' + (quiet ? ' my-quiet-overlay' : ''), style: { height: logicalHeight }, onClick: close },
