@@ -327,7 +327,7 @@ export function ScanScreen({ route, navigate, askSkip }) {
         h('div', { className: 'scan-track' }, h('div', { className: 'scan-fill is-complete' })),
         h('span', { 'aria-hidden': true }, '100%')));
 }
-export function Modal({ type, title, message, onClose, onSkip }) {
+export function Modal({ type, title, message, onClose, onSkip, onRetryTag }) {
   const boxRef = useRef(null);
   useEffect(() => {
     const previous = document.activeElement;
@@ -338,24 +338,28 @@ export function Modal({ type, title, message, onClose, onSkip }) {
   }, [onClose]);
   function trap(event) {
     if (event.key !== 'Tab') return;
-    const buttons = boxRef.current.querySelectorAll('button');
+    const buttons = boxRef.current.querySelectorAll('button:not(:disabled)');
     if (event.shiftKey && document.activeElement === buttons[0]) { event.preventDefault(); buttons[buttons.length - 1].focus(); }
     else if (!event.shiftKey && document.activeElement === buttons[buttons.length - 1]) { event.preventDefault(); buttons[0].focus(); }
   }
   return h('div', { className: 'modal-overlay', onClick: onClose },
     h('div', { ref: boxRef, className: 'modal-card ' + (type === 'skip' ? 'skip-modal' : 'info-modal'), role: 'dialog', 'aria-modal': true, 'aria-labelledby': 'modal-title', 'data-node-id': type === 'skip' ? '884:15721' : undefined, onClick: e => e.stopPropagation(), onKeyDown: trap },
       h('h2', { id: 'modal-title' }, type === 'skip' ? '스캔하지 않고 계속 하시겠어요?' : title),
-      h('p', null, type === 'skip' ? '식집사님의 집을 스캔했을 때 결과가 더욱 좋아요.' : message),
+      h('p', { role: type === 'nfc' ? 'status' : undefined }, type === 'skip' ? '식집사님의 집을 스캔했을 때 결과가 더욱 좋아요.' : message),
       type === 'skip' ? h('div', { className: 'modal-actions' },
         h('button', { type: 'button', className: 'skip-confirm', onClick: onSkip }, '스캔 없이 시작하기'),
         h('button', { type: 'button', className: 'scan-confirm', onClick: onClose }, '스캔 시작하기'))
+        : type === 'nfc' ? h('div', { className: 'modal-actions nfc-modal-actions' },
+          h('button', { type: 'button', className: 'skip-confirm', onClick: onClose }, '닫기'),
+          onRetryTag ? h('button', { type: 'button', className: 'scan-confirm', onClick: onRetryTag }, '다시 시도하기') : null)
         : h('button', { type: 'button', className: 'primary-button', onClick: onClose }, '확인')));
 }
-export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, myState }) {
+export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, myState, onTag }) {
   const plantName = draft.plantName || '오래오래사라라';
   const currentPlant = selectedMyPlant(draft);
   const discomfort = route === 'home-discomfort';
   const newleaf = route === 'home-newleaf';
+  const canTag = !discomfort && !newleaf;
   return h(Shell, { route, className: 'home-screen' + (newleaf ? ' home-newleaf-screen' : ''), fade: false },
     h('div', { className: 'home-hero' },
       h(Image, { name: 'home-ground.svg', width: 402, height: 123, className: 'home-ground' }),
@@ -368,7 +372,7 @@ export function HomeArrival({ draft, navigate, route = 'home', onNavigateNode, m
       h(Image, { name: 'home-character.svg', width: 402, height: 203, className: 'home-character' })),
     h('div', { className: 'home-panel' },
       h('div', { className: 'home-handle' }),
-      h('button', { type: 'button', className: 'home-status-card', onClick: () => onNavigateNode?.(newleaf ? '884:15810' : '881:23587') }, h('div', { className: 'home-glow-slot' }, discomfort ? h('span', { className: 'home-orb-discomfort', 'aria-hidden': true }) : h(Image, { name: 'home-glow.svg', className: 'home-glow' })),
+      h('button', { type: 'button', className: 'home-status-card', 'aria-haspopup': canTag ? 'dialog' : undefined, onClick: canTag ? onTag : () => onNavigateNode?.(newleaf ? '884:15810' : '881:23587') }, h('div', { className: 'home-glow-slot' }, discomfort ? h('span', { className: 'home-orb-discomfort', 'aria-hidden': true }) : h(Image, { name: 'home-glow.svg', className: 'home-glow' })),
         h('div', null, h('h2', null, discomfort ? '새록스톤이 상태 변화를 감지했어요' : newleaf ? '새순이 돋았어요' : '휴대폰을 새록스톤에 태깅해주세요'), h('p', null, discomfort ? '새록필로우가 호흡으로 알려주고 있어요.' : plantName + '에게 어떤 변화가 생겼을까요?'))),
       h('div', { className: 'home-device-row' }, ...['새록스톤', '새록필로우'].map((name, index) => { const connected = myState?.devices[index ? 'pillow' : 'stone'].connected !== false; return h('button', { type: 'button', className: 'home-device-card', key: name, onClick: () => navigate?.(index ? 'my-pillow' : 'my-device', { duration: 350 }) }, h('p', { className: 'home-device-status' + (connected ? '' : ' is-disconnected') }, h('i'), connected ? '연결됨' : '연결 해제됨'), h('h2', null, name), h('p', null, connected ? '배터리 82%' : '디바이스를 연결해 주세요')); })),
       ...[['필로우 사운드', 'home-sound.svg', 147, 33], ['필로우 패턴', 'home-pattern.svg', 142, 17]].map(([name, image, width, height], index) => h('button', { className: 'home-entry', key: name, type: 'button', onClick: index === 0 ? () => navigate?.('home-sound', { duration: 350 }) : () => onNavigateNode?.('881:23587') }, h('h2', null, name), h(Image, { name: image, width, height }), h(Image, { name: 'arrow-right.svg', width: 18, height: 18 }))),
@@ -575,6 +579,22 @@ export function App() {
   useOffscreenPause();
   const [draft, setDraft] = useState(() => { try { return serializableDraft(JSON.parse(sessionStorage.getItem('saerock.onboarding') || sessionStorage.getItem('saerock.profile') || '{}')); } catch { return {}; } });
   const [modal, setModal] = useState(null);
+  const nfcAttempt = useRef(null);
+  const stopTagReading = React.useCallback(() => {
+    nfcAttempt.current?.abort();
+    nfcAttempt.current = null;
+  }, []);
+  const closeModal = React.useCallback(() => {
+    stopTagReading();
+    setModal(null);
+  }, [stopTagReading]);
+  useEffect(() => {
+    window.addEventListener('pagehide', closeModal);
+    return () => {
+      window.removeEventListener('pagehide', closeModal);
+      stopTagReading();
+    };
+  }, [closeModal, stopTagReading]);
   const [appToast, setAppToast] = useState('');
   const [appToastKey, setAppToastKey] = useState(0);
   const [aroundState, dispatchAround] = React.useReducer(aroundReducer, null, () => { try { return restoreAroundState(JSON.parse(sessionStorage.getItem('saerock.around') || 'null')); } catch { return restoreAroundState(null); } });
@@ -603,7 +623,7 @@ export function App() {
       else if (route === 'my-plants') myDeviceReturn.current = 'my-plants';
     }
     if (next === 'home-add-plant' && ['home', 'home-empty', 'home-newleaf', 'home-discomfort'].includes(route)) homeBeforeAdd.current = route;
-    durationRef.current = duration; setModal(null);
+    durationRef.current = duration; closeModal();
     if (next.startsWith('home-sound')) dispatchSound({ type: 'power', enabled: next !== 'home-sound-off' });
     if (next === 'scanning') updateDraft({ scanSkipped: false });
     if (replace) { history.replaceState(null, '', '#' + ROUTES[next].path); window.dispatchEvent(new HashChangeEvent('hashchange')); }
@@ -612,6 +632,7 @@ export function App() {
   useEffect(() => {
     function updateRoute() {
       const next = resolveRoute(location.hash);
+      stopTagReading();
       const commit = () => { flushSync(() => { setRoute(next); setModal(null); }); window.scrollTo(0, 0); };
       transitionRef.current?.skipTransition?.();
       document.documentElement.style.setProperty('--route-duration', durationRef.current + 'ms');
@@ -659,6 +680,40 @@ export function App() {
     document.documentElement.style.setProperty('--onboarding-background', theme);
     document.documentElement.style.setProperty('--page-top', theme);
   }, [route, Array.isArray(draft.plants) ? draft.plants.length : -1]);
+  const openTag = async () => {
+    stopTagReading();
+    const title = '새록스톤 NFC 태깅';
+    if (!window.isSecureContext || window.self !== window.top || typeof window.NDEFReader !== 'function') {
+      setModal({ type: 'nfc', title, message: '휴대폰을 새록스톤에 가까이 대세요. 태그에 오늘기록 링크가 들어 있으면 휴대폰에 뜨는 알림에서 열 수 있어요.' });
+      return;
+    }
+    const controller = new AbortController();
+    nfcAttempt.current = controller;
+    const { signal } = controller;
+    const update = message => {
+      if (!signal.aborted) setModal({ type: 'nfc', title, message });
+    };
+    update('NFC 권한을 확인하고 있어요.');
+    try {
+      const reader = new window.NDEFReader();
+      reader.addEventListener('reading', () => {
+        if (signal.aborted) return;
+        navigate('touch-calendar', { duration: 0 });
+      }, { signal });
+      reader.addEventListener('readingerror', () => {
+        update('태그를 읽지 못했어요. 휴대폰을 뗐다가 새록스톤에 다시 가까이 대세요.');
+      }, { signal });
+      await reader.scan({ signal });
+      update('휴대폰 뒷면을 새록스톤에 가까이 대세요. 태그가 읽히면 오늘기록이 열려요.');
+    } catch (error) {
+      if (signal.aborted) return;
+      stopTagReading();
+      const message = error.name === 'NotAllowedError'
+        ? '브라우저에서 NFC 권한을 허용하고 다시 시도해 주세요.'
+        : '휴대폰의 NFC가 켜져 있는지 확인하고 다시 시도해 주세요.';
+      setModal({ type: 'nfc', title, message, onRetryTag: openTag });
+    }
+  };
   const openInfo = (title, message) => setModal({ type: 'info', title, message });
   const onNavigateNode = node => {
     const target = Object.keys(ROUTES).find(key => ROUTES[key].node === node);
@@ -710,7 +765,7 @@ export function App() {
   else if (myPage) content = h('div', { 'data-route': route }, h(MyTab, { route, navigate, asset, state: myState, dispatch: dispatchMy, draft, updateDraft, showToast: showAppToast }));
   else if (route === 'home-notifications') content = h(HomeNotifications, { draft, navigate, updateDraft, onNavigateNode });
   else if (route === 'home-empty' || (route === 'home' && Array.isArray(draft.plants) && !draft.plants.length) || (addingPlant && homeBeforeAdd.current === 'home-empty')) content = h(HomeEmpty, { navigate, logicalHeight });
-  else content = h(HomeArrival, { draft, navigate, onNavigateNode, myState, route: addingPlant ? homeBeforeAdd.current : route });
+  else content = h(HomeArrival, { draft, navigate, onNavigateNode, myState, onTag: openTag, route: addingPlant ? homeBeforeAdd.current : route });
   const framedContent = appPage && !touchPage ? h(AppViewport, { logicalHeight, fitContent: myPage && ['my', 'my-notifications', 'my-account'].includes(MY_OVERLAY_PARENTS[route] || route),
     header: h(AppHeader, { brand: myPage ? route === 'my' || route === 'my-add-plant' : aroundPage ? route === 'around' || aroundOverlay : !route.startsWith('home-sound') && route !== 'home-notifications', title: myPage ? MY_TITLES[route] : aroundPage ? route === 'around-scan' ? '우리집 스캔' : '미션 인증' : route === 'home-notifications' ? '알림' : '호흡 소리', asset, backLabel: myPage ? '이전 화면으로 돌아가기' : aroundPage ? 'Around로 돌아가기' : '홈으로 돌아가기', onBack: () => navigate(myPage ? ['my-device', 'my-pillow'].includes(route) ? myDeviceReturn.current : MY_BACK_ROUTES[route] || 'my' : aroundPage ? 'around' : 'home', { duration: 350 }) }),
     footer: h(AppFooter, { asset, activeTab: myPage ? 'my' : aroundPage ? 'around' : 'home', navigationAsset: myPage ? 'my-nav-shadow.svg' : aroundPage ? 'around-nav-shadow.svg' : 'home-nav-shadow.svg', availableTabs: ['home', 'touch', 'around', 'my'], onTabChange: tab => navigate(tab, { duration: 0 }) }),
@@ -725,6 +780,6 @@ export function App() {
       aroundOverlay ? h(AroundOverlay, { key: route, route, navigate, asset, state: aroundState, dispatch: dispatchAround, logicalHeight, Toast: AppToast }) : null,
       myOverlay ? h(MyOverlay, { key: route, route, logicalHeight, asset, draft, updateDraft, state: myState, dispatch: dispatchMy, navigate, Toast: AppToast, onLogout: logout, onWithdraw: withdraw }) : null,
       !addingPlant && !aroundOverlay && !myOverlay ? h('div', { className: 'app-toast-host', style: { height: logicalHeight } }, h(AppToast, { message: appToast, restartKey: appToastKey, onDismiss: () => setAppToast('') })) : null,
-      modal ? h('div', { className: appPage ? 'home-info-modal-layer' : undefined, style: appPage ? { height: logicalHeight } : undefined }, h(Modal, { ...modal, onClose: () => setModal(null), onSkip: () => { updateDraft({ scanSkipped: true }); navigate('done', { duration: 0 }); } })) : null));
+      modal ? h('div', { className: appPage ? 'home-info-modal-layer' : undefined, style: appPage ? { height: logicalHeight } : undefined }, h(Modal, { ...modal, onClose: closeModal, onSkip: () => { updateDraft({ scanSkipped: true }); navigate('done', { duration: 0 }); } })) : null));
 }
 if (typeof document !== 'undefined' && document.getElementById('root')) createRoot(document.getElementById('root')).render(h(App));

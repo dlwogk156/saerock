@@ -60,6 +60,8 @@
 .my-device-section { display: flex; flex-direction: column; gap: 10px; }
 .my-device-section .my-label { margin-bottom: 0 !important; }
 .my-device-row { display: flex; align-items: center; gap: 12px; width: 362px; min-height: 70px; padding: 14px 16px; border-radius: 30px; text-align: left; }
+.my-device-mark { display: block; width: 24px; height: auto; filter: brightness(0) saturate(100%) invert(32%) sepia(77%) saturate(1212%) hue-rotate(129deg) brightness(84%) contrast(101%); }
+.my-device-emblem .my-device-mark { width: 28px; }
 .my-device-row-icon { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border-radius: 20px; }
 .my-device-row-copy { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 0; }
 .my-device-row-copy > strong { font-size: 14px; font-weight: 600; line-height: 20px; letter-spacing: -.28px; }
