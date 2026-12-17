@@ -1,15 +1,17 @@
-// Desktop presentation stage. Runs before the app module: on a wide screen with a mouse it
+// Presentation stage. Runs before the app module: on desktop or a full-width iPad it
 // replaces #root with an iPhone 17 Pro frame whose screen is an iframe of this same page,
 // so the app inside runs at its original 402×874 size without any change.
 (function () {
   var script = document.currentScript;
   var version = script && script.src.indexOf('?') >= 0 ? script.src.slice(script.src.indexOf('?')) : '';
-  var DESKTOP = '(min-width: 960px) and (hover: hover) and (pointer: fine)';
   if (window.self !== window.top || location.protocol === 'file:' || !window.matchMedia) return;
+  // iPadOS can report a Macintosh user agent even though it is a touch device.
+  var isIPad = /iPad/i.test(navigator.userAgent) || (/Macintosh/i.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+  var DESKTOP = isIPad ? '(min-width: 640px)' : '(min-width: 960px) and (hover: hover) and (pointer: fine)';
+  var media = matchMedia(DESKTOP);
   // On a real touch device the phone already shows its own status bar, island and home bar,
   // so the drawn ones from the design are hidden (space kept). The desktop frame keeps them.
-  if (matchMedia('(pointer: coarse)').matches) document.documentElement.classList.add('is-real-device');
-  var media = matchMedia(DESKTOP);
+  if (!media.matches && matchMedia('(pointer: coarse)').matches) document.documentElement.classList.add('is-real-device');
   media.addEventListener && media.addEventListener('change', function () { location.reload(); });
   if (!media.matches) return;
 
@@ -41,7 +43,7 @@
   stage.querySelector('.stage-url').textContent = location.host + (location.pathname === '/' ? '' : location.pathname);
 
   var fit = function () {
-    var scale = Math.min(1, (window.innerHeight - 48) / 920, (window.innerWidth - 80) / 450);
+    var scale = Math.min(1, (window.innerHeight - 48) / 920, (window.innerWidth - 80 - (isIPad ? 384 : 0)) / 450);
     document.documentElement.style.setProperty('--stage-scale', String(Math.max(0.4, scale)));
   };
   fit();
